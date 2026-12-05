@@ -16,6 +16,23 @@ st.set_page_config(page_title="감사 대상 기업 재무분석 대시보드", 
 
 RISK_STYLE = {"높음": st.error, "보통": st.warning, "낮음": st.success}
 
+# 글씨 크기 조절 (숫자를 바꾸면 전체 크기가 바뀌어요. 기본 Streamlit은 16px)
+BASE_FONT_PX = 14
+st.markdown(f"""
+<style>
+  html {{ font-size: {BASE_FONT_PX}px; }}
+  .block-container {{ padding-top: 2rem; }}
+  h1 {{ font-size: 2.1rem !important; }}
+  h2, h3 {{ font-size: 1.35rem !important; }}
+  h4 {{ font-size: 1.1rem !important; }}
+  [data-testid="stMarkdownContainer"] p,
+  [data-testid="stMarkdownContainer"] li {{ font-size: 0.95rem; }}
+  [data-testid="stMetricValue"] {{ font-size: 1.7rem; }}
+  [data-testid="stMetricLabel"] p {{ font-size: 0.9rem; }}
+  [data-testid="stSidebar"] p {{ font-size: 0.9rem; }}
+</style>
+""", unsafe_allow_html=True)
+
 
 @st.cache_data
 def load():
@@ -115,18 +132,21 @@ m[4].metric("매출채권회전일수", fmt(latest["매출채권회전일수"], 
 tab1, tab2, tab3, tab4 = st.tabs(["📈 추이", "🔍 이상 변동 계정", "📝 AI 감사 메모", "🏢 5개사 비교"])
 
 with tab1:
+    # 차트 라이브러리가 괄호·% 같은 기호가 든 이름을 잘 못 읽을 때가 있어서 이름을 단순하게 바꿔요
     chart = r.copy()
     chart["year"] = chart["year"].astype(str)
-    chart = chart.set_index("year")
+    chart = chart.set_index("year").rename(columns={
+        "매출액(억원)": "매출액", "영업이익률(%)": "영업이익률", "순이익률(%)": "순이익률",
+        "부채비율(%)": "부채비율", "유동비율(%)": "유동비율"})
     c1, c2 = st.columns(2)
     with c1:
         st.markdown("**매출액 (억원)**")
-        st.bar_chart(chart[["매출액(억원)"]])
+        st.bar_chart(chart[["매출액"]])
         st.markdown("**안정성: 부채비율·유동비율 (%)**")
-        st.line_chart(chart[["부채비율(%)", "유동비율(%)"]])
+        st.line_chart(chart[["부채비율", "유동비율"]])
     with c2:
         st.markdown("**수익성: 영업이익률·순이익률 (%)**")
-        st.line_chart(chart[["영업이익률(%)", "순이익률(%)"]])
+        st.line_chart(chart[["영업이익률", "순이익률"]])
         st.markdown("**활동성: 회전일수 (일)**")
         st.line_chart(chart[["매출채권회전일수", "재고자산회전일수"]])
     with st.expander("전체 지표 표 보기"):
@@ -172,7 +192,7 @@ with tab4:
     metric = st.selectbox("비교할 지표", metric_cols, index=metric_cols.index("영업이익률(%)"))
     comp = ratios[ratios["year"] == latest_year].set_index("company")
     st.markdown(f"**{latest_year}년 {metric}**")
-    st.bar_chart(comp[[metric]])
+    st.bar_chart(comp[[metric]].rename(columns={metric: "값"}))
     st.dataframe(comp.drop(columns="year"))
 
 st.divider()
