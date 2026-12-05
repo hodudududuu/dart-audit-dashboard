@@ -30,6 +30,25 @@ st.markdown(f"""
   [data-testid="stMetricValue"] {{ font-size: 1.7rem; }}
   [data-testid="stMetricLabel"] p {{ font-size: 0.9rem; }}
   [data-testid="stSidebar"] p {{ font-size: 0.9rem; }}
+  .audit-line {{ display: flex; flex-wrap: wrap; gap: 6px 10px; margin: 4px 0 12px; }}
+  .audit-chip {{ background: #F3F4F6; border-radius: 999px; padding: 4px 12px; font-size: 0.9rem; }}
+  .audit-chip.hanul {{ background: #E0E7FF; color: #1E3A8A; font-weight: 700; }}
+
+  /* ---------- 휴대폰 화면 (폭 640px 이하) ---------- */
+  @media (max-width: 640px) {{
+    html {{ font-size: 13px; }}
+    .block-container {{ padding: 1rem 0.9rem 3rem; }}
+    h1 {{ font-size: 1.6rem !important; }}
+    h2, h3 {{ font-size: 1.15rem !important; }}
+    [data-testid="stMetricValue"] {{ font-size: 1.3rem; }}
+    /* 핵심 지표 카드를 한 줄에 2개씩 */
+    .st-key-kpi [data-testid="stHorizontalBlock"] {{ flex-wrap: wrap; gap: 0.6rem; }}
+    .st-key-kpi [data-testid="stColumn"], .st-key-kpi [data-testid="column"] {{
+      min-width: calc(50% - 0.6rem) !important; flex: 1 1 calc(50% - 0.6rem) !important; }}
+    .st-key-kpi [data-testid="stMetric"] {{ background: #F9FAFB; border-radius: 10px; padding: 8px 10px; }}
+    /* 탭 이름이 화면을 넘지 않게 */
+    button[data-baseweb="tab"] p {{ font-size: 0.85rem; }}
+  }}
 </style>
 """, unsafe_allow_html=True)
 
@@ -73,8 +92,6 @@ companies = list(ratios["company"].unique())
 with st.sidebar:
     st.title("📊 재무분석 대시보드")
     st.caption("한울회계법인 감사 대상 상장사 5곳의 최근 3개년 분석적 검토")
-    company = st.selectbox("회사 선택", companies)
-    st.divider()
     st.markdown(
         "**이상 변동 기준**  \n"
         "전년 대비 20% 이상 변동 **그리고** 변동액이 자산총계의 1% 이상인 개별 계정\n\n"
@@ -84,20 +101,25 @@ with st.sidebar:
         "Claude가 작성한 초안이며, 원인은 가설입니다. 실제 판단은 주석·증빙 확인이 필요합니다."
     )
 
+# ---------------------------------------------------------------
+# 머리말: 회사명, 감사인 이력, 위험 수준
+# ---------------------------------------------------------------
+# 휴대폰에서는 사이드바가 접혀 있어서, 회사 선택은 본문 맨 위에 둬요
+company = st.selectbox("회사 선택", companies)
 r = ratios[ratios["company"] == company].sort_values("year")
 latest, prev = r.iloc[-1], (r.iloc[-2] if len(r) > 1 else None)
 comment = comments.get(company, {})
 
-# ---------------------------------------------------------------
-# 머리말: 회사명, 감사인 이력, 위험 수준
-# ---------------------------------------------------------------
 st.title(company)
 
+# 감사인 이력: 화면 폭에 맞춰 자동으로 줄바꿈되는 '칩' 모양
 aud = auditors[auditors["company"] == company].sort_values("year")
-cols = st.columns(len(aud) if len(aud) else 1)
-for col, (_, a) in zip(cols, aud.iterrows()):
-    mark = "✅ " if "한울" in str(a["auditor"]) else ""
-    col.markdown(f"**{int(a['year'])}년 감사인**  \n{mark}{short_auditor(a['auditor'])} · {a['opinion'] or '-'}")
+chips = []
+for _, a in aud.iterrows():
+    hanul = "한울" in str(a["auditor"])
+    chips.append(f'<span class="audit-chip{" hanul" if hanul else ""}">'
+                 f'{int(a["year"])} {"✅ " if hanul else ""}{short_auditor(a["auditor"])} · {a["opinion"] or "-"}</span>')
+st.markdown(f'<div class="audit-line">{"".join(chips)}</div>', unsafe_allow_html=True)
 
 names = [short_auditor(x) for x in aud["auditor"]]
 for i in range(1, len(names)):
@@ -113,7 +135,8 @@ if comment:
 # 핵심 지표
 # ---------------------------------------------------------------
 st.subheader(f"{int(latest['year'])}년 핵심 지표")
-m = st.columns(5)
+kpi = st.container(key="kpi")
+m = kpi.columns(5)
 m[0].metric("매출액", fmt(latest["매출액(억원)"], "억"),
             None if prev is None else delta(latest["매출액(억원)"], prev["매출액(억원)"], "억"))
 m[1].metric("영업이익률", fmt(latest["영업이익률(%)"], "%"),
