@@ -1,10 +1,12 @@
 """
 ① DART 데이터 가져오기
 OpenDART API로 기업별 감사인·감사의견과 3개년 재무제표를 가져와 data 폴더에 저장합니다.
+firms.py에 manual로 적은 비상장사는 manual/<법인>/ 폴더의 수기 입력 파일을 함께 합칩니다.
 
 실행 방법:
     pip install -r requirements.txt
-    python fetch_dart.py
+    python fetch_dart.py          # firms.py의 모든 법인
+    python fetch_dart.py 광교     # 광교회계법인만
 
 .env 파일에 필요한 값:
     DART_API_KEY=오픈다트_인증키
@@ -12,6 +14,7 @@ OpenDART API로 기업별 감사인·감사의견과 3개년 재무제표를 가
 
 import io
 import os
+import sys
 import time
 import zipfile
 import xml.etree.ElementTree as ET
@@ -21,15 +24,12 @@ import pandas as pd
 import requests
 from dotenv import load_dotenv
 
+from firms import FIRMS, pick_firms
+
 load_dotenv()
 
-# ---------------------------------------------------------------
-# 설정: 분석할 회사와 연도
-# 한울회계법인 사업보고서(2026.06.30)의 연결재무제표 감사실적 명단에서 고른 회사들
-# ---------------------------------------------------------------
-COMPANIES = ["롯데관광개발", "아스트", "파크시스템스", "메디포스트", "동화약품"]
+# 분석할 회사와 법인은 firms.py에서 정해요
 YEARS = [2023, 2024, 2025]
-TARGET_AUDITOR = "한울"          # 감사인 이름에 이 글자가 들어가면 한울이 감사한 것으로 판단
 
 API = "https://opendart.fss.or.kr/api"
 REPORT_CODE = "11011"            # 사업보고서(연간)
@@ -118,16 +118,15 @@ def get_financials(corp_code, year):
     return None, []
 
 
-def main():
-    if not API_KEY:
-        print("[오류] .env 파일에 DART_API_KEY가 없어요.")
-        return
-    DATA_DIR.mkdir(exist_ok=True)
-
-    corps = load_corp_codes()
+def run_firm(key, corps):
+    """법인 하나의 회사들을 처리해서 data/<법인>/ 폴더에 저장해요."""
+    firm = FIRMS[key]
+    out_dir = DATA_DIR / key
+    out_dir.mkdir(parents=True, exist_ok=True)
+    print(f"\n========== {firm['name']} ==========")
     auditors, financials = [], []
 
-    for name in COMPANIES:
+    for name in firm["companies"]:
         match = corps[corps["corp_name"] == name]
         if match.empty:
             print(f"[건너뜀] '{name}'을(를) DART 상장사 목록에서 찾지 못했어요. 이름을 확인하세요.")
@@ -137,9 +136,9 @@ def main():
 
         for year in YEARS:
             auditor, opinion = get_auditor(corp_code, year)
-            is_target = TARGET_AUDITOR in auditor
+            is_target = firm["keyword"] in auditor
             auditors.append({"company": name, "year": year, "auditor": auditor,
-                             "opinion": opinion, "is_hanul": is_target})
+                             "opinion": opinion, "is_target": is_target})
 
             fs_div, rows = get_financials(corp_code, year)
             for r in rows:
@@ -151,14 +150,54 @@ def main():
                     "amount": to_number(r.get("thstrm_amount")),
                 })
 
-            mark = "✅ 한울" if is_target else "  "
+            mark = f"✅ {firm['keyword']}" if is_target else "  "
             fs_text = {"CFS": "연결", "OFS": "별도"}.get(fs_div, "재무제표 없음")
             print(f"  {year}년  감사인: {auditor or '(정보 없음)':<14} 의견: {opinion or '-':<4} "
                   f"{mark}  | {fs_text} 계정 {len(rows)}개")
 
-    pd.DataFrame(auditors).to_csv(DATA_DIR / "auditors.csv", index=False, encoding="utf-8-sig")
-    pd.DataFrame(financials).to_csv(DATA_DIR / "financials.csv", index=False, encoding="utf-8-sig")
-    print(f"\n저장 완료 → data/auditors.csv, data/financials.csv (계정 {len(financials):,}줄)")
+    auditors_df = pd.DataFrame(auditors)
+    financials_df = pd.DataFrame(financials)
+
+    # 비상장사 등 수기 입력 회사를 합쳐요
+    for name in firm.get("manual", []):
+        m_fin, m_aud = load_manual(key, name, firm["keyword"])
+        if m_fin is None:
+            continue
+        financials_df = pd.concat([financials_df, m_fin], ignore_index=True)
+        auditors_df = pd.concat([auditors_df, m_aud], ignore_index=True)
+
+    auditors_df.to_csv(out_dir / "auditors.csv", index=False, encoding="utf-8-sig")
+    financials_df.to_csv(out_dir / "financials.csv", index=False, encoding="utf-8-sig")
+    print(f"\n저장 완료 → {out_dir}/auditors.csv, financials.csv (계정 {len(financials_df):,}줄)")
+
+
+def load_manual(key, name, keyword):
+    """manual/<법인>/ 폴더에 직접 입력한 감사보고서 숫자를 읽어요."""
+    folder = Path("manual") / key
+    fin_path, aud_path = folder / f"{name}_재무제표.csv", folder / f"{name}_감사인.csv"
+    if not fin_path.exists() or not aud_path.exists():
+        print(f"[건너뜀] {name}: {fin_path} 또는 {aud_path} 파일이 없어요.")
+        return None, None
+    fin = pd.read_csv(fin_path)
+    aud = pd.read_csv(aud_path)
+    aud["is_target"] = aud["auditor"].astype(str).str.contains(keyword)
+    print(f"\n■ {name} (수기 입력 · 감사보고서 별도 기준)")
+    for _, a in aud.sort_values("year").iterrows():
+        mark = f"✅ {keyword}" if a["is_target"] else "  "
+        n = len(fin[fin["year"] == a["year"]])
+        print(f"  {a['year']}년  감사인: {a['auditor']:<14} 의견: {a['opinion']:<4} {mark}  | 별도 계정 {n}개")
+    return fin, aud
+
+
+def main():
+    if not API_KEY:
+        print("[오류] .env 파일에 DART_API_KEY가 없어요.")
+        return
+    keys = pick_firms(sys.argv)
+    DATA_DIR.mkdir(exist_ok=True)
+    corps = load_corp_codes()
+    for key in keys:
+        run_firm(key, corps)
 
 
 if __name__ == "__main__":

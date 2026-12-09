@@ -4,16 +4,20 @@ data/financials.csv를 읽어 회사·연도별 재무비율과
 '감사인이라면 먼저 들여다볼' 전년 대비 큰 변동 계정을 뽑습니다.
 
 실행 방법:
-    python analyze.py
+    python analyze.py          # 모든 법인
+    python analyze.py 광교     # 광교회계법인만
 
-결과:
-    data/ratios.csv     회사·연도별 주요 재무비율
-    data/anomalies.csv  전년 대비 크게 변한 계정 목록
+결과 (법인별 폴더):
+    data/<법인>/ratios.csv     회사·연도별 주요 재무비율
+    data/<법인>/anomalies.csv  전년 대비 크게 변한 계정 목록
 """
 
 import re
+import sys
 
 import pandas as pd
+
+from firms import FIRMS, pick_firms
 
 DATA = "data"
 
@@ -22,6 +26,7 @@ DATA = "data"
 # ---------------------------------------------------------------
 CHANGE_PCT = 0.20        # 전년 대비 20% 이상 변했고
 MATERIALITY = 0.01       # 변동 금액이 그해 자산총계의 1% 이상이면 '이상 변동'으로 표시
+FIRST_YEAR = 2023        # 화면에 보여줄 첫 해. 그 전 해 숫자가 있으면 비교용으로만 써요 (예: 명륜당 2022)
 
 # 합계·소계, 기타포괄손익 항목, 이익잉여금(순이익의 결과)은 이상 변동 목록에서 빼요
 # (개별 영업 계정을 봐야 원인을 찾을 수 있어서)
@@ -132,18 +137,25 @@ def find_anomalies(fin, totals):
         for year in sorted(values):
             before = values.get(year - 1)
             now = values[year]
-            if before is None or before == 0:
+            if before is None:
                 continue
             change = now - before
-            pct = change / abs(before)
             base = assets.get((company, year))
             if base is None or pd.isna(base):
                 continue
-            if abs(pct) >= CHANGE_PCT and abs(change) >= base * MATERIALITY:
+            if before == 0:
+                # 전년에 0이던 계정이 새로 생긴 경우: 증감률은 계산할 수 없으니 '신규'로 표시
+                pct = None
+                flagged = abs(change) >= base * MATERIALITY
+            else:
+                pct = change / abs(before)
+                flagged = abs(pct) >= CHANGE_PCT and abs(change) >= base * MATERIALITY
+            if flagged:
                 result.append({
                     "company": company, "year": int(year), "구분": gubun, "계정": account,
                     "전기(억원)": round(before / 1e8, 1), "당기(억원)": round(now / 1e8, 1),
-                    "증감(억원)": round(change / 1e8, 1), "증감률(%)": round(pct * 100, 1),
+                    "증감(억원)": round(change / 1e8, 1),
+                    "증감률(%)": None if pct is None else round(pct * 100, 1),
                     "자산총계 대비(%)": round(abs(change) / base * 100, 1),
                 })
     df = pd.DataFrame(result)
@@ -152,17 +164,28 @@ def find_anomalies(fin, totals):
     return df
 
 
-def main():
-    fin = pd.read_csv(f"{DATA}/financials.csv")
+def run_firm(key):
+    folder = f"{DATA}/{key}"
+    print(f"\n========== {FIRMS[key]['name']} ==========")
+    try:
+        fin = pd.read_csv(f"{folder}/financials.csv")
+    except FileNotFoundError:
+        print(f"[건너뜀] {folder}/financials.csv가 없어요. fetch_dart.py {key}를 먼저 실행하세요.")
+        return
     fin["amount"] = pd.to_numeric(fin["amount"], errors="coerce")
     fin["account_nm"] = fin["account_nm"].fillna("").astype(str).str.strip()
     fin["account_id"] = fin["account_id"].fillna("").astype(str)
 
     ratios, totals = build_ratios(fin)
     anomalies = find_anomalies(fin, totals)
+    # 비교용으로만 넣은 이전 해(예: 2022)는 결과에서 빼요
+    ratios = ratios[ratios["year"] >= FIRST_YEAR]
+    totals = totals[totals["year"] >= FIRST_YEAR]
+    if not anomalies.empty:
+        anomalies = anomalies[anomalies["year"] >= FIRST_YEAR]
 
-    ratios.to_csv(f"{DATA}/ratios.csv", index=False, encoding="utf-8-sig")
-    anomalies.to_csv(f"{DATA}/anomalies.csv", index=False, encoding="utf-8-sig")
+    ratios.to_csv(f"{folder}/ratios.csv", index=False, encoding="utf-8-sig")
+    anomalies.to_csv(f"{folder}/anomalies.csv", index=False, encoding="utf-8-sig")
 
     # 못 찾은 항목이 있으면 알려줘요 (계정명 규칙을 보완할 때 참고)
     missing = totals.melt(id_vars=["company", "year"]).query("value.isna()", engine="python")
@@ -184,9 +207,15 @@ def main():
             latest = g[g["year"] == g["year"].max()].head(5)
             print(f"\n[{company}] {latest['year'].iloc[0]}년 상위 {len(latest)}개 (전체 {len(g)}건)")
             for _, r in latest.iterrows():
+                pct = "신규" if pd.isna(r["증감률(%)"]) else f"{r['증감률(%)']:+}%"
                 print(f"  - {r['구분']} {r['계정']}: {r['전기(억원)']:,} → {r['당기(억원)']:,}억 "
-                      f"({r['증감률(%)']:+}%, 자산 대비 {r['자산총계 대비(%)']}%)")
-    print("\n저장 완료 → data/ratios.csv, data/anomalies.csv")
+                      f"({pct}, 자산 대비 {r['자산총계 대비(%)']}%)")
+    print(f"\n저장 완료 → {folder}/ratios.csv, anomalies.csv")
+
+
+def main():
+    for key in pick_firms(sys.argv):
+        run_firm(key)
 
 
 if __name__ == "__main__":

@@ -4,19 +4,23 @@
 '감사 계획 단계의 분석적 검토 메모'를 회사별로 작성합니다.
 
 실행 방법:
-    python ai_comment.py
+    python ai_comment.py          # 모든 법인
+    python ai_comment.py 광교     # 광교회계법인만
 
 결과:
-    data/ai_comments.json
+    data/<법인>/ai_comments.json
 """
 
 import json
 import os
 import re
+import sys
 
 import pandas as pd
 from anthropic import Anthropic
 from dotenv import load_dotenv
+
+from firms import FIRMS, MANUAL_NOTE, pick_firms
 
 load_dotenv()
 
@@ -24,7 +28,7 @@ MODEL = "claude-sonnet-5-5"
 DATA = "data"
 
 PROMPT = """당신은 회계법인 감사팀의 시니어 회계사입니다.
-아래는 {company}의 최근 3개년 재무 데이터 요약입니다 (출처: DART 사업보고서, 연결 기준, 금액 단위 억원).
+아래는 {company}의 최근 3개년 재무 데이터 요약입니다 (출처: {basis}, 금액 단위 억원).
 감사 계획 단계에서 수습 회계사가 참고할 '분석적 검토 메모'를 작성하세요.
 
 [감사인 이력]
@@ -33,7 +37,7 @@ PROMPT = """당신은 회계법인 감사팀의 시니어 회계사입니다.
 [주요 재무비율]
 {ratios}
 
-[전년 대비 이상 변동 계정] (전년 대비 20% 이상 변동 & 변동액이 자산총계의 1% 이상)
+[전년 대비 이상 변동 계정] (전년 대비 20% 이상 변동 & 변동액이 자산총계의 1% 이상, 증감률 '신규'는 전년에 없던 계정)
 {anomalies}
 
 [작성 규칙]
@@ -72,31 +76,35 @@ def extract_json(text):
     return json.loads(match.group(0))
 
 
-def main():
-    if not os.getenv("ANTHROPIC_API_KEY"):
-        print("[오류] .env 파일에 ANTHROPIC_API_KEY가 없어요.")
-        return
+def run_firm(key, client):
+    folder = f"{DATA}/{key}"
+    print(f"\n========== {FIRMS[key]['name']} ==========")
+    try:
+        auditors = pd.read_csv(f"{folder}/auditors.csv")
+        ratios = pd.read_csv(f"{folder}/ratios.csv")
+        anomalies = pd.read_csv(f"{folder}/anomalies.csv")
+    except FileNotFoundError:
+        print(f"[건너뜀] {folder}에 분석 파일이 없어요. fetch_dart.py와 analyze.py를 먼저 실행하세요.")
+        return 0, 0
 
-    auditors = pd.read_csv(f"{DATA}/auditors.csv")
-    ratios = pd.read_csv(f"{DATA}/ratios.csv")
-    anomalies = pd.read_csv(f"{DATA}/anomalies.csv")
-
-    client = Anthropic()
     results, total_in, total_out = {}, 0, 0
-
     for company in ratios["company"].unique():
         print(f"■ {company} 분석 중...")
         aud = auditors[auditors["company"] == company][["year", "auditor", "opinion"]]
         rat = ratios[ratios["company"] == company].drop(columns="company")
         ano = (anomalies[anomalies["company"] == company]
                .drop(columns="company")
-               .groupby("year", group_keys=False).head(8))       # 연도별 상위 8개만 보내요
+               .groupby("year", group_keys=False).head(8)) if not anomalies.empty else anomalies
+        if not ano.empty:
+            ano = ano.astype({"증감률(%)": object}).fillna({"증감률(%)": "신규"})
+        manual = company in FIRMS[key].get("manual", [])
+        basis = f"{MANUAL_NOTE}" if manual else "DART 사업보고서, 연결 기준(없으면 별도)"
 
         response = client.messages.create(
             model=MODEL,
             max_tokens=16000,
             messages=[{"role": "user", "content": PROMPT.format(
-                company=company, auditors=table(aud), ratios=table(rat), anomalies=table(ano))}],
+                company=company, basis=basis, auditors=table(aud), ratios=table(rat), anomalies=table(ano))}],
         )
         text = "".join(b.text for b in response.content if b.type == "text")
         comment = extract_json(text)
@@ -110,10 +118,23 @@ def main():
             print(f"  · {f.get('account')}: {f.get('observation')}")
         print()
 
-    with open(f"{DATA}/ai_comments.json", "w", encoding="utf-8") as f:
+    with open(f"{folder}/ai_comments.json", "w", encoding="utf-8") as f:
         json.dump(results, f, ensure_ascii=False, indent=2)
-    print(f"사용 토큰: 입력 {total_in:,} / 출력 {total_out:,}")
-    print("저장 완료 → data/ai_comments.json")
+    print(f"저장 완료 → {folder}/ai_comments.json")
+    return total_in, total_out
+
+
+def main():
+    if not os.getenv("ANTHROPIC_API_KEY"):
+        print("[오류] .env 파일에 ANTHROPIC_API_KEY가 없어요.")
+        return
+    client = Anthropic()
+    total_in = total_out = 0
+    for key in pick_firms(sys.argv):
+        i, o = run_firm(key, client)
+        total_in += i
+        total_out += o
+    print(f"\n사용 토큰: 입력 {total_in:,} / 출력 {total_out:,}")
 
 
 if __name__ == "__main__":

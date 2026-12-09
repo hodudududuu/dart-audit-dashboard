@@ -5,12 +5,18 @@ Streamlit으로 회사별 재무비율 추이, 이상 변동 계정, AI 감사 �
 실행 방법:
     pip install streamlit
     streamlit run app.py
+
+처음 열면 회계법인을 고르는 화면이 나와요.
+주소 끝에 ?firm=광교 를 붙이면 그 법인 화면으로 바로 열려요.
 """
 
 import json
+from pathlib import Path
 
 import pandas as pd
 import streamlit as st
+
+from firms import FIRMS, MANUAL_NOTE
 
 st.set_page_config(page_title="감사 대상 기업 재무분석 대시보드", page_icon="📊", layout="wide")
 
@@ -32,7 +38,12 @@ st.markdown(f"""
   [data-testid="stSidebar"] p {{ font-size: 0.9rem; }}
   .audit-line {{ display: flex; flex-wrap: wrap; gap: 6px 10px; margin: 4px 0 12px; }}
   .audit-chip {{ background: #F3F4F6; border-radius: 999px; padding: 4px 12px; font-size: 0.9rem; }}
-  .audit-chip.hanul {{ background: #E0E7FF; color: #1E3A8A; font-weight: 700; }}
+  .audit-chip.mine {{ background: #E0E7FF; color: #1E3A8A; font-weight: 700; }}
+  .firm-card {{ border: 1px solid #E4E4DF; border-radius: 14px; padding: 18px 20px; margin-bottom: 8px; }}
+  .firm-card h3 {{ margin: 0 0 6px; }}
+  .firm-card p {{ margin: 0; color: #5A5F69; }}
+  .manual-badge {{ display: inline-block; background: #FEF3C7; color: #92400E; border-radius: 6px;
+                   padding: 2px 10px; font-size: 0.85rem; margin-bottom: 6px; }}
 
   /* ---------- 휴대폰 화면 (폭 640px 이하) ---------- */
   @media (max-width: 640px) {{
@@ -54,12 +65,13 @@ st.markdown(f"""
 
 
 @st.cache_data
-def load():
-    ratios = pd.read_csv("data/ratios.csv")
-    anomalies = pd.read_csv("data/anomalies.csv")
-    auditors = pd.read_csv("data/auditors.csv").fillna("")
+def load(firm):
+    folder = Path("data") / firm
+    ratios = pd.read_csv(folder / "ratios.csv")
+    anomalies = pd.read_csv(folder / "anomalies.csv")
+    auditors = pd.read_csv(folder / "auditors.csv").fillna("")
     try:
-        with open("data/ai_comments.json", encoding="utf-8") as f:
+        with open(folder / "ai_comments.json", encoding="utf-8") as f:
             comments = json.load(f)
     except FileNotFoundError:
         comments = {}
@@ -83,7 +95,39 @@ def delta(now, before, unit="%p"):
     return f"{now - before:+,.1f}{unit}"
 
 
-ratios, anomalies, auditors, comments = load()
+def choose_firm(key):
+    st.query_params["firm"] = key
+
+
+# 데이터 폴더가 준비된 법인만 보여줘요
+available = [k for k in FIRMS if (Path("data") / k / "ratios.csv").exists()]
+if not available:
+    st.error("분석 데이터가 없어요. fetch_dart.py → analyze.py → ai_comment.py를 먼저 실행하세요.")
+    st.stop()
+
+# ---------------------------------------------------------------
+# 시작 화면: 회계법인 선택
+# ---------------------------------------------------------------
+firm = st.query_params.get("firm")
+if firm not in available:
+    st.title("📊 감사 대상 기업 재무분석 대시보드")
+    st.write("DART 공시 데이터로 감사 계획 단계의 분석적 검토를 재현한 개인 학습 프로젝트입니다. "
+             "먼저 회계법인을 골라주세요.")
+    cols = st.columns(len(available))
+    for col, key in zip(cols, available):
+        info = FIRMS[key]
+        listed, manual = info["companies"], info.get("manual", [])
+        count = f"상장사 {len(listed)}곳" + (f" + 비상장 {len(manual)}곳" if manual else "")
+        with col:
+            st.markdown(f'<div class="firm-card"><h3>{info["name"]}</h3>'
+                        f'<p>감사 대상 {count} · {", ".join(listed + manual)}</p></div>',
+                        unsafe_allow_html=True)
+            st.button(f"{info['name']} 보기", key=f"go-{key}", on_click=choose_firm, args=(key,), type="primary")
+    st.caption("투자 판단이나 실제 감사 의견이 아닙니다.")
+    st.stop()
+
+info = FIRMS[firm]
+ratios, anomalies, auditors, comments = load(firm)
 companies = list(ratios["company"].unique())
 
 # ---------------------------------------------------------------
@@ -91,12 +135,15 @@ companies = list(ratios["company"].unique())
 # ---------------------------------------------------------------
 with st.sidebar:
     st.title("📊 재무분석 대시보드")
-    st.caption("한울회계법인 감사 대상 상장사 5곳의 최근 3개년 분석적 검토")
+    st.caption(f"{info['name']} 감사 대상 기업 {len(companies)}곳의 최근 3개년 분석적 검토")
     st.markdown(
+        "**대상 선정**  \n"
+        f"{info['source']}\n\n"
         "**이상 변동 기준**  \n"
         "전년 대비 20% 이상 변동 **그리고** 변동액이 자산총계의 1% 이상인 개별 계정\n\n"
         "**데이터 출처**  \n"
-        "DART 사업보고서 (연결 기준, 없으면 별도)\n\n"
+        "DART 사업보고서 (연결 기준, 없으면 별도)"
+        + (f"  \n{', '.join(info['manual'])}: {MANUAL_NOTE}" if info.get("manual") else "") + "\n\n"
         "**AI 감사 메모**  \n"
         "Claude가 작성한 초안이며, 원인은 가설입니다. 실제 판단은 주석·증빙 확인이 필요합니다."
     )
@@ -104,28 +151,39 @@ with st.sidebar:
 # ---------------------------------------------------------------
 # 머리말: 회사명, 감사인 이력, 위험 수준
 # ---------------------------------------------------------------
-# 휴대폰에서는 사이드바가 접혀 있어서, 회사 선택은 본문 맨 위에 둬요
-company = st.selectbox("회사 선택", companies)
+# 휴대폰에서는 사이드바가 접혀 있어서, 법인·회사 선택은 본문 맨 위에 둬요
+top1, top2 = st.columns([1, 2])
+with top1:
+    picked = st.selectbox("회계법인", available, index=available.index(firm),
+                          format_func=lambda k: FIRMS[k]["name"])
+    if picked != firm:
+        st.query_params["firm"] = picked
+        st.rerun()
+with top2:
+    company = st.selectbox("회사 선택", companies)
 r = ratios[ratios["company"] == company].sort_values("year")
 latest, prev = r.iloc[-1], (r.iloc[-2] if len(r) > 1 else None)
 comment = comments.get(company, {})
 
 st.title(company)
+is_manual = company in info.get("manual", [])
+if is_manual:
+    st.markdown(f'<span class="manual-badge">🗂 {MANUAL_NOTE}</span>', unsafe_allow_html=True)
 
 # 감사인 이력: 화면 폭에 맞춰 자동으로 줄바꿈되는 '칩' 모양
 aud = auditors[auditors["company"] == company].sort_values("year")
 chips = []
 for _, a in aud.iterrows():
-    hanul = "한울" in str(a["auditor"])
-    chips.append(f'<span class="audit-chip{" hanul" if hanul else ""}">'
-                 f'{int(a["year"])} {"✅ " if hanul else ""}{short_auditor(a["auditor"])} · {a["opinion"] or "-"}</span>')
+    mine = info["keyword"] in str(a["auditor"])
+    chips.append(f'<span class="audit-chip{" mine" if mine else ""}">'
+                 f'{int(a["year"])} {"✅ " if mine else ""}{short_auditor(a["auditor"])} · {a["opinion"] or "-"}</span>')
 st.markdown(f'<div class="audit-line">{"".join(chips)}</div>', unsafe_allow_html=True)
 
 names = [short_auditor(x) for x in aud["auditor"]]
 for i in range(1, len(names)):
     if names[i] != names[i - 1] and names[i - 1] != "정보 없음":
         st.info(f"🔄 {int(aud.iloc[i]['year'])}년 감사인 교체: {names[i - 1]} → {names[i]}"
-                + (" (한울 초도감사)" if "한울" in names[i] else ""))
+                + (f" ({info['keyword']} 초도감사)" if info["keyword"] in names[i] else ""))
 
 if comment:
     show = RISK_STYLE.get(comment.get("risk_level"), st.info)
@@ -152,7 +210,7 @@ m[4].metric("매출채권회전일수", fmt(latest["매출채권회전일수"], 
 # ---------------------------------------------------------------
 # 탭
 # ---------------------------------------------------------------
-tab1, tab2, tab3, tab4 = st.tabs(["📈 추이", "🔍 이상 변동 계정", "📝 AI 감사 메모", "🏢 5개사 비교"])
+tab1, tab2, tab3, tab4 = st.tabs(["📈 추이", "🔍 이상 변동 계정", "📝 AI 감사 메모", f"🏢 {len(companies)}개사 비교"])
 
 with tab1:
     # 차트 라이브러리가 괄호·% 같은 기호가 든 이름을 잘 못 읽을 때가 있어서 이름을 단순하게 바꿔요
@@ -184,12 +242,14 @@ with tab2:
         years = sorted(a["year"].unique(), reverse=True)
         year = st.radio("연도", years, horizontal=True, format_func=lambda y: f"{y}년 (전년 대비)")
         view = a[a["year"] == year].drop(columns=["company", "year"])
+        view = view.astype({"증감률(%)": object}).fillna({"증감률(%)": "신규"})
         st.dataframe(view, hide_index=True)
-        st.caption("자산총계 대비(%)가 클수록 재무제표에 미치는 영향이 큰 변동이에요.")
+        st.caption("자산총계 대비(%)가 클수록 재무제표에 미치는 영향이 큰 변동이에요. "
+                   "'신규'는 전년에 0이던 계정이 새로 생긴 경우예요.")
 
 with tab3:
     if not comment:
-        st.write("AI 메모가 없어요. `python ai_comment.py`를 먼저 실행하세요.")
+        st.write(f"AI 메모가 없어요. `python ai_comment.py {firm}`를 먼저 실행하세요.")
     else:
         st.markdown(f"**개요**  \n{comment.get('overview', '')}")
         if comment.get("first_year_audit_note"):
