@@ -39,7 +39,9 @@ st.markdown(f"""
   .audit-line {{ display: flex; flex-wrap: wrap; gap: 6px 10px; margin: 4px 0 12px; }}
   .audit-chip {{ background: #F3F4F6; border-radius: 999px; padding: 4px 12px; font-size: 0.9rem; }}
   .audit-chip.mine {{ background: #E0E7FF; color: #1E3A8A; font-weight: 700; }}
-  .firm-card {{ border: 1px solid #E4E4DF; border-radius: 14px; padding: 18px 20px; margin-bottom: 8px; }}
+  /* 카드 높이를 똑같이 맞춰서 아래 버튼이 한 줄로 나란히 서게 함 (설명이 두 줄인 카드 기준) */
+  .firm-card {{ border: 1px solid #E4E4DF; border-radius: 14px; padding: 18px 20px; margin-bottom: 8px;
+               min-height: 170px; box-sizing: border-box; }}
   .firm-card h3 {{ margin: 0 0 6px; }}
   .firm-card p {{ margin: 0; color: #5A5F69; }}
   .manual-badge {{ display: inline-block; background: #FEF3C7; color: #92400E; border-radius: 6px;
@@ -47,6 +49,7 @@ st.markdown(f"""
 
   /* ---------- 휴대폰 화면 (폭 640px 이하) ---------- */
   @media (max-width: 640px) {{
+    .firm-card {{ min-height: 0; }}  /* 휴대폰은 카드가 세로로 쌓이니 높이 고정 안 함 */
     html {{ font-size: 13px; }}
     .block-container {{ padding: 1rem 0.9rem 3rem; }}
     h1 {{ font-size: 1.6rem !important; }}
