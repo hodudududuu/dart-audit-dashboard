@@ -113,7 +113,10 @@ if firm not in available:
     st.title("📊 감사 대상 기업 재무분석 대시보드")
     st.write("DART 공시 데이터로 감사 계획 단계의 분석적 검토를 재현한 개인 학습 프로젝트입니다. "
              "먼저 회계법인을 골라주세요.")
-    cols = st.columns(len(available))
+    per_row = 3  # 법인이 많아져도 카드가 너무 좁아지지 않게 한 줄에 3개씩
+    cols = []
+    for start in range(0, len(available), per_row):
+        cols += st.columns(per_row)
     for col, key in zip(cols, available):
         info = FIRMS[key]
         listed, manual = info["companies"], info.get("manual", [])
