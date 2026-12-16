@@ -1,0 +1,2526 @@
+﻿company,year,fs_div,statement,account_id,account_nm,amount
+한국석유공업,2023,CFS,BS,ifrs-full_Assets,자산총계,353982211636.0
+한국석유공업,2023,CFS,BS,ifrs-full_CurrentAssets,유동자산,179992533971.0
+한국석유공업,2023,CFS,BS,ifrs-full_CashAndCashEquivalents,현금및현금성자산,13372696355.0
+한국석유공업,2023,CFS,BS,ifrs-full_CurrentTaxAssets,당기법인세자산,848603322.0
+한국석유공업,2023,CFS,BS,ifrs-full_Inventories,재고자산,32693674260.0
+한국석유공업,2023,CFS,BS,ifrs-full_OtherCurrentAssets,기타유동자산,3911146168.0
+한국석유공업,2023,CFS,BS,ifrs-full_OtherCurrentFinancialAssets,기타유동금융자산,6857905290.0
+한국석유공업,2023,CFS,BS,ifrs-full_TradeAndOtherCurrentReceivables,매출채권및기타수취채권,122308508576.0
+한국석유공업,2023,CFS,BS,ifrs-full_NoncurrentAssets,비유동자산,173989677665.0
+한국석유공업,2023,CFS,BS,ifrs-full_DeferredTaxAssets,이연법인세자산,91552740.0
+한국석유공업,2023,CFS,BS,ifrs-full_IntangibleAssetsOtherThanGoodwill,무형자산,9730102068.0
+한국석유공업,2023,CFS,BS,ifrs-full_InvestmentAccountedForUsingEquityMethod,관계기업투자주식,952214619.0
+한국석유공업,2023,CFS,BS,ifrs-full_InvestmentProperty,투자부동산,25648243556.0
+한국석유공업,2023,CFS,BS,ifrs-full_OtherNoncurrentAssets,기타비유동자산,40889600.0
+한국석유공업,2023,CFS,BS,ifrs-full_OtherNoncurrentFinancialAssets,기타비유동금융자산,11491187787.0
+한국석유공업,2023,CFS,BS,ifrs-full_PropertyPlantAndEquipment,유형자산,125129182333.0
+한국석유공업,2023,CFS,BS,ifrs-full_RightofuseAssets,사용권자산,906304962.0
+한국석유공업,2023,CFS,BS,ifrs-full_Equity,자본총계,177374809664.0
+한국석유공업,2023,CFS,BS,ifrs-full_EquityAttributableToOwnersOfParent,지배기업 소유주지분,178191105350.0
+한국석유공업,2023,CFS,BS,dart_CapitalSurplus,자본잉여금,2327500309.0
+한국석유공업,2023,CFS,BS,dart_OtherCapitalAdjustments,기타자본항목,-5220899534.0
+한국석유공업,2023,CFS,BS,dart_OtherComprehensiveIncomeLossAccumulatedAmount,기타포괄손익누계액,861645171.0
+한국석유공업,2023,CFS,BS,ifrs-full_IssuedCapital,자본금,6347060000.0
+한국석유공업,2023,CFS,BS,ifrs-full_RetainedEarnings,이익잉여금(결손금),173875799404.0
+한국석유공업,2023,CFS,BS,ifrs-full_NoncontrollingInterests,비지배지분,-816295686.0
+한국석유공업,2023,CFS,BS,ifrs-full_EquityAndLiabilities,부채및자본총계,353982211636.0
+한국석유공업,2023,CFS,BS,ifrs-full_CurrentLiabilities,유동부채,154066503203.0
+한국석유공업,2023,CFS,BS,ifrs-full_CurrentLeaseLiabilities,유동 리스부채,338199444.0
+한국석유공업,2023,CFS,BS,ifrs-full_CurrentTaxLiabilities,당기법인세부채,705862854.0
+한국석유공업,2023,CFS,BS,ifrs-full_OtherCurrentFinancialLiabilities,기타유동금융부채,685234395.0
+한국석유공업,2023,CFS,BS,ifrs-full_OtherCurrentLiabilities,기타 유동부채,560646532.0
+한국석유공업,2023,CFS,BS,ifrs-full_ShorttermBorrowings,단기차입금 등,104787137525.0
+한국석유공업,2023,CFS,BS,ifrs-full_TradeAndOtherCurrentPayables,매입채무및기타지급채무,46989422453.0
+한국석유공업,2023,CFS,BS,ifrs-full_Liabilities,부채총계,176607401972.0
+한국석유공업,2023,CFS,BS,ifrs-full_NoncurrentLiabilities,비유동부채,22540898769.0
+한국석유공업,2023,CFS,BS,dart_LongTermBorrowingsGross,장기차입금,
+한국석유공업,2023,CFS,BS,dart_PostemploymentBenefitObligations,순확정급여부채,26888172.0
+한국석유공업,2023,CFS,BS,ifrs-full_DeferredTaxLiabilities,이연법인세부채,21561487089.0
+한국석유공업,2023,CFS,BS,ifrs-full_NoncurrentLeaseLiabilities,비유동 리스부채,610618708.0
+한국석유공업,2023,CFS,BS,ifrs-full_OtherNoncurrentFinancialLiabilities,기타비유동금융부채,341904800.0
+한국석유공업,2023,CFS,CIS,dart_OperatingIncomeLoss,영업이익,15186111924.0
+한국석유공업,2023,CFS,CIS,dart_OtherGains,기타수익,4133298809.0
+한국석유공업,2023,CFS,CIS,dart_OtherLosses,기타비용,964452394.0
+한국석유공업,2023,CFS,CIS,dart_TotalSellingGeneralAdministrativeExpenses,판매비와관리비,46007530300.0
+한국석유공업,2023,CFS,CIS,-표준계정코드 미사용-,지분법이익,4764010.0
+한국석유공업,2023,CFS,CIS,-표준계정코드 미사용-,지분법손실,
+한국석유공업,2023,CFS,CIS,ifrs-full_ComprehensiveIncome,당기총포괄손익,14980961335.0
+한국석유공업,2023,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToNoncontrollingInterests,비지배지분,-55792456.0
+한국석유공업,2023,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToOwnersOfParent,지배기업 소유주지분,15036753791.0
+한국석유공업,2023,CFS,CIS,ifrs-full_CostOfSales,매출원가,618039793361.0
+한국석유공업,2023,CFS,CIS,ifrs-full_BasicEarningsLossPerShare,기본및희석주당순이익,1217.0
+한국석유공업,2023,CFS,CIS,ifrs-full_FinanceCosts,금융비용,9421956932.0
+한국석유공업,2023,CFS,CIS,ifrs-full_FinanceIncome,금융수익,4626524480.0
+한국석유공업,2023,CFS,CIS,ifrs-full_GrossProfit,매출총이익,61193642224.0
+한국석유공업,2023,CFS,CIS,ifrs-full_IncomeTaxExpenseContinuingOperations,법인세비용(수익),-1192429472.0
+한국석유공업,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncome,기타포괄손익,224241966.0
+한국석유공업,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillBeReclassifiedToProfitOrLossNetOfTax,후속적으로 당기손익으로 재분류되는 항목,-331677600.0
+한국석유공업,2023,CFS,CIS,ifrs-full_GainsLossesOnChangeInValueOfForwardElementsOfForwardContractsNetOfTax,파생상품 평가손익,-524471405.0
+한국석유공업,2023,CFS,CIS,ifrs-full_GainsLossesOnHedgesOfNetInvestmentsInForeignOperationsNetOfTax,지분법외화환산차이,192793805.0
+한국석유공업,2023,CFS,CIS,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,지분법자본변동,
+한국석유공업,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillNotBeReclassifiedToProfitOrLossNetOfTax,후속적으로 당기손익으로 재분류되지 않는항목,555919566.0
+한국석유공업,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesFromInvestmentsInEquityInstruments,기타포괄손익-공정가치 금융자산 평가손익,326952354.0
+한국석유공업,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,-545327218.0
+한국석유공업,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRevaluation,유형자산재평가잉여금,774294430.0
+한국석유공업,2023,CFS,CIS,ifrs-full_ProfitLoss,당기순이익(손실),14756719369.0
+한국석유공업,2023,CFS,CIS,ifrs-full_ProfitLossAttributableToNoncontrollingInterests,비지배지분,-92681619.0
+한국석유공업,2023,CFS,CIS,ifrs-full_ProfitLossAttributableToOwnersOfParent,지배기업 소유주지분,14849400988.0
+한국석유공업,2023,CFS,CIS,ifrs-full_ProfitLossBeforeTax,법인세비용차감전순이익,13564289897.0
+한국석유공업,2023,CFS,CIS,ifrs-full_Revenue,매출액,679233435585.0
+한국석유공업,2023,CFS,CF,dart_CashAndCashEquivalentsAtBeginningOfPeriodCf,기초현금및현금성자산,19479560131.0
+한국석유공업,2023,CFS,CF,dart_CashAndCashEquivalentsAtEndOfPeriodCf,기말현금및현금성자산,13372696355.0
+한국석유공업,2023,CFS,CF,ifrs-full_CashFlowsFromUsedInFinancingActivities,재무활동현금흐름,-2934800072.0
+한국석유공업,2023,CFS,CF,dart_AcquisitionOfTreasuryShares,자기주식의 취득,1807000.0
+한국석유공업,2023,CFS,CF,dart_PaymentForStockIssueCost,주식발행비용,
+한국석유공업,2023,CFS,CF,dart_PaymentsOfFinanceLeaseLiabilitiesClassifiedAsFinancingActivities,리스부채의 상환,485157798.0
+한국석유공업,2023,CFS,CF,dart_ProceedsFromLongTermBorrowings,장기차입금의 차입,
+한국석유공업,2023,CFS,CF,dart_ProceedsFromShortTermBorrowings,단기차입금의 차입,390351182046.0
+한국석유공업,2023,CFS,CF,dart_RepaymentsOfLongTermBorrowings,장기차입금의 상환,
+한국석유공업,2023,CFS,CF,dart_RepaymentsOfShortTermBorrowings,단기차입금의 상환,391457687220.0
+한국석유공업,2023,CFS,CF,ifrs-full_DividendsPaidClassifiedAsFinancingActivities,배당금지급,1341330100.0
+한국석유공업,2023,CFS,CF,ifrs-full_CashFlowsFromUsedInInvestingActivities,투자활동으로 인한 현금흐름,-8400852656.0
+한국석유공업,2023,CFS,CF,dart_DecreaseInGuaranteeDeposits,수입보증금의 증가,2600000.0
+한국석유공업,2023,CFS,CF,dart_DecreaseInLoans,단기대여금의 감소,18400000.0
+한국석유공업,2023,CFS,CF,dart_IncreaseInGuaranteeDeposits,수입보증금의 감소,161113116.0
+한국석유공업,2023,CFS,CF,dart_IncreaseInLoans,단기대여금의 증가,
+한국석유공업,2023,CFS,CF,dart_ProceedsFromSalesOfAvailableForSaleFinancialAssets,기타포괄손익-공정가치측정금융자산의 처분,
+한국석유공업,2023,CFS,CF,dart_ProceedsFromSalesOfFairValueFinancialAsset,당기손익-공정가치금융자산의 처분,2087379050.0
+한국석유공업,2023,CFS,CF,dart_ProceedsFromSalesOfFinancialAssetsHeldToMaturity,상각후원가측정금융자산의 처분,242043150.0
+한국석유공업,2023,CFS,CF,dart_ProceedsFromSalesOfLoansAndReceivables,미수금의 회수,1398114396.0
+한국석유공업,2023,CFS,CF,dart_ProceedsFromSalesOfLongTermFinancialInstruments,장기금융상품의 처분,2000000.0
+한국석유공업,2023,CFS,CF,dart_PurchaseOfFairValueFinancialAsset,당기손익-공정가치측정금융자산의 취득,2654344604.0
+한국석유공업,2023,CFS,CF,dart_PurchaseOfFinancialAssetsHeldToMaturity,상각후원가측정금융자산의 취득,1849116201.0
+한국석유공업,2023,CFS,CF,dart_PurchaseOfFinancialInstruments,통화선도부채의 취득,
+한국석유공업,2023,CFS,CF,dart_PurchaseOfInvestmentsInSubsidiariesJointVenturesAndAssociates,관계기업에 대한 투자자산의 취득,
+한국석유공업,2023,CFS,CF,dart_PurchaseOfLongTermFinancialInstruments,장기금융상품의 취득,
+한국석유공업,2023,CFS,CF,ifrs-full_CashAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities,보증금의 지출,299670420.0
+한국석유공업,2023,CFS,CF,ifrs-full_CashFlowsFromLosingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities,종속기업투자주식의 처분,141083.0
+한국석유공업,2023,CFS,CF,ifrs-full_CashReceiptsFromRepaymentOfAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities,보증금의 회수,434300000.0
+한국석유공업,2023,CFS,CF,ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 처분,172727272.0
+한국석유공업,2023,CFS,CF,ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 처분,164153609.0
+한국석유공업,2023,CFS,CF,ifrs-full_PurchaseOfAvailableforsaleFinancialAssets,기타포괄손익-공정가치측정금융자산의 취득,2000000000.0
+한국석유공업,2023,CFS,CF,ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 취득,
+한국석유공업,2023,CFS,CF,ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산 및 투자부동산의 취득,5958466875.0
+한국석유공업,2023,CFS,CF,ifrs-full_CashFlowsFromUsedInOperatingActivities,영업활동으로 인한 현금흐름,5373786096.0
+한국석유공업,2023,CFS,CF,ifrs-full_AdjustmentsForReconcileProfitLoss,영업에서 창출된 현금흐름,13738010707.0
+한국석유공업,2023,CFS,CF,dart_AdjustmentsForMiscellaneousLosses,당기순이익(손실),14756719369.0
+한국석유공업,2023,CFS,CF,dart_AdjustmentsForOtherLossesWithoutCashFlowOut,비현금항목의 조정,11619601010.0
+한국석유공업,2023,CFS,CF,ifrs-full_OtherAdjustmentsToReconcileProfitLoss,영업활동으로인한자산ㆍ부채의변동,-12638309672.0
+한국석유공업,2023,CFS,CF,ifrs-full_DividendsReceivedClassifiedAsOperatingActivities,배당금수입,156939216.0
+한국석유공업,2023,CFS,CF,ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities,법인세부담액,4533290152.0
+한국석유공업,2023,CFS,CF,ifrs-full_InterestPaidClassifiedAsOperatingActivities,이자지급,4539952399.0
+한국석유공업,2023,CFS,CF,ifrs-full_InterestReceivedClassifiedAsOperatingActivities,이자수취,552078724.0
+한국석유공업,2023,CFS,CF,ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents,외화표시 현금및현금성자산의 환율변동효과,-144997144.0
+한국석유공업,2023,CFS,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalents,현금및현금성자산의순증가(감소),-6106863776.0
+한국석유공업,2023,CFS,SCE,dart_BonusIssue,무상증자,
+한국석유공업,2023,CFS,SCE,dart_BonusIssue,무상증자,
+한국석유공업,2023,CFS,SCE,dart_BonusIssue,무상증자,
+한국석유공업,2023,CFS,SCE,dart_BonusIssue,무상증자,
+한국석유공업,2023,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 금융자산 평가손익,326952354.0
+한국석유공업,2023,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 금융자산 평가손익,326952354.0
+한국석유공업,2023,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 금융자산 평가손익,326952354.0
+한국석유공업,2023,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnHedgingInstrumentsThatHedgeInvestmentsInEquityInstruments,파생상품평가손익,-524471405.0
+한국석유공업,2023,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnHedgingInstrumentsThatHedgeInvestmentsInEquityInstruments,파생상품평가손익,-524471405.0
+한국석유공업,2023,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnHedgingInstrumentsThatHedgeInvestmentsInEquityInstruments,파생상품평가손익,-524471405.0
+한국석유공업,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,163736985429.0
+한국석유공업,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-760503230.0
+한국석유공업,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,2327500309.0
+한국석유공업,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,6347060000.0
+한국석유공업,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,160138761304.0
+한국석유공업,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,903259580.0
+한국석유공업,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-5219092534.0
+한국석유공업,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,164497488659.0
+한국석유공업,2023,CFS,SCE,dart_PurchaseDisposalsOfOddShares,기타포괄손익-공정가치 측정 금융자산 처분대체,
+한국석유공업,2023,CFS,SCE,dart_PurchaseDisposalsOfOddShares,기타포괄손익-공정가치 측정 금융자산 처분대체,
+한국석유공업,2023,CFS,SCE,dart_PurchaseDisposalsOfOddShares,기타포괄손익-공정가치 측정 금융자산 처분대체,
+한국석유공업,2023,CFS,SCE,dart_ReclassificationAdjustments,확정급여제도의 재측정요소,-545327218.0
+한국석유공업,2023,CFS,SCE,dart_ReclassificationAdjustments,확정급여제도의 재측정요소,-545327218.0
+한국석유공업,2023,CFS,SCE,dart_ReclassificationAdjustments,확정급여제도의 재측정요소,-545327218.0
+한국석유공업,2023,CFS,SCE,dart_TreasuryShareTransactions,자기주식 취득,-1807000.0
+한국석유공업,2023,CFS,SCE,dart_TreasuryShareTransactions,자기주식 취득,-1807000.0
+한국석유공업,2023,CFS,SCE,dart_TreasuryShareTransactions,자기주식 취득,-1807000.0
+한국석유공업,2023,CFS,SCE,-표준계정코드 미사용-,해외사업환산차이,155904642.0
+한국석유공업,2023,CFS,SCE,-표준계정코드 미사용-,해외사업환산차이,155904642.0
+한국석유공업,2023,CFS,SCE,-표준계정코드 미사용-,해외사업환산차이,36889163.0
+한국석유공업,2023,CFS,SCE,-표준계정코드 미사용-,해외사업환산차이,192793805.0
+한국석유공업,2023,CFS,SCE,ifrs-full_DividendsPaid,배당금지급,1341330100.0
+한국석유공업,2023,CFS,SCE,ifrs-full_DividendsPaid,배당금지급,1341330100.0
+한국석유공업,2023,CFS,SCE,ifrs-full_DividendsPaid,배당금지급,1341330100.0
+한국석유공업,2023,CFS,SCE,ifrs-full_Equity,자본총계,861645171.0
+한국석유공업,2023,CFS,SCE,ifrs-full_Equity,자본총계,-5220899534.0
+한국석유공업,2023,CFS,SCE,ifrs-full_Equity,자본총계,179052462772.0
+한국석유공업,2023,CFS,SCE,ifrs-full_Equity,자본총계,-816295686.0
+한국석유공업,2023,CFS,SCE,ifrs-full_Equity,자본총계,177374809664.0
+한국석유공업,2023,CFS,SCE,ifrs-full_Equity,자본총계,173875799404.0
+한국석유공업,2023,CFS,SCE,ifrs-full_Equity,자본총계,2327500309.0
+한국석유공업,2023,CFS,SCE,ifrs-full_Equity,자본총계,6347060000.0
+한국석유공업,2023,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,지분법 자본변동,
+한국석유공업,2023,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,지분법 자본변동,
+한국석유공업,2023,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,지분법 자본변동,
+한국석유공업,2023,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,재평가잉여금,774294430.0
+한국석유공업,2023,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,재평가잉여금,774294430.0
+한국석유공업,2023,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,재평가잉여금,774294430.0
+한국석유공업,2023,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),14756719369.0
+한국석유공업,2023,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),14849400988.0
+한국석유공업,2023,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-92681619.0
+한국석유공업,2023,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),14849400988.0
+한국석유공업,2024,CFS,BS,ifrs-full_Assets,자산총계,384404536002.0
+한국석유공업,2024,CFS,BS,ifrs-full_CurrentAssets,유동자산,191645514390.0
+한국석유공업,2024,CFS,BS,ifrs-full_CashAndCashEquivalents,현금및현금성자산,17815808044.0
+한국석유공업,2024,CFS,BS,ifrs-full_CurrentTaxAssets,당기법인세자산,344299030.0
+한국석유공업,2024,CFS,BS,ifrs-full_Inventories,재고자산,32902358573.0
+한국석유공업,2024,CFS,BS,ifrs-full_OtherCurrentAssets,기타유동자산,2347793004.0
+한국석유공업,2024,CFS,BS,ifrs-full_OtherCurrentFinancialAssets,기타유동금융자산,14964654595.0
+한국석유공업,2024,CFS,BS,ifrs-full_TradeAndOtherCurrentReceivables,매출채권및기타수취채권,123270601144.0
+한국석유공업,2024,CFS,BS,ifrs-full_NoncurrentAssets,비유동자산,192759021612.0
+한국석유공업,2024,CFS,BS,ifrs-full_DeferredTaxAssets,이연법인세자산,317437337.0
+한국석유공업,2024,CFS,BS,ifrs-full_IntangibleAssetsOtherThanGoodwill,무형자산,9585415098.0
+한국석유공업,2024,CFS,BS,ifrs-full_InvestmentAccountedForUsingEquityMethod,관계기업투자주식,1607445803.0
+한국석유공업,2024,CFS,BS,ifrs-full_InvestmentProperty,투자부동산,25647018425.0
+한국석유공업,2024,CFS,BS,ifrs-full_InvestmentsInSubsidiariesJointVenturesAndAssociates,공동기업투자주식,436235764.0
+한국석유공업,2024,CFS,BS,ifrs-full_OtherNoncurrentAssets,기타비유동자산,515097764.0
+한국석유공업,2024,CFS,BS,ifrs-full_OtherNoncurrentFinancialAssets,기타비유동금융자산,6132114478.0
+한국석유공업,2024,CFS,BS,ifrs-full_PropertyPlantAndEquipment,유형자산,147618178098.0
+한국석유공업,2024,CFS,BS,ifrs-full_RightofuseAssets,사용권자산,900078845.0
+한국석유공업,2024,CFS,BS,ifrs-full_Equity,자본총계,197577357210.0
+한국석유공업,2024,CFS,BS,ifrs-full_EquityAttributableToOwnersOfParent,지배기업 소유주지분,198570449576.0
+한국석유공업,2024,CFS,BS,dart_CapitalSurplus,자본잉여금,5733047655.0
+한국석유공업,2024,CFS,BS,dart_OtherCapitalAdjustments,기타자본항목,-635769984.0
+한국석유공업,2024,CFS,BS,dart_OtherComprehensiveIncomeLossAccumulatedAmount,기타포괄손익누계액,230012235.0
+한국석유공업,2024,CFS,BS,ifrs-full_IssuedCapital,자본금,6347060000.0
+한국석유공업,2024,CFS,BS,ifrs-full_RetainedEarnings,이익잉여금(결손금),186896099670.0
+한국석유공업,2024,CFS,BS,ifrs-full_NoncontrollingInterests,비지배지분,-993092366.0
+한국석유공업,2024,CFS,BS,ifrs-full_EquityAndLiabilities,부채및자본총계,384404536002.0
+한국석유공업,2024,CFS,BS,ifrs-full_CurrentLiabilities,유동부채,155594487362.0
+한국석유공업,2024,CFS,BS,ifrs-full_CurrentLeaseLiabilities,유동 리스부채,480174622.0
+한국석유공업,2024,CFS,BS,ifrs-full_CurrentTaxLiabilities,당기법인세부채,844403397.0
+한국석유공업,2024,CFS,BS,ifrs-full_OtherCurrentFinancialLiabilities,기타유동금융부채,865499476.0
+한국석유공업,2024,CFS,BS,ifrs-full_OtherCurrentLiabilities,기타 유동부채,2982668290.0
+한국석유공업,2024,CFS,BS,ifrs-full_ShorttermBorrowings,단기차입금 등,106702735185.0
+한국석유공업,2024,CFS,BS,ifrs-full_TradeAndOtherCurrentPayables,매입채무및기타지급채무,43719006392.0
+한국석유공업,2024,CFS,BS,ifrs-full_Liabilities,부채총계,186827178792.0
+한국석유공업,2024,CFS,BS,ifrs-full_NoncurrentLiabilities,비유동부채,31232691430.0
+한국석유공업,2024,CFS,BS,dart_LongTermBorrowingsGross,장기차입금 등,8877318696.0
+한국석유공업,2024,CFS,BS,dart_PostemploymentBenefitObligations,순확정급여부채,
+한국석유공업,2024,CFS,BS,ifrs-full_DeferredTaxLiabilities,이연법인세부채,20251747274.0
+한국석유공업,2024,CFS,BS,ifrs-full_NoncurrentLeaseLiabilities,비유동 리스부채,477177060.0
+한국석유공업,2024,CFS,BS,ifrs-full_OtherNoncurrentFinancialLiabilities,기타비유동금융부채,309810000.0
+한국석유공업,2024,CFS,BS,ifrs-full_OtherNoncurrentLiabilities,기타비유동지급채무,1316638400.0
+한국석유공업,2024,CFS,CIS,dart_OperatingIncomeLoss,영업이익,13916814381.0
+한국석유공업,2024,CFS,CIS,dart_OtherGains,기타수익,5335238288.0
+한국석유공업,2024,CFS,CIS,dart_OtherLosses,기타비용,940777147.0
+한국석유공업,2024,CFS,CIS,dart_TotalSellingGeneralAdministrativeExpenses,판매비와관리비,47792899778.0
+한국석유공업,2024,CFS,CIS,-표준계정코드 미사용-,지분법손실,118344428.0
+한국석유공업,2024,CFS,CIS,ifrs-full_ComprehensiveIncome,당기총포괄손익,13675119450.0
+한국석유공업,2024,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToNoncontrollingInterests,비지배지분,-176796680.0
+한국석유공업,2024,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToOwnersOfParent,지배기업 소유주지분,13851916130.0
+한국석유공업,2024,CFS,CIS,ifrs-full_CostOfSales,매출원가,659466560069.0
+한국석유공업,2024,CFS,CIS,ifrs-full_BasicEarningsLossPerShare,기본및희석주당순이익,1049.0
+한국석유공업,2024,CFS,CIS,ifrs-full_FinanceCosts,금융비용,15677142616.0
+한국석유공업,2024,CFS,CIS,ifrs-full_FinanceIncome,금융수익,9410955295.0
+한국석유공업,2024,CFS,CIS,ifrs-full_GainsArisingFromDerecognitionOfFinancialAssetsMeasuredAtAmortisedCost,지분법이익,3447246.0
+한국석유공업,2024,CFS,CIS,ifrs-full_GrossProfit,매출총이익,61709714159.0
+한국석유공업,2024,CFS,CIS,ifrs-full_IncomeTaxExpenseContinuingOperations,법인세비용(수익),-960602801.0
+한국석유공업,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncome,기타포괄손익,784325630.0
+한국석유공업,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillBeReclassifiedToProfitOrLossNetOfTax,후속적으로 당기손익으로 재분류되는 항목,353436777.0
+한국석유공업,2024,CFS,CIS,ifrs-full_GainsLossesOnChangeInValueOfForwardElementsOfForwardContractsNetOfTax,파생상품 평가손익,
+한국석유공업,2024,CFS,CIS,ifrs-full_GainsLossesOnHedgesOfNetInvestmentsInForeignOperationsNetOfTax,지분법외화환산차이,353436777.0
+한국석유공업,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillNotBeReclassifiedToProfitOrLossNetOfTax,후속적으로 당기손익으로 재분류되지 않는항목,430888853.0
+한국석유공업,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesFromInvestmentsInEquityInstruments,기타포괄손익-공정가치측정 금융자산 평가손익,640208513.0
+한국석유공업,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,-266645369.0
+한국석유공업,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRevaluation,재평가잉여금,
+한국석유공업,2024,CFS,CIS,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillNotBeReclassifiedToProfitOrLossNetOfTax,기타포괄손익-공정가치측정 금융자산 처분손익,57325709.0
+한국석유공업,2024,CFS,CIS,ifrs-full_ProfitLoss,당기순이익(손실),12890793820.0
+한국석유공업,2024,CFS,CIS,ifrs-full_ProfitLossAttributableToNoncontrollingInterests,비지배지분,-162134085.0
+한국석유공업,2024,CFS,CIS,ifrs-full_ProfitLossAttributableToOwnersOfParent,지배기업 소유주지분,13052927905.0
+한국석유공업,2024,CFS,CIS,ifrs-full_ProfitLossBeforeTax,법인세비용차감전순이익,11930191019.0
+한국석유공업,2024,CFS,CIS,ifrs-full_Revenue,매출액,721176274228.0
+한국석유공업,2024,CFS,CF,dart_CashAndCashEquivalentsAtBeginningOfPeriodCf,기초현금및현금성자산,13372696355.0
+한국석유공업,2024,CFS,CF,dart_CashAndCashEquivalentsAtEndOfPeriodCf,기말현금및현금성자산,17815808044.0
+한국석유공업,2024,CFS,CF,ifrs-full_CashFlowsFromUsedInFinancingActivities,재무활동현금흐름,16585415875.0
+한국석유공업,2024,CFS,CF,dart_AcquisitionOfTreasuryShares,자기주식의 취득,
+한국석유공업,2024,CFS,CF,dart_PaymentsOfFinanceLeaseLiabilitiesClassifiedAsFinancingActivities,리스부채의 상환,614518756.0
+한국석유공업,2024,CFS,CF,dart_ProceedsFromBonds,교환사채의 증가,9646826020.0
+한국석유공업,2024,CFS,CF,dart_ProceedsFromConsolidatedCapitalTransactions,예수금의 증가,2087349172.0
+한국석유공업,2024,CFS,CF,dart_ProceedsFromLongTermBorrowings,장기차입금의 차입,8003780000.0
+한국석유공업,2024,CFS,CF,dart_ProceedsFromShortTermBorrowings,단기차입금의 차입,110328204010.0
+한국석유공업,2024,CFS,CF,dart_RepaymentsOfLongTermBorrowings,장기차입금의 상환,
+한국석유공업,2024,CFS,CF,dart_RepaymentsOfShortTermBorrowings,단기차입금의 상환,116807016181.0
+한국석유공업,2024,CFS,CF,ifrs-full_DividendsPaidClassifiedAsFinancingActivities,배당금지급,1463248800.0
+한국석유공업,2024,CFS,CF,ifrs-full_ProceedsFromBorrowingsClassifiedAsFinancingActivities,공급자금융약정으로 차입,5404040410.0
+한국석유공업,2024,CFS,CF,ifrs-full_CashFlowsFromUsedInInvestingActivities,투자활동으로 인한 현금흐름,-25751502648.0
+한국석유공업,2024,CFS,CF,dart_DecreaseInGuaranteeDeposits,수입보증금의 증가,
+한국석유공업,2024,CFS,CF,dart_DecreaseInLoans,단기대여금의 감소,4161197500.0
+한국석유공업,2024,CFS,CF,dart_IncreaseInGuaranteeDeposits,수입보증금의 감소,
+한국석유공업,2024,CFS,CF,dart_IncreaseInLoans,단기대여금의 증가,7694881829.0
+한국석유공업,2024,CFS,CF,dart_ProceedsFromSalesOfAvailableForSaleFinancialAssets,기타포괄손익-공정가치측정 금융자산의 처분,4844349692.0
+한국석유공업,2024,CFS,CF,dart_ProceedsFromSalesOfFairValueFinancialAsset,당기손익-공정가치측정 금융자산의 처분,1705787726.0
+한국석유공업,2024,CFS,CF,dart_ProceedsFromSalesOfFinancialAssetsHeldToMaturity,단기금융상품의 처분,1595073051.0
+한국석유공업,2024,CFS,CF,dart_ProceedsFromSalesOfLoansAndReceivables,미수금의 회수,
+한국석유공업,2024,CFS,CF,dart_ProceedsFromSalesOfLongTermFinancialInstruments,장기금융상품의 처분,2000000.0
+한국석유공업,2024,CFS,CF,dart_PurchaseOfFairValueFinancialAsset,당기손익-공정가치측정 금융자산의 취득,3417800410.0
+한국석유공업,2024,CFS,CF,dart_PurchaseOfFinancialInstruments,통화선도부채의 취득,
+한국석유공업,2024,CFS,CF,dart_PurchaseOfInvestmentsInSubsidiariesJointVenturesAndAssociates,관계기업투자주식의 취득,570700000.0
+한국석유공업,2024,CFS,CF,dart_PurchaseOfLongTermFinancialInstruments,장기금융상품의 취득,180670000.0
+한국석유공업,2024,CFS,CF,dart_PurchaseOfShortTermFinancialInstruments,단기금융상품의 취득,60000000.0
+한국석유공업,2024,CFS,CF,ifrs-full_CashAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities,보증금의 지출,340604592.0
+한국석유공업,2024,CFS,CF,ifrs-full_CashFlowsFromLosingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities,종속기업투자주식의 처분,
+한국석유공업,2024,CFS,CF,ifrs-full_CashFlowsUsedInObtainingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities,공동기업투자주식의 취득,500000000.0
+한국석유공업,2024,CFS,CF,ifrs-full_CashReceiptsFromRepaymentOfAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities,보증금의 회수,326485700.0
+한국석유공업,2024,CFS,CF,ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 처분,67551000.0
+한국석유공업,2024,CFS,CF,ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 처분,362000000.0
+한국석유공업,2024,CFS,CF,ifrs-full_PurchaseOfAvailableforsaleFinancialAssets,기타포괄손익-공정가치측정 금융자산의 취득,
+한국석유공업,2024,CFS,CF,ifrs-full_PurchaseOfInvestmentProperty,투자부동산의 취득,118343080.0
+한국석유공업,2024,CFS,CF,ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 취득,25932947406.0
+한국석유공업,2024,CFS,CF,ifrs-full_CashFlowsFromUsedInOperatingActivities,영업활동으로 인한 현금흐름,13136873893.0
+한국석유공업,2024,CFS,CF,ifrs-full_AdjustmentsForReconcileProfitLoss,영업에서 창출된 현금흐름,18936162444.0
+한국석유공업,2024,CFS,CF,dart_AdjustmentsForMiscellaneousLosses,당기순이익(손실),12890793820.0
+한국석유공업,2024,CFS,CF,dart_AdjustmentsForOtherLossesWithoutCashFlowOut,비현금항목의 조정,12957479108.0
+한국석유공업,2024,CFS,CF,ifrs-full_OtherAdjustmentsToReconcileProfitLoss,영업활동으로인한자산ㆍ부채의변동,-6912110484.0
+한국석유공업,2024,CFS,CF,ifrs-full_DividendsReceivedClassifiedAsOperatingActivities,배당금수입,147112158.0
+한국석유공업,2024,CFS,CF,ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities,법인세부담액,945849551.0
+한국석유공업,2024,CFS,CF,ifrs-full_InterestPaidClassifiedAsOperatingActivities,이자지급,5409728987.0
+한국석유공업,2024,CFS,CF,ifrs-full_InterestReceivedClassifiedAsOperatingActivities,이자수취,409177829.0
+한국석유공업,2024,CFS,CF,ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents,외화표시 현금및현금성자산의 환율변동효과,472324569.0
+한국석유공업,2024,CFS,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalents,현금및현금성자산의순증가(감소),4443111689.0
+한국석유공업,2024,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치측정 금융자산 평가손익,640208513.0
+한국석유공업,2024,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치측정 금융자산 평가손익,640208513.0
+한국석유공업,2024,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치측정 금융자산 평가손익,-999732308.0
+한국석유공업,2024,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치측정 금융자산 평가손익,1639940821.0
+한국석유공업,2024,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnHedgingInstrumentsThatHedgeInvestmentsInEquityInstruments,파생상품평가손익,
+한국석유공업,2024,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnHedgingInstrumentsThatHedgeInvestmentsInEquityInstruments,파생상품평가손익,
+한국석유공업,2024,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnHedgingInstrumentsThatHedgeInvestmentsInEquityInstruments,파생상품평가손익,
+한국석유공업,2024,CFS,SCE,dart_CompoundFinancialInstrumentIssue,교환사채의 발행,1388310898.0
+한국석유공업,2024,CFS,SCE,dart_CompoundFinancialInstrumentIssue,교환사채의 발행,1388310898.0
+한국석유공업,2024,CFS,SCE,dart_CompoundFinancialInstrumentIssue,교환사채의 발행,1388310898.0
+한국석유공업,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-816295686.0
+한국석유공업,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,177374809664.0
+한국석유공업,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,178191105350.0
+한국석유공업,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,2327500309.0
+한국석유공업,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,6347060000.0
+한국석유공업,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,173875799404.0
+한국석유공업,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,861645171.0
+한국석유공업,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-5220899534.0
+한국석유공업,2024,CFS,SCE,dart_PurchaseDisposalsOfOddShares,기타포괄손익-공정가치측정 금융자산 처분손익,57325709.0
+한국석유공업,2024,CFS,SCE,dart_PurchaseDisposalsOfOddShares,기타포괄손익-공정가치측정 금융자산 처분손익,57325709.0
+한국석유공업,2024,CFS,SCE,dart_PurchaseDisposalsOfOddShares,기타포괄손익-공정가치측정 금융자산 처분손익,57325709.0
+한국석유공업,2024,CFS,SCE,dart_PurchaseDispostionOfAssociatesOrJointVenture,자기주식 처분,4585129550.0
+한국석유공업,2024,CFS,SCE,dart_PurchaseDispostionOfAssociatesOrJointVenture,자기주식 처분,6602365998.0
+한국석유공업,2024,CFS,SCE,dart_PurchaseDispostionOfAssociatesOrJointVenture,자기주식 처분,6602365998.0
+한국석유공업,2024,CFS,SCE,dart_PurchaseDispostionOfAssociatesOrJointVenture,자기주식 처분,2017236448.0
+한국석유공업,2024,CFS,SCE,dart_ReclassificationAdjustments,재평가잉여금,
+한국석유공업,2024,CFS,SCE,dart_ReclassificationAdjustments,재평가잉여금,
+한국석유공업,2024,CFS,SCE,dart_ReclassificationAdjustments,재평가잉여금,
+한국석유공업,2024,CFS,SCE,dart_TreasuryShareTransactions,자기주식 취득,
+한국석유공업,2024,CFS,SCE,dart_TreasuryShareTransactions,자기주식 취득,
+한국석유공업,2024,CFS,SCE,dart_TreasuryShareTransactions,자기주식 취득,
+한국석유공업,2024,CFS,SCE,-표준계정코드 미사용-,해외사업환산차이,353436777.0
+한국석유공업,2024,CFS,SCE,-표준계정코드 미사용-,해외사업환산차이,-14662595.0
+한국석유공업,2024,CFS,SCE,-표준계정코드 미사용-,해외사업환산차이,368099372.0
+한국석유공업,2024,CFS,SCE,-표준계정코드 미사용-,해외사업환산차이,368099372.0
+한국석유공업,2024,CFS,SCE,ifrs-full_DividendsPaid,배당금지급,1463248800.0
+한국석유공업,2024,CFS,SCE,ifrs-full_DividendsPaid,배당금지급,1463248800.0
+한국석유공업,2024,CFS,SCE,ifrs-full_DividendsPaid,배당금지급,1463248800.0
+한국석유공업,2024,CFS,SCE,ifrs-full_Equity,자본총계,-993092366.0
+한국석유공업,2024,CFS,SCE,ifrs-full_Equity,자본총계,197577357210.0
+한국석유공업,2024,CFS,SCE,ifrs-full_Equity,자본총계,198570449576.0
+한국석유공업,2024,CFS,SCE,ifrs-full_Equity,자본총계,5733047655.0
+한국석유공업,2024,CFS,SCE,ifrs-full_Equity,자본총계,6347060000.0
+한국석유공업,2024,CFS,SCE,ifrs-full_Equity,자본총계,186896099670.0
+한국석유공업,2024,CFS,SCE,ifrs-full_Equity,자본총계,230012235.0
+한국석유공업,2024,CFS,SCE,ifrs-full_Equity,자본총계,-635769984.0
+한국석유공업,2024,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,확정급여제도의 재측정요소,-266645369.0
+한국석유공업,2024,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,확정급여제도의 재측정요소,-266645369.0
+한국석유공업,2024,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,확정급여제도의 재측정요소,-266645369.0
+한국석유공업,2024,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),13052927905.0
+한국석유공업,2024,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-162134085.0
+한국석유공업,2024,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),12890793820.0
+한국석유공업,2024,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),13052927905.0
+한국석유공업,2025,CFS,BS,ifrs-full_Assets,자산총계,413045650887.0
+한국석유공업,2025,CFS,BS,ifrs-full_CurrentAssets,유동자산,187672214455.0
+한국석유공업,2025,CFS,BS,ifrs-full_CashAndCashEquivalents,현금및현금성자산,9636333344.0
+한국석유공업,2025,CFS,BS,ifrs-full_CurrentTaxAssets,당기법인세자산,0.0
+한국석유공업,2025,CFS,BS,ifrs-full_Inventories,재고자산,33628879371.0
+한국석유공업,2025,CFS,BS,ifrs-full_OtherCurrentAssets,기타유동자산,7862412848.0
+한국석유공업,2025,CFS,BS,ifrs-full_OtherCurrentFinancialAssets,기타유동금융자산,17268028550.0
+한국석유공업,2025,CFS,BS,ifrs-full_TradeAndOtherCurrentReceivables,매출채권및기타수취채권,119276560342.0
+한국석유공업,2025,CFS,BS,ifrs-full_NoncurrentAssets,비유동자산,225373436432.0
+한국석유공업,2025,CFS,BS,ifrs-full_DeferredTaxAssets,이연법인세자산,304851965.0
+한국석유공업,2025,CFS,BS,ifrs-full_IntangibleAssetsAndGoodwill,무형자산,9701775638.0
+한국석유공업,2025,CFS,BS,ifrs-full_InvestmentProperty,투자부동산,20116056953.0
+한국석유공업,2025,CFS,BS,ifrs-full_InvestmentsInAssociatesAccountedForUsingEquityMethod,관계기업투자주식,1124335131.0
+한국석유공업,2025,CFS,BS,ifrs-full_InvestmentsInJointVenturesAccountedForUsingEquityMethod,공동기업투자주식,1818500529.0
+한국석유공업,2025,CFS,BS,ifrs-full_OtherNoncurrentAssets,기타비유동자산,444150624.0
+한국석유공업,2025,CFS,BS,ifrs-full_OtherNoncurrentFinancialAssets,기타비유동금융자산,6967460613.0
+한국석유공업,2025,CFS,BS,ifrs-full_PropertyPlantAndEquipment,유형자산,183952677048.0
+한국석유공업,2025,CFS,BS,ifrs-full_RightofuseAssets,사용권자산,943627931.0
+한국석유공업,2025,CFS,BS,ifrs-full_Equity,자본총계,206027005851.0
+한국석유공업,2025,CFS,BS,ifrs-full_EquityAttributableToOwnersOfParent,지배기업 소유주지분,204299263024.0
+한국석유공업,2025,CFS,BS,dart_CapitalSurplus,자본잉여금,7638913958.0
+한국석유공업,2025,CFS,BS,dart_ElementsOfOtherStockholdersEquity,기타자본구성요소,-406291781.0
+한국석유공업,2025,CFS,BS,ifrs-full_AccumulatedOtherComprehensiveIncome,기타포괄손익누계액,1510033703.0
+한국석유공업,2025,CFS,BS,ifrs-full_IssuedCapital,자본금,6347060000.0
+한국석유공업,2025,CFS,BS,ifrs-full_RetainedEarnings,이익잉여금,189209547144.0
+한국석유공업,2025,CFS,BS,ifrs-full_NoncontrollingInterests,비지배지분,1727742827.0
+한국석유공업,2025,CFS,BS,ifrs-full_EquityAndLiabilities,부채및자본총계,413045650887.0
+한국석유공업,2025,CFS,BS,ifrs-full_CurrentLiabilities,유동부채,137340879745.0
+한국석유공업,2025,CFS,BS,ifrs-full_CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings,단기차입금 등,93633704656.0
+한국석유공업,2025,CFS,BS,ifrs-full_CurrentLeaseLiabilities,유동 리스부채,546677340.0
+한국석유공업,2025,CFS,BS,ifrs-full_CurrentTaxLiabilities,당기법인세부채,855877191.0
+한국석유공업,2025,CFS,BS,ifrs-full_OtherCurrentFinancialLiabilities,기타유동금융부채,320758025.0
+한국석유공업,2025,CFS,BS,ifrs-full_OtherCurrentLiabilities,기타 유동부채,1319232666.0
+한국석유공업,2025,CFS,BS,ifrs-full_TradeAndOtherCurrentPayables,매입채무및기타지급채무,40664629867.0
+한국석유공업,2025,CFS,BS,ifrs-full_Liabilities,부채총계,207018645036.0
+한국석유공업,2025,CFS,BS,ifrs-full_NoncurrentLiabilities,비유동부채,69677765291.0
+한국석유공업,2025,CFS,BS,ifrs-full_DeferredTaxLiabilities,이연법인세부채,22942811561.0
+한국석유공업,2025,CFS,BS,ifrs-full_LongtermBorrowings,장기차입금 등,43199368850.0
+한국석유공업,2025,CFS,BS,ifrs-full_NoncurrentLeaseLiabilities,비유동 리스부채,433387603.0
+한국석유공업,2025,CFS,BS,ifrs-full_NoncurrentRecognisedLiabilitiesDefinedBenefitPlan,순확정급여부채,2645668.0
+한국석유공업,2025,CFS,BS,ifrs-full_OtherNoncurrentFinancialLiabilities,기타비유동금융부채,3099551609.0
+한국석유공업,2025,CFS,BS,ifrs-full_OtherNoncurrentLiabilities,기타비유동지급채무,0.0
+한국석유공업,2025,CFS,CIS,dart_LossesOfAssociatesAndJointVenturesAccountedForUsingEquityMethod,지분법손실,997300489.0
+한국석유공업,2025,CFS,CIS,dart_NonOperatingExpense,기타비용,389853870.0
+한국석유공업,2025,CFS,CIS,dart_NonOperatingIncome,기타수익,301236550.0
+한국석유공업,2025,CFS,CIS,dart_OperatingIncomeLoss,영업이익,11844186456.0
+한국석유공업,2025,CFS,CIS,dart_ProfitsOfAssociatesAndJointVenturesAccountedForUsingEquityMethod,지분법이익,0.0
+한국석유공업,2025,CFS,CIS,ifrs-full_ComprehensiveIncome,당기총포괄손익,5214325409.0
+한국석유공업,2025,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToNoncontrollingInterests,비지배지분,-35791542.0
+한국석유공업,2025,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToOwnersOfParent,지배기업 소유주지분,5250116951.0
+한국석유공업,2025,CFS,CIS,ifrs-full_CostOfSales,매출원가,632354556200.0
+한국석유공업,2025,CFS,CIS,ifrs-full_BasicEarningsLossPerShare,기본및희석주당순이익,412.0
+한국석유공업,2025,CFS,CIS,ifrs-full_FinanceCosts,금융비용,11354846683.0
+한국석유공업,2025,CFS,CIS,ifrs-full_FinanceIncome,금융수익,8168160849.0
+한국석유공업,2025,CFS,CIS,ifrs-full_GrossProfit,매출총이익,64571678673.0
+한국석유공업,2025,CFS,CIS,ifrs-full_IncomeTaxExpenseContinuingOperations,법인세비용(수익),2498696794.0
+한국석유공업,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncome,기타포괄손익,141439390.0
+한국석유공업,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillBeReclassifiedToProfitOrLossNetOfTax,후속적으로 당기손익으로 재분류되는 항목,545556110.0
+한국석유공업,2025,CFS,CIS,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업환산차이,481449033.0
+한국석유공업,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxCashFlowHedges,파생상품평가손익,0.0
+한국석유공업,2025,CFS,CIS,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,지분법외화환산차이,64107077.0
+한국석유공업,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillNotBeReclassifiedToProfitOrLossNetOfTax,후속적으로 당기손익으로 재분류되지 않는항목,-404116720.0
+한국석유공업,2025,CFS,CIS,dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치측정금융자산평가손익,215800620.0
+한국석유공업,2025,CFS,CIS,dart_OtherComprehensiveIncomeNetOfTaxDisposalOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치측정금융자산처분손익,0.0
+한국석유공업,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,154377090.0
+한국석유공업,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRevaluation,재평가잉여금,-774294430.0
+한국석유공업,2025,CFS,CIS,ifrs-full_ProfitLoss,당기순이익(손실),5072886019.0
+한국석유공업,2025,CFS,CIS,ifrs-full_ProfitLossAttributableToNoncontrollingInterests,비지배지분,-140576640.0
+한국석유공업,2025,CFS,CIS,ifrs-full_ProfitLossAttributableToOwnersOfParent,지배기업 소유주지분,5213462659.0
+한국석유공업,2025,CFS,CIS,ifrs-full_ProfitLossBeforeTax,법인세비용차감전순이익(손실),7571582813.0
+한국석유공업,2025,CFS,CIS,ifrs-full_Revenue,매출액,696926234873.0
+한국석유공업,2025,CFS,CIS,ifrs-full_SellingGeneralAndAdministrativeExpense,판매비와관리비,52727492217.0
+한국석유공업,2025,CFS,CF,dart_CashAndCashEquivalentsAtBeginningOfPeriodCf,기초현금및현금성자산,17815808044.0
+한국석유공업,2025,CFS,CF,dart_CashAndCashEquivalentsAtEndOfPeriodCf,기말현금및현금성자산,9636333344.0
+한국석유공업,2025,CFS,CF,ifrs-full_CashFlowsFromUsedInFinancingActivities,재무활동현금흐름,23386499649.0
+한국석유공업,2025,CFS,CF,dart_AcquisitionOfTreasuryShares,자기주식의 취득,0.0
+한국석유공업,2025,CFS,CF,dart_DecreaseInGuaranteeDepositsAsFinancialActivities,임대보증금의 감소,51840000.0
+한국석유공업,2025,CFS,CF,dart_IncreaseInGuaranteeDepositsAsFinancialActivities,임대보증금의 증가,150000000.0
+한국석유공업,2025,CFS,CF,dart_PaymentsOfFinanceLeaseLiabilitiesClassifiedAsFinancingActivities,리스부채의 상환,601143732.0
+한국석유공업,2025,CFS,CF,dart_ProceedsFromConsolidatedCapitalTransactions,예수금의 증가,0.0
+한국석유공업,2025,CFS,CF,dart_ProceedsFromConvertibleBonds,전환사채의 증가,20000000000.0
+한국석유공업,2025,CFS,CF,dart_ProceedsFromExchangeableBond,교환사채의 증가,0.0
+한국석유공업,2025,CFS,CF,dart_ProceedsFromLongTermBorrowings,장기차입금의 차입,20466220000.0
+한국석유공업,2025,CFS,CF,dart_ProceedsFromShortTermBorrowings,단기차입금의 차입,277885308230.0
+한국석유공업,2025,CFS,CF,dart_RepaymentsOfShortTermBorrowings,단기차입금의 상환,284537319744.0
+한국석유공업,2025,CFS,CF,-표준계정코드 미사용-,공급자금융약정으로 차입,174192847378.0
+한국석유공업,2025,CFS,CF,-표준계정코드 미사용-,공급자금융약정으로 상환,183359680241.0
+한국석유공업,2025,CFS,CF,ifrs-full_DividendsPaidClassifiedAsFinancingActivities,배당금지급,1517069520.0
+한국석유공업,2025,CFS,CF,ifrs-full_ProceedsFromChangesInOwnershipInterestsInSubsidiaries,비지배지분의 증가,759177278.0
+한국석유공업,2025,CFS,CF,ifrs-full_CashFlowsFromUsedInInvestingActivities,투자활동으로 인한 현금흐름,-38597693221.0
+한국석유공업,2025,CFS,CF,dart_DecreaseInGuaranteeDeposits,보증금의 회수,461954528.0
+한국석유공업,2025,CFS,CF,dart_DecreaseInLoans,단기대여금의 감소,838595126.0
+한국석유공업,2025,CFS,CF,dart_IncreaseInGuaranteeDeposits,보증금의 지출,633767106.0
+한국석유공업,2025,CFS,CF,dart_IncreaseInLoans,단기대여금의 증가,0.0
+한국석유공업,2025,CFS,CF,dart_ProceedsFromSalesOfFairValueFinancialAsset,당기손익-공정가치측정 금융자산의 처분,4877424803.0
+한국석유공업,2025,CFS,CF,dart_ProceedsFromSalesOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities,상각후원가측정금융자산의 처분,29000000.0
+한국석유공업,2025,CFS,CF,dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치측정금융자산의처분,300000000.0
+한국석유공업,2025,CFS,CF,dart_ProceedsFromSalesOfLoansAndReceivables,미수금의 회수,0.0
+한국석유공업,2025,CFS,CF,dart_PurchaseOfFairValueFinancialAsset,당기손익-공정가치측정 금융자산의 취득,4043707796.0
+한국석유공업,2025,CFS,CF,dart_PurchaseOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities,상각후원가측정금융자산의취득 - 투자활동,389000000.0
+한국석유공업,2025,CFS,CF,dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치측정금융자산의취득,0.0
+한국석유공업,2025,CFS,CF,dart_PurchaseOfInvestmentsInSubsidiariesJointVenturesAndAssociates,관계기업투자주식의 취득,0.0
+한국석유공업,2025,CFS,CF,-표준계정코드 미사용-,수입보증금의 감소,0.0
+한국석유공업,2025,CFS,CF,-표준계정코드 미사용-,수입보증금의 증가,0.0
+한국석유공업,2025,CFS,CF,ifrs-full_CashFlowsFromLosingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities,종속기업투자주식의 처분,0.0
+한국석유공업,2025,CFS,CF,ifrs-full_OtherCashPaymentsToAcquireInterestsInJointVenturesClassifiedAsInvestingActivities,공동기업투자주식의 취득,2000000000.0
+한국석유공업,2025,CFS,CF,ifrs-full_ProceedsFromGovernmentGrantsClassifiedAsInvestingActivities,국고보조금 수취,560000000.0
+한국석유공업,2025,CFS,CF,ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 처분,186363636.0
+한국석유공업,2025,CFS,CF,ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 처분,190183909.0
+한국석유공업,2025,CFS,CF,ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 취득,378140000.0
+한국석유공업,2025,CFS,CF,ifrs-full_PurchaseOfInvestmentProperty,투자부동산의 취득,149773080.0
+한국석유공업,2025,CFS,CF,ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 취득,38446827241.0
+한국석유공업,2025,CFS,CF,ifrs-full_CashFlowsFromUsedInOperatingActivities,영업활동으로 인한 현금흐름,6570319290.0
+한국석유공업,2025,CFS,CF,ifrs-full_CashFlowsFromUsedInOperations,영업에서 창출된 현금흐름,11696858896.0
+한국석유공업,2025,CFS,CF,dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities,영업활동으로 인한 자산 부채의 변동,-9412134563.0
+한국석유공업,2025,CFS,CF,ifrs-full_AdjustmentsForReconcileProfitLoss,비현금항목의 조정,16036107440.0
+한국석유공업,2025,CFS,CF,ifrs-full_ProfitLoss,당기순이익(손실),5072886019.0
+한국석유공업,2025,CFS,CF,ifrs-full_DividendsReceivedClassifiedAsOperatingActivities,배당금수입,127100829.0
+한국석유공업,2025,CFS,CF,ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities,법인세부담액,816692882.0
+한국석유공업,2025,CFS,CF,ifrs-full_InterestPaidClassifiedAsOperatingActivities,이자지급,4781250166.0
+한국석유공업,2025,CFS,CF,ifrs-full_InterestReceivedClassifiedAsOperatingActivities,이자수취,344302613.0
+한국석유공업,2025,CFS,CF,ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents,외화표시 현금및현금성자산의 환율변동효과,461399582.0
+한국석유공업,2025,CFS,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalents,현금및현금성자산의순증가(감소),-8179474700.0
+한국석유공업,2025,CFS,SCE,dart_CompoundFinancialInstrumentIssue,교환사채의 발행,0.0
+한국석유공업,2025,CFS,SCE,dart_CompoundFinancialInstrumentIssue,교환사채의 발행,0.0
+한국석유공업,2025,CFS,SCE,dart_CompoundFinancialInstrumentIssue,교환사채의 발행,0.0
+한국석유공업,2025,CFS,SCE,dart_CompoundFinancialInstrumentIssue,교환사채의 발행,0.0
+한국석유공업,2025,CFS,SCE,dart_CompoundFinancialInstrumentIssue,교환사채의 발행,0.0
+한국석유공업,2025,CFS,SCE,dart_CompoundFinancialInstrumentIssue,교환사채의 발행,0.0
+한국석유공업,2025,CFS,SCE,dart_CompoundFinancialInstrumentIssue,교환사채의 발행,0.0
+한국석유공업,2025,CFS,SCE,dart_CompoundFinancialInstrumentIssue,교환사채의 발행,0.0
+한국석유공업,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,197577357210.0
+한국석유공업,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-993092366.0
+한국석유공업,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,198570449576.0
+한국석유공업,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,230012235.0
+한국석유공업,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,186896099670.0
+한국석유공업,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,6347060000.0
+한국석유공업,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,5733047655.0
+한국석유공업,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-635769984.0
+한국석유공업,2025,CFS,SCE,dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfInvestmentsInEquityInstruments,기타포괄손익-공정가치측정지분증권평가손익,215800620.0
+한국석유공업,2025,CFS,SCE,dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfInvestmentsInEquityInstruments,기타포괄손익-공정가치측정지분증권평가손익,0.0
+한국석유공업,2025,CFS,SCE,dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfInvestmentsInEquityInstruments,기타포괄손익-공정가치측정지분증권평가손익,215800620.0
+한국석유공업,2025,CFS,SCE,dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfInvestmentsInEquityInstruments,기타포괄손익-공정가치측정지분증권평가손익,215800620.0
+한국석유공업,2025,CFS,SCE,dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfInvestmentsInEquityInstruments,기타포괄손익-공정가치측정지분증권평가손익,0.0
+한국석유공업,2025,CFS,SCE,dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfInvestmentsInEquityInstruments,기타포괄손익-공정가치측정지분증권평가손익,0.0
+한국석유공업,2025,CFS,SCE,dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfInvestmentsInEquityInstruments,기타포괄손익-공정가치측정지분증권평가손익,0.0
+한국석유공업,2025,CFS,SCE,dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfInvestmentsInEquityInstruments,기타포괄손익-공정가치측정지분증권평가손익,0.0
+한국석유공업,2025,CFS,SCE,dart_OtherComprehensiveIncomeNetOfTaxDisposalOfInvestmentsInEquityInstruments,기타포괄손익-공정가치측정지분증권처분손익,0.0
+한국석유공업,2025,CFS,SCE,dart_OtherComprehensiveIncomeNetOfTaxDisposalOfInvestmentsInEquityInstruments,기타포괄손익-공정가치측정지분증권처분손익,0.0
+한국석유공업,2025,CFS,SCE,dart_OtherComprehensiveIncomeNetOfTaxDisposalOfInvestmentsInEquityInstruments,기타포괄손익-공정가치측정지분증권처분손익,0.0
+한국석유공업,2025,CFS,SCE,dart_OtherComprehensiveIncomeNetOfTaxDisposalOfInvestmentsInEquityInstruments,기타포괄손익-공정가치측정지분증권처분손익,0.0
+한국석유공업,2025,CFS,SCE,dart_OtherComprehensiveIncomeNetOfTaxDisposalOfInvestmentsInEquityInstruments,기타포괄손익-공정가치측정지분증권처분손익,0.0
+한국석유공업,2025,CFS,SCE,dart_OtherComprehensiveIncomeNetOfTaxDisposalOfInvestmentsInEquityInstruments,기타포괄손익-공정가치측정지분증권처분손익,0.0
+한국석유공업,2025,CFS,SCE,dart_OtherComprehensiveIncomeNetOfTaxDisposalOfInvestmentsInEquityInstruments,기타포괄손익-공정가치측정지분증권처분손익,0.0
+한국석유공업,2025,CFS,SCE,dart_OtherComprehensiveIncomeNetOfTaxDisposalOfInvestmentsInEquityInstruments,기타포괄손익-공정가치측정지분증권처분손익,0.0
+한국석유공업,2025,CFS,SCE,dart_ReclassificationAdjustments,기타포괄손익의 자본내 대체,0.0
+한국석유공업,2025,CFS,SCE,dart_ReclassificationAdjustments,기타포괄손익의 자본내 대체,0.0
+한국석유공업,2025,CFS,SCE,dart_ReclassificationAdjustments,기타포괄손익의 자본내 대체,0.0
+한국석유공업,2025,CFS,SCE,dart_ReclassificationAdjustments,기타포괄손익의 자본내 대체,763028325.0
+한국석유공업,2025,CFS,SCE,dart_ReclassificationAdjustments,기타포괄손익의 자본내 대체,-763028325.0
+한국석유공업,2025,CFS,SCE,dart_ReclassificationAdjustments,기타포괄손익의 자본내 대체,0.0
+한국석유공업,2025,CFS,SCE,dart_ReclassificationAdjustments,기타포괄손익의 자본내 대체,0.0
+한국석유공업,2025,CFS,SCE,dart_ReclassificationAdjustments,기타포괄손익의 자본내 대체,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_DividendsPaid,배당금지급,1517069520.0
+한국석유공업,2025,CFS,SCE,ifrs-full_DividendsPaid,배당금지급,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_DividendsPaid,배당금지급,1517069520.0
+한국석유공업,2025,CFS,SCE,ifrs-full_DividendsPaid,배당금지급,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_DividendsPaid,배당금지급,1517069520.0
+한국석유공업,2025,CFS,SCE,ifrs-full_DividendsPaid,배당금지급,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_DividendsPaid,배당금지급,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_DividendsPaid,배당금지급,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_Equity,자본총계,206027005851.0
+한국석유공업,2025,CFS,SCE,ifrs-full_Equity,자본총계,1727742827.0
+한국석유공업,2025,CFS,SCE,ifrs-full_Equity,자본총계,204299263024.0
+한국석유공업,2025,CFS,SCE,ifrs-full_Equity,자본총계,1510033703.0
+한국석유공업,2025,CFS,SCE,ifrs-full_Equity,자본총계,189209547144.0
+한국석유공업,2025,CFS,SCE,ifrs-full_Equity,자본총계,6347060000.0
+한국석유공업,2025,CFS,SCE,ifrs-full_Equity,자본총계,7638913958.0
+한국석유공업,2025,CFS,SCE,ifrs-full_Equity,자본총계,-406291781.0
+한국석유공업,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속기업 지분변동,2846526449.0
+한국석유공업,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속기업 지분변동,2756626735.0
+한국석유공업,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속기업 지분변동,89899714.0
+한국석유공업,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속기업 지분변동,-139578489.0
+한국석유공업,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속기업 지분변동,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속기업 지분변동,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속기업 지분변동,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속기업 지분변동,229478203.0
+한국석유공업,2025,CFS,SCE,ifrs-full_IssueOfConvertibleInstruments,전환사채의 발행,1905866303.0
+한국석유공업,2025,CFS,SCE,ifrs-full_IssueOfConvertibleInstruments,전환사채의 발행,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_IssueOfConvertibleInstruments,전환사채의 발행,1905866303.0
+한국석유공업,2025,CFS,SCE,ifrs-full_IssueOfConvertibleInstruments,전환사채의 발행,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_IssueOfConvertibleInstruments,전환사채의 발행,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_IssueOfConvertibleInstruments,전환사채의 발행,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_IssueOfConvertibleInstruments,전환사채의 발행,1905866303.0
+한국석유공업,2025,CFS,SCE,ifrs-full_IssueOfConvertibleInstruments,전환사채의 발행,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxCashFlowHedges,파생상품평가손익,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxCashFlowHedges,파생상품평가손익,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxCashFlowHedges,파생상품평가손익,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxCashFlowHedges,파생상품평가손익,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxCashFlowHedges,파생상품평가손익,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxCashFlowHedges,파생상품평가손익,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxCashFlowHedges,파생상품평가손익,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxCashFlowHedges,파생상품평가손익,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation,해외사업환산손익,481449033.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation,해외사업환산손익,104785098.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation,해외사업환산손익,376663935.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation,해외사업환산손익,376663935.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation,해외사업환산손익,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation,해외사업환산손익,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation,해외사업환산손익,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation,해외사업환산손익,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,154377090.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,154377090.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,154377090.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정요소,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRevaluation,재평가잉여금,-774294430.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRevaluation,재평가잉여금,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRevaluation,재평가잉여금,-774294430.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRevaluation,재평가잉여금,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRevaluation,재평가잉여금,-774294430.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRevaluation,재평가잉여금,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRevaluation,재평가잉여금,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRevaluation,재평가잉여금,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),5072886019.0
+한국석유공업,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-140576640.0
+한국석유공업,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),5213462659.0
+한국석유공업,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),5213462659.0
+한국석유공업,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_PurchaseOfTreasuryShares,자기주식의 취득,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_PurchaseOfTreasuryShares,자기주식의 취득,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_PurchaseOfTreasuryShares,자기주식의 취득,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_PurchaseOfTreasuryShares,자기주식의 취득,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_PurchaseOfTreasuryShares,자기주식의 취득,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_PurchaseOfTreasuryShares,자기주식의 취득,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_PurchaseOfTreasuryShares,자기주식의 취득,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_PurchaseOfTreasuryShares,자기주식의 취득,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식 처분,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식 처분,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식 처분,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식 처분,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식 처분,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식 처분,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식 처분,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_SaleOrIssueOfTreasuryShares,자기주식 처분,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,지분법외화환산차이,64107077.0
+한국석유공업,2025,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,지분법외화환산차이,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,지분법외화환산차이,64107077.0
+한국석유공업,2025,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,지분법외화환산차이,64107077.0
+한국석유공업,2025,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,지분법외화환산차이,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,지분법외화환산차이,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,지분법외화환산차이,0.0
+한국석유공업,2025,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,지분법외화환산차이,0.0
+인텔리안테크,2023,CFS,BS,ifrs-full_Assets,자산총계,453689167828.0
+인텔리안테크,2023,CFS,BS,ifrs-full_CurrentAssets,유동자산,283330105830.0
+인텔리안테크,2023,CFS,BS,dart_CurrentDerivativeAsset,파생상품자산,
+인텔리안테크,2023,CFS,BS,-표준계정코드 미사용-,유동성보증금,387401044.0
+인텔리안테크,2023,CFS,BS,ifrs-full_CashAndCashEquivalents,현금및현금성자산,55948737642.0
+인텔리안테크,2023,CFS,BS,ifrs-full_CurrentContractAssets,계약자산,
+인텔리안테크,2023,CFS,BS,ifrs-full_Inventories,유동재고자산,82665416238.0
+인텔리안테크,2023,CFS,BS,ifrs-full_OtherCurrentAssets,기타유동자산,9213854275.0
+인텔리안테크,2023,CFS,BS,ifrs-full_ShorttermDepositsNotClassifiedAsCashEquivalents,단기금융상품,66353660449.0
+인텔리안테크,2023,CFS,BS,ifrs-full_TradeAndOtherCurrentReceivables,매출채권 및 기타유동채권,68761036182.0
+인텔리안테크,2023,CFS,BS,ifrs-full_NoncurrentAssets,비유동자산,170359061998.0
+인텔리안테크,2023,CFS,BS,dart_LongTermDepositsNotClassifiedAsCashEquivalents,장기금융상품,1800000.0
+인텔리안테크,2023,CFS,BS,dart_LongTermDepositsProvidedGross,보증금,2528599275.0
+인텔리안테크,2023,CFS,BS,dart_LongTermTradeAndOtherNonCurrentReceivablesGross,장기매출채권 및 기타채권,472783038.0
+인텔리안테크,2023,CFS,BS,dart_NonCurrentFairValueFinancialAsset,당기손익인식금융자산,15113159411.0
+인텔리안테크,2023,CFS,BS,dart_NonCurrentFirmCommitmentAsset,장기계약자산,800713603.0
+인텔리안테크,2023,CFS,BS,ifrs-full_DeferredTaxAssets,이연법인세자산,10952810401.0
+인텔리안테크,2023,CFS,BS,ifrs-full_IntangibleAssetsOtherThanGoodwill,무형자산,26961022464.0
+인텔리안테크,2023,CFS,BS,ifrs-full_PropertyPlantAndEquipment,유형자산,113528173806.0
+인텔리안테크,2023,CFS,BS,ifrs-full_Equity,자본총계,275032308474.0
+인텔리안테크,2023,CFS,BS,ifrs-full_EquityAttributableToOwnersOfParent,지배기업의 소유주에게 귀속되는 자본,275032308474.0
+인텔리안테크,2023,CFS,BS,dart_CapitalSurplus,자본잉여금,209835510317.0
+인텔리안테크,2023,CFS,BS,dart_ElementsOfOtherStockholdersEquity,기타자본,-1440937831.0
+인텔리안테크,2023,CFS,BS,ifrs-full_IssuedCapital,자본금,5366667000.0
+인텔리안테크,2023,CFS,BS,ifrs-full_RetainedEarnings,이익잉여금(결손금),61271068988.0
+인텔리안테크,2023,CFS,BS,ifrs-full_EquityAndLiabilities,자본과부채총계,453689167828.0
+인텔리안테크,2023,CFS,BS,ifrs-full_CurrentLiabilities,유동부채,101749213445.0
+인텔리안테크,2023,CFS,BS,dart_CurrentDerivativeLiabilities,파생상품부채,
+인텔리안테크,2023,CFS,BS,-표준계정코드 미사용-,유동성리스부채,2988382013.0
+인텔리안테크,2023,CFS,BS,ifrs-full_CurrentPortionOfLongtermBorrowings,비유동차입금의 유동성 대체 부분,10471645296.0
+인텔리안테크,2023,CFS,BS,ifrs-full_OtherCurrentLiabilities,기타 유동부채,4831126862.0
+인텔리안테크,2023,CFS,BS,ifrs-full_ShorttermBorrowings,유동 차입금,50619664720.0
+인텔리안테크,2023,CFS,BS,ifrs-full_TradeAndOtherCurrentPayables,매입채무 및 기타채무,32838394554.0
+인텔리안테크,2023,CFS,BS,ifrs-full_Liabilities,부채총계,178656859354.0
+인텔리안테크,2023,CFS,BS,ifrs-full_NoncurrentLiabilities,비유동부채,76907645909.0
+인텔리안테크,2023,CFS,BS,dart_LongTermBorrowingsGross,장기차입금,48511443536.0
+인텔리안테크,2023,CFS,BS,dart_LongTermTradeAndOtherNonCurrentPayables,장기매입채무 및 기타비유동채무,357372151.0
+인텔리안테크,2023,CFS,BS,dart_NonCurrentProvisionsForProductWarranties,판매보증충당부채,3165729031.0
+인텔리안테크,2023,CFS,BS,dart_PostemploymentBenefitObligations,순확정급여부채,13019727221.0
+인텔리안테크,2023,CFS,BS,-표준계정코드 미사용-,리스부채,11069554517.0
+인텔리안테크,2023,CFS,BS,ifrs-full_LongtermProvisionForDecommissioningRestorationAndRehabilitationCosts,복구충당부채,484214508.0
+인텔리안테크,2023,CFS,BS,ifrs-full_OtherNoncurrentLiabilities,기타 비유동 부채,299604945.0
+인텔리안테크,2023,CFS,CIS,dart_OperatingIncomeLoss,영업이익(손실),10725550527.0
+인텔리안테크,2023,CFS,CIS,dart_OtherGains,기타수익,10375409026.0
+인텔리안테크,2023,CFS,CIS,dart_OtherLosses,기타비용,11312261844.0
+인텔리안테크,2023,CFS,CIS,dart_TotalSellingGeneralAdministrativeExpenses,판매비와관리비,111664996232.0
+인텔리안테크,2023,CFS,CIS,ifrs-full_ComprehensiveIncome,총포괄이익,5849130103.0
+인텔리안테크,2023,CFS,CIS,ifrs-full_CostOfSales,매출원가,182652300292.0
+인텔리안테크,2023,CFS,CIS,ifrs-full_BasicEarningsLossPerShare,기본주당이익(손실),572.0
+인텔리안테크,2023,CFS,CIS,ifrs-full_DilutedEarningsLossPerShare,희석주당이익(손실),572.0
+인텔리안테크,2023,CFS,CIS,ifrs-full_FinanceCosts,금융비용,6703804808.0
+인텔리안테크,2023,CFS,CIS,ifrs-full_FinanceIncome,금융수익,4071243916.0
+인텔리안테크,2023,CFS,CIS,ifrs-full_GrossProfit,매출총이익,122390546759.0
+인텔리안테크,2023,CFS,CIS,ifrs-full_IncomeTaxExpenseContinuingOperations,법인세비용(수익),1623710445.0
+인텔리안테크,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncome,기타포괄손익,316703731.0
+인텔리안테크,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillBeReclassifiedToProfitOrLossNetOfTax,당기손익으로 재분류되는 항목,376283772.0
+인텔리안테크,2023,CFS,CIS,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산외환차이(세후기타포괄손익),376283772.0
+인텔리안테크,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillNotBeReclassifiedToProfitOrLossNetOfTax,당기손익으로 재분류되지 않는항목(세후기타포괄손익),-59580041.0
+인텔리안테크,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정손익(세후기타포괄손익),-59580041.0
+인텔리안테크,2023,CFS,CIS,ifrs-full_ProfitLoss,당기순이익(손실),5532426372.0
+인텔리안테크,2023,CFS,CIS,ifrs-full_ProfitLossAttributableToOwnersOfParent,지배기업 소유주지분,5532426372.0
+인텔리안테크,2023,CFS,CIS,ifrs-full_ProfitLossBeforeTax,법인세비용차감전순이익(손실),7156136817.0
+인텔리안테크,2023,CFS,CIS,ifrs-full_Revenue,매출액,305042847051.0
+인텔리안테크,2023,CFS,CF,dart_CashAndCashEquivalentsAtBeginningOfPeriodCf,기초현금및현금성자산,24414571347.0
+인텔리안테크,2023,CFS,CF,dart_CashAndCashEquivalentsAtEndOfPeriodCf,기말현금및현금성자산,55948737642.0
+인텔리안테크,2023,CFS,CF,-표준계정코드 미사용-,현금및현금성자산의환율변동효과,295770589.0
+인텔리안테크,2023,CFS,CF,ifrs-full_CashFlowsFromUsedInFinancingActivities,재무활동현금흐름,88973994168.0
+인텔리안테크,2023,CFS,CF,dart_AcquisitionOfTreasuryShares,자기주식의 취득으로 인한 현금의 유출,
+인텔리안테크,2023,CFS,CF,dart_IncreaseInGuaranteeDepositsAsFinancialActivities,임대보증금의 증가,
+인텔리안테크,2023,CFS,CF,dart_PaymentsOfFinanceLeaseLiabilitiesClassifiedAsFinancingActivities,리스부채의상환,3375067268.0
+인텔리안테크,2023,CFS,CF,dart_ProceedsFromExerciseOfShareOptions,주식선택권행사로 인한 현금유입,416437072.0
+인텔리안테크,2023,CFS,CF,dart_ProceedsFromLongTermBorrowings,장기차입금의 차입,21000000000.0
+인텔리안테크,2023,CFS,CF,dart_ProceedsFromShortTermBorrowings,단기차입금의 차입,123485812454.0
+인텔리안테크,2023,CFS,CF,dart_RepaymentsOfShortTermBorrowings,단기차입금의 상환,136823697335.0
+인텔리안테크,2023,CFS,CF,-표준계정코드 미사용-,유동성장기부채의상환,4532355676.0
+인텔리안테크,2023,CFS,CF,-표준계정코드 미사용-,유상증자,89154328524.0
+인텔리안테크,2023,CFS,CF,ifrs-full_DividendsPaidClassifiedAsFinancingActivities,배당금지급,894517000.0
+인텔리안테크,2023,CFS,CF,ifrs-full_ProceedsFromGovernmentGrantsClassifiedAsFinancingActivities,정부보조금의 수령,543053397.0
+인텔리안테크,2023,CFS,CF,ifrs-full_CashFlowsFromUsedInInvestingActivities,투자활동현금흐름,-87553880303.0
+인텔리안테크,2023,CFS,CF,dart_DecreaseInGuaranteeDeposits,보증금의 감소,106903750.0
+인텔리안테크,2023,CFS,CF,dart_IncreaseInGuaranteeDeposits,임차보증금의 증가,414253975.0
+인텔리안테크,2023,CFS,CF,dart_ProceedsFromSalesOfFairValueFinancialAsset,당기손익인식금융자산의 처분,4317840575.0
+인텔리안테크,2023,CFS,CF,dart_ProceedsFromSalesOfLongTermFinancialInstruments,장기금융상품의 감소,324055780.0
+인텔리안테크,2023,CFS,CF,dart_ProceedsFromSalesOfShortTermFinancialInstruments,단기금융상품의 감소,94991818961.0
+인텔리안테크,2023,CFS,CF,dart_PurchaseOfFairValueFinancialAsset,당기손익인식금융자산의 취득,324470000.0
+인텔리안테크,2023,CFS,CF,dart_PurchaseOfLongTermFinancialInstruments,장기금융상품의 취득,14127840.0
+인텔리안테크,2023,CFS,CF,dart_PurchaseOfShortTermFinancialInstruments,단기금융상품의 취득,155559491465.0
+인텔리안테크,2023,CFS,CF,-표준계정코드 미사용-,파생상품으로인한증가,758400000.0
+인텔리안테크,2023,CFS,CF,-표준계정코드 미사용-,기타채권의증가,-4650449596.0
+인텔리안테크,2023,CFS,CF,-표준계정코드 미사용-,파생상품으로인한감소,
+인텔리안테크,2023,CFS,CF,-표준계정코드 미사용-,기타채권의감소,4703972588.0
+인텔리안테크,2023,CFS,CF,ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 처분,47631806.0
+인텔리안테크,2023,CFS,CF,ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 취득,13695479554.0
+인텔리안테크,2023,CFS,CF,ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 취득,16629431333.0
+인텔리안테크,2023,CFS,CF,ifrs-full_CashFlowsFromUsedInOperatingActivities,영업활동현금흐름,29818281841.0
+인텔리안테크,2023,CFS,CF,dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities,영업활동으로부터창출된현금흐름,30153791773.0
+인텔리안테크,2023,CFS,CF,ifrs-full_DividendsReceivedClassifiedAsOperatingActivities,배당금수취(영업),
+인텔리안테크,2023,CFS,CF,ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities,법인세환급(납부),2450651600.0
+인텔리안테크,2023,CFS,CF,ifrs-full_InterestPaidClassifiedAsOperatingActivities,이자지급(영업),5221588273.0
+인텔리안테크,2023,CFS,CF,ifrs-full_InterestReceivedClassifiedAsOperatingActivities,이자수취,1804303569.0
+인텔리안테크,2023,CFS,CF,ifrs-full_ProfitLoss,당기순이익(손실),5532426372.0
+인텔리안테크,2023,CFS,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalents,현금및현금성자산의순증가(감소),31238395706.0
+인텔리안테크,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,178704301467.0
+인텔리안테크,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,178704301467.0
+인텔리안테크,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-2979347943.0
+인텔리안테크,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,56692739657.0
+인텔리안테크,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,4591834500.0
+인텔리안테크,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,120399075253.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,총포괄손익 소계:,376283772.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,총포괄손익 소계:,5472846331.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,총포괄손익 소계:,5849130103.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,총포괄손익 소계:,5849130103.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,주식선택권,1802628308.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,주식선택권,1802628308.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,주식선택권,1802628308.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,연차배당,-894517000.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,연차배당,-894517000.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,연차배당,-894517000.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,주식선택권행사,416437072.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,주식선택권행사,992785784.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,주식선택권행사,1832500.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,주식선택권행사,-578181212.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,주식선택권행사,416437072.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,유상증자,89154328524.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,유상증자,773000000.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,유상증자,89154328524.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,유상증자,88381328524.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,자기주식 거래로 인한 증감,
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,자기주식 거래로 인한 증감,
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,자기주식 거래로 인한 증감,
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,주식선택권 취소,62320756.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,주식선택권 취소,-62320756.0
+인텔리안테크,2023,CFS,SCE,ifrs-full_Equity,자본총계,5366667000.0
+인텔리안테크,2023,CFS,SCE,ifrs-full_Equity,자본총계,209835510317.0
+인텔리안테크,2023,CFS,SCE,ifrs-full_Equity,자본총계,-1440937831.0
+인텔리안테크,2023,CFS,SCE,ifrs-full_Equity,자본총계,61271068988.0
+인텔리안테크,2023,CFS,SCE,ifrs-full_Equity,자본총계,275032308474.0
+인텔리안테크,2023,CFS,SCE,ifrs-full_Equity,자본총계,275032308474.0
+인텔리안테크,2023,CFS,SCE,ifrs-full_OtherComprehensiveIncome,기타포괄손익,316703731.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,해외사업환산손익,376283772.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,해외사업환산손익,376283772.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,해외사업환산손익,376283772.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,순확정급여부채의 재측정요소,-59580041.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,순확정급여부채의 재측정요소,-59580041.0
+인텔리안테크,2023,CFS,SCE,-표준계정코드 미사용-,순확정급여부채의 재측정요소,-59580041.0
+인텔리안테크,2023,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),5532426372.0
+인텔리안테크,2023,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),5532426372.0
+인텔리안테크,2023,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),5532426372.0
+인텔리안테크,2024,CFS,BS,ifrs-full_Assets,자산총계,440693069678.0
+인텔리안테크,2024,CFS,BS,ifrs-full_CurrentAssets,유동자산,225272824430.0
+인텔리안테크,2024,CFS,BS,-표준계정코드 미사용-,유동성보증금,1832553155.0
+인텔리안테크,2024,CFS,BS,ifrs-full_CashAndCashEquivalents,현금및현금성자산,21486672903.0
+인텔리안테크,2024,CFS,BS,ifrs-full_CurrentContractAssets,계약자산,
+인텔리안테크,2024,CFS,BS,ifrs-full_Inventories,유동재고자산,87223090085.0
+인텔리안테크,2024,CFS,BS,ifrs-full_OtherCurrentAssets,기타유동자산,6249096201.0
+인텔리안테크,2024,CFS,BS,ifrs-full_ShorttermDepositsNotClassifiedAsCashEquivalents,단기금융상품,37682915144.0
+인텔리안테크,2024,CFS,BS,ifrs-full_TradeAndOtherCurrentReceivables,매출채권 및 기타유동채권,70798496942.0
+인텔리안테크,2024,CFS,BS,ifrs-full_NoncurrentAssets,비유동자산,215420245248.0
+인텔리안테크,2024,CFS,BS,dart_LongTermDepositsNotClassifiedAsCashEquivalents,장기금융상품,5400000.0
+인텔리안테크,2024,CFS,BS,dart_LongTermDepositsProvidedGross,보증금,1329617548.0
+인텔리안테크,2024,CFS,BS,dart_LongTermTradeAndOtherNonCurrentReceivablesGross,장기매출채권 및 기타채권,722842384.0
+인텔리안테크,2024,CFS,BS,dart_NonCurrentFairValueFinancialAsset,당기손익인식금융자산,48734766724.0
+인텔리안테크,2024,CFS,BS,dart_NonCurrentFirmCommitmentAsset,장기계약자산,
+인텔리안테크,2024,CFS,BS,ifrs-full_DeferredTaxAssets,이연법인세자산,11571158956.0
+인텔리안테크,2024,CFS,BS,ifrs-full_IntangibleAssetsOtherThanGoodwill,무형자산,38179610314.0
+인텔리안테크,2024,CFS,BS,ifrs-full_PropertyPlantAndEquipment,유형자산,114876849322.0
+인텔리안테크,2024,CFS,BS,ifrs-full_Equity,자본총계,264642289439.0
+인텔리안테크,2024,CFS,BS,ifrs-full_EquityAttributableToOwnersOfParent,지배기업의 소유주에게 귀속되는 자본,264642289439.0
+인텔리안테크,2024,CFS,BS,dart_CapitalSurplus,자본잉여금,210399204955.0
+인텔리안테크,2024,CFS,BS,dart_ElementsOfOtherStockholdersEquity,기타자본,-6319538691.0
+인텔리안테크,2024,CFS,BS,ifrs-full_IssuedCapital,자본금,5366667000.0
+인텔리안테크,2024,CFS,BS,ifrs-full_RetainedEarnings,이익잉여금(결손금),55195956175.0
+인텔리안테크,2024,CFS,BS,ifrs-full_EquityAndLiabilities,자본과부채총계,440693069678.0
+인텔리안테크,2024,CFS,BS,ifrs-full_CurrentLiabilities,유동부채,91670412395.0
+인텔리안테크,2024,CFS,BS,dart_CurrentDerivativeLiabilities,파생상품부채,
+인텔리안테크,2024,CFS,BS,-표준계정코드 미사용-,유동성리스부채,4229391513.0
+인텔리안테크,2024,CFS,BS,ifrs-full_CurrentPortionOfLongtermBorrowings,비유동차입금(사채 포함)의 유동성 대체 부분,4124400000.0
+인텔리안테크,2024,CFS,BS,ifrs-full_OtherCurrentLiabilities,기타 유동부채,6175439236.0
+인텔리안테크,2024,CFS,BS,ifrs-full_ShorttermBorrowings,유동 차입금(사채 포함),49879600000.0
+인텔리안테크,2024,CFS,BS,ifrs-full_TradeAndOtherCurrentPayables,매입채무 및 기타채무,27261581646.0
+인텔리안테크,2024,CFS,BS,ifrs-full_Liabilities,부채총계,176050780239.0
+인텔리안테크,2024,CFS,BS,ifrs-full_NoncurrentLiabilities,비유동부채,84380367844.0
+인텔리안테크,2024,CFS,BS,dart_LongTermBorrowingsGross,"장기차입금(사채 포함), 총액",54051680000.0
+인텔리안테크,2024,CFS,BS,dart_LongTermTradeAndOtherNonCurrentPayables,장기매입채무 및 기타비유동채무,369827649.0
+인텔리안테크,2024,CFS,BS,dart_NonCurrentProvisionsForProductWarranties,판매보증충당부채,3560687268.0
+인텔리안테크,2024,CFS,BS,dart_PostemploymentBenefitObligations,순확정급여부채,12980939086.0
+인텔리안테크,2024,CFS,BS,-표준계정코드 미사용-,리스부채,12514144933.0
+인텔리안테크,2024,CFS,BS,ifrs-full_DeferredTaxLiabilities,이연법인세부채,383943420.0
+인텔리안테크,2024,CFS,BS,ifrs-full_LongtermProvisionForDecommissioningRestorationAndRehabilitationCosts,복구충당부채,519145488.0
+인텔리안테크,2024,CFS,CIS,dart_OperatingIncomeLoss,영업이익(손실),-19443692778.0
+인텔리안테크,2024,CFS,CIS,dart_OtherGains,기타수익,20489557043.0
+인텔리안테크,2024,CFS,CIS,dart_OtherLosses,기타비용,7517971736.0
+인텔리안테크,2024,CFS,CIS,dart_TotalSellingGeneralAdministrativeExpenses,판매비와관리비,118870824867.0
+인텔리안테크,2024,CFS,CIS,ifrs-full_ComprehensiveIncome,총포괄이익,-3777272215.0
+인텔리안테크,2024,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToOwnersOfParent,지배기업 소유주지분,-3777272215.0
+인텔리안테크,2024,CFS,CIS,ifrs-full_CostOfSales,매출원가,158342316794.0
+인텔리안테크,2024,CFS,CIS,ifrs-full_BasicEarningsLossPerShare,기본주당이익(손실),-288.0
+인텔리안테크,2024,CFS,CIS,ifrs-full_DilutedEarningsLossPerShare,희석주당이익(손실),-288.0
+인텔리안테크,2024,CFS,CIS,ifrs-full_FinanceCosts,금융비용,7128263416.0
+인텔리안테크,2024,CFS,CIS,ifrs-full_FinanceIncome,금융수익,11362936470.0
+인텔리안테크,2024,CFS,CIS,ifrs-full_GrossProfit,매출총이익,99427132089.0
+인텔리안테크,2024,CFS,CIS,ifrs-full_IncomeTaxExpenseContinuingOperations,법인세비용(수익),774142997.0
+인텔리안테크,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncome,기타포괄손익,-765694801.0
+인텔리안테크,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillBeReclassifiedToProfitOrLossNetOfTax,당기손익으로 재분류되는 항목,1246673898.0
+인텔리안테크,2024,CFS,CIS,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산외환차이(세후기타포괄손익),1246673898.0
+인텔리안테크,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillNotBeReclassifiedToProfitOrLossNetOfTax,당기손익으로 재분류되지 않는항목(세후기타포괄손익),-2012368699.0
+인텔리안테크,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정손익(세후기타포괄손익),-2012368699.0
+인텔리안테크,2024,CFS,CIS,ifrs-full_ProfitLoss,당기순이익(손실),-3011577414.0
+인텔리안테크,2024,CFS,CIS,ifrs-full_ProfitLossAttributableToOwnersOfParent,지배기업 소유주지분,-3011577414.0
+인텔리안테크,2024,CFS,CIS,ifrs-full_ProfitLossBeforeTax,법인세비용차감전순이익(손실),-2237434417.0
+인텔리안테크,2024,CFS,CIS,ifrs-full_Revenue,매출액,257769448883.0
+인텔리안테크,2024,CFS,CF,dart_CashAndCashEquivalentsAtBeginningOfPeriodCf,기초현금및현금성자산,55948737642.0
+인텔리안테크,2024,CFS,CF,dart_CashAndCashEquivalentsAtEndOfPeriodCf,기말현금및현금성자산,21486672903.0
+인텔리안테크,2024,CFS,CF,-표준계정코드 미사용-,현금및현금성자산의환율변동효과,1577367618.0
+인텔리안테크,2024,CFS,CF,ifrs-full_CashFlowsFromUsedInFinancingActivities,재무활동현금흐름,-13461506239.0
+인텔리안테크,2024,CFS,CF,dart_AcquisitionOfTreasuryShares,자기주식의 취득으로 인한 현금의 유출,6847213000.0
+인텔리안테크,2024,CFS,CF,dart_IncreaseInGuaranteeDepositsAsFinancialActivities,임대보증금의 증가,
+인텔리안테크,2024,CFS,CF,dart_PaymentsOfFinanceLeaseLiabilitiesClassifiedAsFinancingActivities,리스부채의상환,4873285489.0
+인텔리안테크,2024,CFS,CF,dart_ProceedsFromExerciseOfShareOptions,주식선택권행사로 인한 현금유입,85163100.0
+인텔리안테크,2024,CFS,CF,dart_ProceedsFromLongTermBorrowings,장기차입금의 차입,10700000000.0
+인텔리안테크,2024,CFS,CF,dart_ProceedsFromShortTermBorrowings,단기차입금의 차입,71542525665.0
+인텔리안테크,2024,CFS,CF,dart_RepaymentsOfShortTermBorrowings,단기차입금의 상환,72742525665.0
+인텔리안테크,2024,CFS,CF,-표준계정코드 미사용-,유동성장기부채의상환,11770841399.0
+인텔리안테크,2024,CFS,CF,ifrs-full_DividendsPaidClassifiedAsFinancingActivities,배당금지급,1051166700.0
+인텔리안테크,2024,CFS,CF,ifrs-full_ProceedsFromGovernmentGrantsClassifiedAsFinancingActivities,정부보조금의 수령,1495837249.0
+인텔리안테크,2024,CFS,CF,ifrs-full_ProceedsFromIssuingShares,주식의 발행,
+인텔리안테크,2024,CFS,CF,ifrs-full_CashFlowsFromUsedInInvestingActivities,투자활동현금흐름,-26534890599.0
+인텔리안테크,2024,CFS,CF,dart_DecreaseInGuaranteeDeposits,임차보증금의 감소,842144317.0
+인텔리안테크,2024,CFS,CF,dart_IncreaseInGuaranteeDeposits,임차보증금의 증가,871325379.0
+인텔리안테크,2024,CFS,CF,dart_ProceedsFromSalesOfFairValueFinancialAsset,당기손익인식금융자산의 처분,2362610510.0
+인텔리안테크,2024,CFS,CF,dart_ProceedsFromSalesOfLongTermFinancialInstruments,장기금융상품의 처분,
+인텔리안테크,2024,CFS,CF,dart_ProceedsFromSalesOfShortTermFinancialInstruments,단기금융상품의 감소,340629236555.0
+인텔리안테크,2024,CFS,CF,dart_PurchaseOfFairValueFinancialAsset,당기손익인식금융자산의 취득,24298170575.0
+인텔리안테크,2024,CFS,CF,dart_PurchaseOfLongTermFinancialInstruments,장기금융상품의 취득,3600000.0
+인텔리안테크,2024,CFS,CF,dart_PurchaseOfShortTermFinancialInstruments,단기금융상품의 취득,316431391250.0
+인텔리안테크,2024,CFS,CF,-표준계정코드 미사용-,파생상품으로인한증가,
+인텔리안테크,2024,CFS,CF,-표준계정코드 미사용-,기타채권의증가,8220787346.0
+인텔리안테크,2024,CFS,CF,-표준계정코드 미사용-,기타채권의감소,8195466368.0
+인텔리안테크,2024,CFS,CF,-표준계정코드 미사용-,파생상품으로인한감소,
+인텔리안테크,2024,CFS,CF,ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 처분,1185566809.0
+인텔리안테크,2024,CFS,CF,ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 취득,19870493333.0
+인텔리안테크,2024,CFS,CF,ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 취득,10054147275.0
+인텔리안테크,2024,CFS,CF,ifrs-full_CashFlowsFromUsedInOperatingActivities,영업활동현금흐름,3956964481.0
+인텔리안테크,2024,CFS,CF,dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities,영업활동으로부터창출된현금흐름,9291338708.0
+인텔리안테크,2024,CFS,CF,ifrs-full_DividendsReceivedClassifiedAsOperatingActivities,배당금수취(영업),0.0
+인텔리안테크,2024,CFS,CF,ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities,법인세환급(납부),975835111.0
+인텔리안테크,2024,CFS,CF,ifrs-full_InterestPaidClassifiedAsOperatingActivities,이자지급(영업),5187066760.0
+인텔리안테크,2024,CFS,CF,ifrs-full_InterestReceivedClassifiedAsOperatingActivities,이자수취,3840105058.0
+인텔리안테크,2024,CFS,CF,ifrs-full_ProfitLoss,당기순이익(손실),-3011577414.0
+인텔리안테크,2024,CFS,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalents,현금및현금성자산의순증가(감소),-36039432357.0
+인텔리안테크,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,275032308474.0
+인텔리안테크,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,275032308474.0
+인텔리안테크,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-1440937831.0
+인텔리안테크,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,61271068988.0
+인텔리안테크,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,5366667000.0
+인텔리안테크,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,209835510317.0
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,총포괄손익 소계:,-5023946113.0
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,총포괄손익 소계:,1246673898.0
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,총포괄손익 소계:,-3777272215.0
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,총포괄손익 소계:,-3777272215.0
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,주식선택권,
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,주식선택권,1200469780.0
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,주식선택권,
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,연차배당,-1051166700.0
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,연차배당,
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,연차배당,-1051166700.0
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,주식선택권행사,
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,주식선택권행사,354349672.0
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,주식선택권행사,-269186572.0
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,주식선택권행사,85163100.0
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,주식선택권행사,85163100.0
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,자기주식 거래로 인한 증감,-6847213000.0
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,자기주식 거래로 인한 증감,-6847213000.0
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,자기주식 거래로 인한 증감,
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,주식선택권 취소,-209344966.0
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,주식선택권 취소,209344966.0
+인텔리안테크,2024,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,
+인텔리안테크,2024,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,
+인텔리안테크,2024,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,
+인텔리안테크,2024,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,
+인텔리안테크,2024,CFS,SCE,ifrs-full_Equity,자본총계,264642289439.0
+인텔리안테크,2024,CFS,SCE,ifrs-full_Equity,자본총계,-6319538691.0
+인텔리안테크,2024,CFS,SCE,ifrs-full_Equity,자본총계,55195956175.0
+인텔리안테크,2024,CFS,SCE,ifrs-full_Equity,자본총계,5366667000.0
+인텔리안테크,2024,CFS,SCE,ifrs-full_Equity,자본총계,210399204955.0
+인텔리안테크,2024,CFS,SCE,ifrs-full_Equity,자본총계,264642289439.0
+인텔리안테크,2024,CFS,SCE,ifrs-full_OtherComprehensiveIncome,기타포괄손익,-765694801.0
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,해외사업환산손익,1246673898.0
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,해외사업환산손익,1246673898.0
+인텔리안테크,2024,CFS,SCE,-표준계정코드 미사용-,해외사업환산손익,1246673898.0
+인텔리안테크,2024,CFS,SCE,ifrs-full_GainLossOnRemeasurementOfNetDefinedBenefitLiabilityAsset,"재측정이익(손실), 순 확정급여채무(자산)",-2012368699.0
+인텔리안테크,2024,CFS,SCE,ifrs-full_GainLossOnRemeasurementOfNetDefinedBenefitLiabilityAsset,"재측정이익(손실), 순 확정급여채무(자산)",-2012368699.0
+인텔리안테크,2024,CFS,SCE,ifrs-full_GainLossOnRemeasurementOfNetDefinedBenefitLiabilityAsset,"재측정이익(손실), 순 확정급여채무(자산)",-2012368699.0
+인텔리안테크,2024,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-3011577414.0
+인텔리안테크,2024,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-3011577414.0
+인텔리안테크,2024,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-3011577414.0
+인텔리안테크,2025,CFS,BS,ifrs-full_Assets,자산 총계,496458172495.0
+인텔리안테크,2025,CFS,BS,ifrs-full_CurrentAssets,유동자산,276818591472.0
+인텔리안테크,2025,CFS,BS,dart_ShortTermDepositsProvidedNet,유동성보증금,332515445.0
+인텔리안테크,2025,CFS,BS,ifrs-full_CashAndCashEquivalents,현금및현금성자산,32845847951.0
+인텔리안테크,2025,CFS,BS,ifrs-full_CurrentTaxAssets,당기법인세자산,706610260.0
+인텔리안테크,2025,CFS,BS,ifrs-full_Inventories,재고자산,100736640043.0
+인텔리안테크,2025,CFS,BS,ifrs-full_OtherCurrentAssets,기타유동자산,11228481876.0
+인텔리안테크,2025,CFS,BS,ifrs-full_ShorttermDepositsNotClassifiedAsCashEquivalents,단기금융상품,500000000.0
+인텔리안테크,2025,CFS,BS,ifrs-full_TradeAndOtherCurrentReceivables,매출채권 및 기타유동채권,130468495897.0
+인텔리안테크,2025,CFS,BS,ifrs-full_NoncurrentAssets,비유동자산,219639581023.0
+인텔리안테크,2025,CFS,BS,dart_LongTermDepositsNotClassifiedAsCashEquivalents,장기금융상품,9000000.0
+인텔리안테크,2025,CFS,BS,dart_LongTermDepositsProvidedNet,보증금,2922115607.0
+인텔리안테크,2025,CFS,BS,ifrs-full_DeferredTaxAssets,이연법인세자산,14468540882.0
+인텔리안테크,2025,CFS,BS,ifrs-full_IntangibleAssetsOtherThanGoodwill,무형자산,44437639609.0
+인텔리안테크,2025,CFS,BS,ifrs-full_NoncurrentContractAssets,장기계약자산,0.0
+인텔리안테크,2025,CFS,BS,ifrs-full_NoncurrentFinancialAssetsAtFairValueThroughProfitOrLoss,당기손익-공정가치측정금융자산,47743824430.0
+인텔리안테크,2025,CFS,BS,ifrs-full_NoncurrentReceivables,장기매출채권 및 기타채권,1001792717.0
+인텔리안테크,2025,CFS,BS,ifrs-full_PropertyPlantAndEquipment,유형자산,109056667778.0
+인텔리안테크,2025,CFS,BS,ifrs-full_Equity,자본 총계,266272018404.0
+인텔리안테크,2025,CFS,BS,ifrs-full_EquityAttributableToOwnersOfParent,지배기업의 소유주에게 귀속되는 자본,266272018404.0
+인텔리안테크,2025,CFS,BS,dart_CapitalSurplus,자본잉여금,210993420823.0
+인텔리안테크,2025,CFS,BS,dart_ElementsOfOtherStockholdersEquity,기타자본,-13085498051.0
+인텔리안테크,2025,CFS,BS,ifrs-full_IssuedCapital,자본금,5366667000.0
+인텔리안테크,2025,CFS,BS,ifrs-full_RetainedEarnings,이익잉여금,62997428632.0
+인텔리안테크,2025,CFS,BS,ifrs-full_NoncontrollingInterests,비지배지분,0.0
+인텔리안테크,2025,CFS,BS,ifrs-full_EquityAndLiabilities,자본 및 부채 총계,496458172495.0
+인텔리안테크,2025,CFS,BS,ifrs-full_CurrentLiabilities,유동부채,147623211886.0
+인텔리안테크,2025,CFS,BS,-표준계정코드 미사용-,단기차입금,64253742340.0
+인텔리안테크,2025,CFS,BS,-표준계정코드 미사용-,유동성장기차입금,11568552312.0
+인텔리안테크,2025,CFS,BS,ifrs-full_CurrentLeaseLiabilities,유동성리스부채,3340929838.0
+인텔리안테크,2025,CFS,BS,ifrs-full_CurrentTaxLiabilities,당기법인세부채,2419153848.0
+인텔리안테크,2025,CFS,BS,ifrs-full_OtherCurrentLiabilities,기타유동부채,21493306582.0
+인텔리안테크,2025,CFS,BS,ifrs-full_TradeAndOtherCurrentPayables,매입채무 및 기타채무,44547526966.0
+인텔리안테크,2025,CFS,BS,ifrs-full_Liabilities,부채 총계,230186154091.0
+인텔리안테크,2025,CFS,BS,ifrs-full_NoncurrentLiabilities,비유동부채,82562942205.0
+인텔리안테크,2025,CFS,BS,dart_NonCurrentProvisionsForProductWarranties,판매보증충당부채,3379808672.0
+인텔리안테크,2025,CFS,BS,ifrs-full_BondsIssued,사채,20000000000.0
+인텔리안테크,2025,CFS,BS,ifrs-full_DeferredTaxLiabilities,이연법인세부채,202187610.0
+인텔리안테크,2025,CFS,BS,ifrs-full_LongtermProvisionForDecommissioningRestorationAndRehabilitationCosts,복구충당부채,542835575.0
+인텔리안테크,2025,CFS,BS,ifrs-full_NoncurrentLeaseLiabilities,리스부채,9394141724.0
+인텔리안테크,2025,CFS,BS,ifrs-full_NoncurrentPayables,장기매입채무 및 기타비유동채무,756504412.0
+인텔리안테크,2025,CFS,BS,ifrs-full_NoncurrentPortionOfNoncurrentLoansReceived,장기차입금,40518508468.0
+인텔리안테크,2025,CFS,BS,ifrs-full_NoncurrentRecognisedLiabilitiesDefinedBenefitPlan,순확정급여부채,7768955744.0
+인텔리안테크,2025,CFS,CIS,dart_OperatingIncomeLoss,영업이익(손실),11953671226.0
+인텔리안테크,2025,CFS,CIS,dart_OtherGains,기타수익,11137092347.0
+인텔리안테크,2025,CFS,CIS,dart_OtherLosses,기타비용,17472209702.0
+인텔리안테크,2025,CFS,CIS,dart_TotalSellingGeneralAdministrativeExpenses,판매비와관리비,112936032870.0
+인텔리안테크,2025,CFS,CIS,ifrs-full_ComprehensiveIncome,총포괄이익(손실),9063509321.0
+인텔리안테크,2025,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToOwnersOfParent,지배기업 소유주지분,9063509321.0
+인텔리안테크,2025,CFS,CIS,ifrs-full_CostOfSales,매출원가,194738646944.0
+인텔리안테크,2025,CFS,CIS,ifrs-full_BasicEarningsLossPerShare,기본주당이익(손실),724.0
+인텔리안테크,2025,CFS,CIS,ifrs-full_DilutedEarningsLossPerShare,희석주당이익(손실),721.0
+인텔리안테크,2025,CFS,CIS,ifrs-full_FinanceCosts,금융비용,6781506314.0
+인텔리안테크,2025,CFS,CIS,ifrs-full_FinanceIncome,금융수익,7863194208.0
+인텔리안테크,2025,CFS,CIS,ifrs-full_GrossProfit,매출총이익,124889704096.0
+인텔리안테크,2025,CFS,CIS,ifrs-full_IncomeTaxExpenseContinuingOperations,법인세비용(수익),-763692103.0
+인텔리안테크,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncome,기타포괄손익,1599575453.0
+인텔리안테크,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillBeReclassifiedToProfitOrLossNetOfTax,후속적으로 당기손익으로 재분류되는 항목,223934264.0
+인텔리안테크,2025,CFS,CIS,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산손익,223934264.0
+인텔리안테크,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillNotBeReclassifiedToProfitOrLossNetOfTax,후속적으로 당기손익으로 재분류되지 않는항목,1375641189.0
+인텔리안테크,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,순확정급여부채의 재측정요소,1375641189.0
+인텔리안테크,2025,CFS,CIS,ifrs-full_ProfitLoss,당기순이익(손실),7463933868.0
+인텔리안테크,2025,CFS,CIS,ifrs-full_ProfitLossAttributableToOwnersOfParent,지배기업 소유주지분,7463933868.0
+인텔리안테크,2025,CFS,CIS,ifrs-full_ProfitLossBeforeTax,법인세비용차감전순이익(손실),6700241765.0
+인텔리안테크,2025,CFS,CIS,ifrs-full_Revenue,매출액,319628351040.0
+인텔리안테크,2025,CFS,CF,dart_CashAndCashEquivalentsAtBeginningOfPeriodCf,기초의 현금및현금성자산,21486672903.0
+인텔리안테크,2025,CFS,CF,dart_CashAndCashEquivalentsAtEndOfPeriodCf,기말의 현금및현금성자산,32845847951.0
+인텔리안테크,2025,CFS,CF,ifrs-full_CashFlowsFromUsedInFinancingActivities,재무활동으로 인한 현금흐름,13072087056.0
+인텔리안테크,2025,CFS,CF,dart_AcquisitionOfTreasuryShares,자기주식의 취득,8152065950.0
+인텔리안테크,2025,CFS,CF,dart_ProceedsFromBonds,사채의 발행,20000000000.0
+인텔리안테크,2025,CFS,CF,dart_ProceedsFromExerciseOfShareOptions,주식선택권의 행사,53055000.0
+인텔리안테크,2025,CFS,CF,dart_ProceedsFromLongTermBorrowings,장기차입금의 차입,6000000000.0
+인텔리안테크,2025,CFS,CF,dart_ProceedsFromPaidinCapitalIncrease,유상증자,0.0
+인텔리안테크,2025,CFS,CF,dart_ProceedsFromShortTermBorrowings,단기차입금의 차입,68050163470.0
+인텔리안테크,2025,CFS,CF,dart_RepaymentsOfLongTermBorrowings,장기차입금의 상환,570000000.0
+인텔리안테크,2025,CFS,CF,dart_RepaymentsOfShortTermBorrowings,단기차입금의 상환,54382163470.0
+인텔리안테크,2025,CFS,CF,-표준계정코드 미사용-,유동성장기부채의 상환,11899163457.0
+인텔리안테크,2025,CFS,CF,ifrs-full_DividendsPaidClassifiedAsFinancingActivities,배당금의 지급,1038102600.0
+인텔리안테크,2025,CFS,CF,ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities,리스부채의 상환,5211847446.0
+인텔리안테크,2025,CFS,CF,ifrs-full_ProceedsFromGovernmentGrantsClassifiedAsFinancingActivities,정부보조금의 수령,222211509.0
+인텔리안테크,2025,CFS,CF,ifrs-full_CashFlowsFromUsedInInvestingActivities,투자활동으로 인한 현금흐름,16146106240.0
+인텔리안테크,2025,CFS,CF,dart_DecreaseInGuaranteeDeposits,임차보증금의 감소,2243454958.0
+인텔리안테크,2025,CFS,CF,dart_IncreaseInGuaranteeDeposits,임차보증금의 증가,2309684823.0
+인텔리안테크,2025,CFS,CF,dart_ProceedsFromSalesOfFairValueFinancialAsset,당기손익-공정가치측정금융자산의 처분,90190379795.0
+인텔리안테크,2025,CFS,CF,dart_ProceedsFromSalesOfLoansAndReceivables,기타채권의 감소,1836965332.0
+인텔리안테크,2025,CFS,CF,dart_ProceedsFromSalesOfLongTermFinancialInstruments,장기금융상품의 감소,0.0
+인텔리안테크,2025,CFS,CF,dart_ProceedsFromSalesOfShortTermFinancialInstruments,단기금융상품의 감소,99824628576.0
+인텔리안테크,2025,CFS,CF,dart_PurchaseOfFairValueFinancialAsset,당기손익-공정가치측정금융자산의 취득,64596810883.0
+인텔리안테크,2025,CFS,CF,dart_PurchaseOfIntangibleAssetsOtherThanGoodwill,무형자산의 취득,19062494028.0
+인텔리안테크,2025,CFS,CF,dart_PurchaseOfLoansAndReceivables,기타채권의 증가,1943867881.0
+인텔리안테크,2025,CFS,CF,dart_PurchaseOfLongTermFinancialInstruments,장기금융상품의 취득,3600000.0
+인텔리안테크,2025,CFS,CF,dart_PurchaseOfShortTermFinancialInstruments,단기금융상품의 취득,82302546330.0
+인텔리안테크,2025,CFS,CF,-표준계정코드 미사용-,파생상품으로인한 증가,0.0
+인텔리안테크,2025,CFS,CF,ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 처분,4806981630.0
+인텔리안테크,2025,CFS,CF,ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 취득,12537300106.0
+인텔리안테크,2025,CFS,CF,ifrs-full_CashFlowsFromUsedInOperatingActivities,영업활동으로 인한 현금흐름,-18239219642.0
+인텔리안테크,2025,CFS,CF,dart_NetCashflowsFromUsedInOperations,영업활동으로부터창출된현금흐름,-14852200074.0
+인텔리안테크,2025,CFS,CF,ifrs-full_DividendsReceivedClassifiedAsOperatingActivities,배당금의 수령,391729006.0
+인텔리안테크,2025,CFS,CF,ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities,법인세의 환급(납부),72076803.0
+인텔리안테크,2025,CFS,CF,ifrs-full_InterestPaidClassifiedAsOperatingActivities,이자의 지급,4936044559.0
+인텔리안테크,2025,CFS,CF,ifrs-full_InterestReceivedClassifiedAsOperatingActivities,이자의 수취,1229372788.0
+인텔리안테크,2025,CFS,CF,ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents,현금및현금성자산의 환율변동효과,380201394.0
+인텔리안테크,2025,CFS,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges,현금및현금성자산의 증가(감소),10978973654.0
+인텔리안테크,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,5366667000.0
+인텔리안테크,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,55195956175.0
+인텔리안테크,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-6319538691.0
+인텔리안테크,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,264642289439.0
+인텔리안테크,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,0.0
+인텔리안테크,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,264642289439.0
+인텔리안테크,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,210399204955.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_ComprehensiveIncome,총포괄이익(손실),9063509321.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_ComprehensiveIncome,총포괄이익(손실),0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_ComprehensiveIncome,총포괄이익(손실),9063509321.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_ComprehensiveIncome,총포괄이익(손실),223934264.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_ComprehensiveIncome,총포괄이익(손실),8839575057.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_ComprehensiveIncome,총포괄이익(손실),0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_ComprehensiveIncome,총포괄이익(손실),0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncome,기타포괄손익,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncome,기타포괄손익,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncome,기타포괄손익,1375641189.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncome,기타포괄손익,223934264.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncome,기타포괄손익,1599575453.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncome,기타포괄손익,1599575453.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncome,기타포괄손익,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산손익,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산손익,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산손익,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산손익,223934264.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산손익,223934264.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산손익,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산손익,223934264.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,순확정급여부채의 재측정요소,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,순확정급여부채의 재측정요소,1375641189.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,순확정급여부채의 재측정요소,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,순확정급여부채의 재측정요소,1375641189.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,순확정급여부채의 재측정요소,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,순확정급여부채의 재측정요소,1375641189.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,순확정급여부채의 재측정요소,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),7463933868.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),7463933868.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),7463933868.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_Equity,자본 총계,266272018404.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_Equity,자본 총계,210993420823.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_Equity,자본 총계,5366667000.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_Equity,자본 총계,62997428632.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_Equity,자본 총계,-13085498051.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_Equity,자본 총계,266272018404.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_Equity,자본 총계,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners,소유주와의 거래,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners,소유주와의 거래,-7433780356.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners,소유주와의 거래,-6989893624.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners,소유주와의 거래,-1038102600.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners,소유주와의 거래,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners,소유주와의 거래,594215868.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners,소유주와의 거래,-7433780356.0
+인텔리안테크,2025,CFS,SCE,dart_TreasuryShareTransactions,자기주식의 취득,0.0
+인텔리안테크,2025,CFS,SCE,dart_TreasuryShareTransactions,자기주식의 취득,0.0
+인텔리안테크,2025,CFS,SCE,dart_TreasuryShareTransactions,자기주식의 취득,-8152065950.0
+인텔리안테크,2025,CFS,SCE,dart_TreasuryShareTransactions,자기주식의 취득,-8152065950.0
+인텔리안테크,2025,CFS,SCE,dart_TreasuryShareTransactions,자기주식의 취득,0.0
+인텔리안테크,2025,CFS,SCE,dart_TreasuryShareTransactions,자기주식의 취득,-8152065950.0
+인텔리안테크,2025,CFS,SCE,dart_TreasuryShareTransactions,자기주식의 취득,0.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,0.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,53055000.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,-441616649.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,0.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,0.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,494671649.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,53055000.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 소멸,0.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 소멸,99544219.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 소멸,0.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 소멸,-99544219.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 소멸,0.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 소멸,0.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 소멸,0.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 부여,0.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 부여,0.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 부여,0.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 부여,1703333194.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 부여,1703333194.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 부여,0.0
+인텔리안테크,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 부여,1703333194.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_DividendsPaid,연차배당,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_DividendsPaid,연차배당,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_DividendsPaid,연차배당,1038102600.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_DividendsPaid,연차배당,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_DividendsPaid,연차배당,1038102600.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_DividendsPaid,연차배당,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_DividendsPaid,연차배당,1038102600.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,0.0
+인텔리안테크,2025,CFS,SCE,ifrs-full_IssueOfEquity,유상증자,0.0
+디알텍,2023,CFS,BS,ifrs-full_Assets,자산총계,164018536605.0
+디알텍,2023,CFS,BS,ifrs-full_CurrentAssets,유동자산,97527959766.0
+디알텍,2023,CFS,BS,dart_ShortTermTradeReceivable,매출채권,30067542362.0
+디알텍,2023,CFS,BS,-표준계정코드 미사용-,당기손익-공정가치 금융자산,3075448722.0
+디알텍,2023,CFS,BS,ifrs-full_CashAndCashEquivalents,현금및현금성자산,12174480203.0
+디알텍,2023,CFS,BS,ifrs-full_CurrentFinanceLeaseReceivables,단기금융리스채권,194018690.0
+디알텍,2023,CFS,BS,ifrs-full_CurrentFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 유동금융자산,2861540019.0
+디알텍,2023,CFS,BS,ifrs-full_CurrentTaxAssets,당기법인세자산,165662519.0
+디알텍,2023,CFS,BS,ifrs-full_Inventories,유동재고자산,32449924924.0
+디알텍,2023,CFS,BS,ifrs-full_OtherCurrentAssets,기타유동자산,6462637692.0
+디알텍,2023,CFS,BS,ifrs-full_OtherCurrentFinancialAssets,기타유동금융자산,1672054035.0
+디알텍,2023,CFS,BS,ifrs-full_ShorttermDepositsNotClassifiedAsCashEquivalents,단기금융상품,8404650600.0
+디알텍,2023,CFS,BS,ifrs-full_NoncurrentAssets,비유동자산,66490576839.0
+디알텍,2023,CFS,BS,dart_LongTermDepositsNotClassifiedAsCashEquivalents,장기금융상품,767960000.0
+디알텍,2023,CFS,BS,dart_LongTermTradeReceivablesGross,장기매출채권,533380445.0
+디알텍,2023,CFS,BS,-표준계정코드 미사용-,기타포괄손익-공정가치 금융자산,21800000.0
+디알텍,2023,CFS,BS,-표준계정코드 미사용-,무형자산,3571296269.0
+디알텍,2023,CFS,BS,ifrs-full_DeferredTaxAssets,이연법인세자산,3705074173.0
+디알텍,2023,CFS,BS,ifrs-full_InvestmentsInAssociates,관계기업에 대한 투자자산,5297688204.0
+디알텍,2023,CFS,BS,ifrs-full_NoncurrentFinanceLeaseReceivables,장기금융리스채권,309471651.0
+디알텍,2023,CFS,BS,ifrs-full_OtherNoncurrentAssets,기타비유동자산,1631864977.0
+디알텍,2023,CFS,BS,ifrs-full_OtherNoncurrentFinancialAssets,기타비유동금융자산,3229681911.0
+디알텍,2023,CFS,BS,ifrs-full_PropertyPlantAndEquipment,유형자산,21959737147.0
+디알텍,2023,CFS,BS,ifrs-full_RightofuseAssets,사용권자산,25462622062.0
+디알텍,2023,CFS,BS,ifrs-full_Equity,자본총계,84594301542.0
+디알텍,2023,CFS,BS,ifrs-full_EquityAttributableToOwnersOfParent,지배기업의 소유주에게 귀속되는 자본,84568479567.0
+디알텍,2023,CFS,BS,dart_CapitalSurplus,자본잉여금,70559992669.0
+디알텍,2023,CFS,BS,dart_ElementsOfOtherStockholdersEquity,기타자본구성요소,7390957271.0
+디알텍,2023,CFS,BS,dart_OtherComprehensiveIncomeLossAccumulatedAmount,기타포괄손익누계액,-986959121.0
+디알텍,2023,CFS,BS,ifrs-full_IssuedCapital,자본금,7752048000.0
+디알텍,2023,CFS,BS,ifrs-full_RetainedEarnings,이익잉여금(결손금),-147559252.0
+디알텍,2023,CFS,BS,ifrs-full_NoncontrollingInterests,비지배지분,25821975.0
+디알텍,2023,CFS,BS,ifrs-full_EquityAndLiabilities,자본과부채총계,164018536605.0
+디알텍,2023,CFS,BS,ifrs-full_CurrentLiabilities,유동부채,32069918282.0
+디알텍,2023,CFS,BS,dart_CurrentPortionOfConvertibleBonds,유동성전환사채,999373193.0
+디알텍,2023,CFS,BS,-표준계정코드 미사용-,매입채무,3282604418.0
+디알텍,2023,CFS,BS,ifrs-full_CurrentFinancialLiabilitiesAtFairValueThroughProfitOrLossDesignatedUponInitialRecognition,최초인식시점 또는 그 이후에 지정된 유동 당기손익인식금융부채,0.0
+디알텍,2023,CFS,BS,ifrs-full_CurrentLeaseLiabilities,유동 리스부채,3554187546.0
+디알텍,2023,CFS,BS,ifrs-full_CurrentPortionOfLongtermBorrowings,비유동차입금의 유동성 대체 부분,0.0
+디알텍,2023,CFS,BS,ifrs-full_CurrentTaxLiabilities,당기법인세부채,45004906.0
+디알텍,2023,CFS,BS,ifrs-full_OtherCurrentFinancialLiabilities,기타유동금융부채,2354777964.0
+디알텍,2023,CFS,BS,ifrs-full_OtherCurrentLiabilities,기타 유동부채,4291967455.0
+디알텍,2023,CFS,BS,ifrs-full_ShorttermBorrowings,유동 차입금,17542002800.0
+디알텍,2023,CFS,BS,ifrs-full_Liabilities,부채총계,79424235063.0
+디알텍,2023,CFS,BS,ifrs-full_NoncurrentLiabilities,비유동부채,47354316781.0
+디알텍,2023,CFS,BS,dart_ConvertibleBonds,전환사채,13319366274.0
+디알텍,2023,CFS,BS,dart_LongTermBorrowingsGross,장기차입금,0.0
+디알텍,2023,CFS,BS,-표준계정코드 미사용-,퇴직급여충당부채,4170555980.0
+디알텍,2023,CFS,BS,-표준계정코드 미사용-,비유동 당기손익-공정가치 측정 지정 금융부채,4377754332.0
+디알텍,2023,CFS,BS,ifrs-full_DeferredTaxLiabilities,이연법인세부채,24712376.0
+디알텍,2023,CFS,BS,ifrs-full_NoncurrentLeaseLiabilities,비유동 리스부채,22312402053.0
+디알텍,2023,CFS,BS,ifrs-full_OtherNoncurrentFinancialLiabilities,기타비유동금융부채,563996598.0
+디알텍,2023,CFS,BS,ifrs-full_OtherNoncurrentLiabilities,기타 비유동 부채,2585529168.0
+디알텍,2023,CFS,CIS,dart_OperatingIncomeLoss,영업이익(손실),-148835330.0
+디알텍,2023,CFS,CIS,dart_OtherGains,기타이익,1626547252.0
+디알텍,2023,CFS,CIS,dart_OtherLosses,기타손실,1037456820.0
+디알텍,2023,CFS,CIS,dart_TotalSellingGeneralAdministrativeExpenses,판매비와관리비,42497111836.0
+디알텍,2023,CFS,CIS,-표준계정코드 미사용-,지분법손실,555135361.0
+디알텍,2023,CFS,CIS,-표준계정코드 미사용-,지분법이익,0.0
+디알텍,2023,CFS,CIS,ifrs-full_ComprehensiveIncome,총포괄손익,-4081753953.0
+디알텍,2023,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToNoncontrollingInterests,"포괄손익, 비지배지분",186534012.0
+디알텍,2023,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToOwnersOfParent,"포괄손익, 지배기업의 소유주에게 귀속되는 지분",-4268287965.0
+디알텍,2023,CFS,CIS,ifrs-full_CostOfSales,매출원가,50090616831.0
+디알텍,2023,CFS,CIS,ifrs-full_BasicEarningsLossPerShare,기본주당이익(손실),-34.0
+디알텍,2023,CFS,CIS,ifrs-full_DilutedEarningsLossPerShare,희석주당이익(손실),-34.0
+디알텍,2023,CFS,CIS,ifrs-full_FinanceCosts,금융원가,3157447716.0
+디알텍,2023,CFS,CIS,ifrs-full_FinanceIncome,금융수익,2420279142.0
+디알텍,2023,CFS,CIS,ifrs-full_GrossProfit,매출총이익,42348276506.0
+디알텍,2023,CFS,CIS,ifrs-full_IncomeTaxExpenseContinuingOperations,법인세비용(수익),1210406834.0
+디알텍,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncome,기타포괄손익,-2019298286.0
+디알텍,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillBeReclassifiedToProfitOrLossNetOfTax,당기손익으로 재분류될 수 있는 항목(세후기타포괄손익),-52031833.0
+디알텍,2023,CFS,CIS,ifrs-full_GainsLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncomeNetOfTax,기타포괄손익-공정가치로 측정되는 금융자산의 세후차손익,0.0
+디알텍,2023,CFS,CIS,ifrs-full_ReclassificationAdjustmentsOnExchangeDifferencesOnTranslationNetOfTax,외화환산외환차이의 세후재분류조정,52031833.0
+디알텍,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillNotBeReclassifiedToProfitOrLossNetOfTax,당기손익으로 재분류되지 않는항목(세후기타포괄손익),-1967266453.0
+디알텍,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정손익(세후기타포괄손익),-1967266453.0
+디알텍,2023,CFS,CIS,ifrs-full_ProfitLoss,당기순이익(손실),-2062455667.0
+디알텍,2023,CFS,CIS,ifrs-full_ProfitLossAttributableToNoncontrollingInterests,비지배지분에 귀속되는 당기순이익(손실),185979867.0
+디알텍,2023,CFS,CIS,ifrs-full_ProfitLossAttributableToOwnersOfParent,지배기업의 소유주에게 귀속되는 당기순이익(손실),-2248435534.0
+디알텍,2023,CFS,CIS,ifrs-full_ProfitLossBeforeTax,법인세비용차감전순이익(손실),-852048833.0
+디알텍,2023,CFS,CIS,ifrs-full_Revenue,수익(매출액),92438893337.0
+디알텍,2023,CFS,CF,dart_CashAndCashEquivalentsAtBeginningOfPeriodCf,기초현금및현금성자산,13890672841.0
+디알텍,2023,CFS,CF,dart_CashAndCashEquivalentsAtEndOfPeriodCf,기말현금및현금성자산,12174480203.0
+디알텍,2023,CFS,CF,ifrs-full_CashFlowsFromUsedInFinancingActivities,재무활동현금흐름,21857156238.0
+디알텍,2023,CFS,CF,dart_DecreaseInGuaranteeDepositsAsFinancialActivities,임대보증금의 감소,39000000.0
+디알텍,2023,CFS,CF,dart_IncreaseInGuaranteeDepositsAsFinancialActivities,임대보증금의 증가,10000000.0
+디알텍,2023,CFS,CF,dart_PaymentsOfFinanceLeaseLiabilitiesClassifiedAsFinancingActivities,금융리스부채의 지급,2999634276.0
+디알텍,2023,CFS,CF,dart_ProceedsFromConvertibleBonds,전환사채의 증가,20000000000.0
+디알텍,2023,CFS,CF,dart_ProceedsFromExerciseOfShareOptions,주식선택권행사로 인한 현금유입,939250514.0
+디알텍,2023,CFS,CF,dart_ProceedsFromLongTermBorrowings,장기차입금의 증가,0.0
+디알텍,2023,CFS,CF,dart_ProceedsFromShortTermBorrowings,단기차입금의 증가,6930000000.0
+디알텍,2023,CFS,CF,dart_RepaymentsOfConvertibleBonds,전환사채의 감소,0.0
+디알텍,2023,CFS,CF,dart_RepaymentsOfLongTermBorrowings,장기차입금의 상환,0.0
+디알텍,2023,CFS,CF,dart_RepaymentsOfShortTermBorrowings,단기차입금의 상환,2600010000.0
+디알텍,2023,CFS,CF,-표준계정코드 미사용-,유동성장기차입금의 상환,-49950000.0
+디알텍,2023,CFS,CF,-표준계정코드 미사용-,신주인수권 행사로 인한 현금유입,0.0
+디알텍,2023,CFS,CF,-표준계정코드 미사용-,유상증자,0.0
+디알텍,2023,CFS,CF,-표준계정코드 미사용-,금융리스자산의 처분,0.0
+디알텍,2023,CFS,CF,-표준계정코드 미사용-,전환우선주의 발행,0.0
+디알텍,2023,CFS,CF,ifrs-full_DividendsPaidClassifiedAsFinancingActivities,배당금지급,500000.0
+디알텍,2023,CFS,CF,ifrs-full_PaymentsFromChangesInOwnershipInterestsInSubsidiaries,지배력을 상실하지 않는 종속기업에 대한 소유지분의 변동으로 인한 지급,333000000.0
+디알텍,2023,CFS,CF,ifrs-full_CashFlowsFromUsedInInvestingActivities,투자활동현금흐름,-15478919473.0
+디알텍,2023,CFS,CF,dart_DecreaseInGuaranteeDeposits,임차보증금의 감소,1185974000.0
+디알텍,2023,CFS,CF,dart_IncreaseInGuaranteeDeposits,임차보증금의 증가,2953583576.0
+디알텍,2023,CFS,CF,dart_ProceedsFromSalesOfFairValueFinancialAsset,당기손익인식금융자산의 처분,0.0
+디알텍,2023,CFS,CF,dart_ProceedsFromSalesOfFinanceLeaseAssets,금융리스자산의 처분,181746421.0
+디알텍,2023,CFS,CF,dart_ProceedsFromSalesOfLongTermFinancialInstruments,장기금융상품의 처분,0.0
+디알텍,2023,CFS,CF,dart_ProceedsFromSalesOfShortTermFinancialInstruments,단기금융상품의 처분,13122717464.0
+디알텍,2023,CFS,CF,dart_PurchaseOfFairValueFinancialAsset,당기손익인식금융자산의 취득,0.0
+디알텍,2023,CFS,CF,dart_PurchaseOfInvestmentsInAssociates,관계기업에 대한 투자자산의 취득,2500000000.0
+디알텍,2023,CFS,CF,dart_PurchaseOfInvestmentsInSubsidiaries,종속기업에 대한 투자자산의 취득,0.0
+디알텍,2023,CFS,CF,dart_PurchaseOfLongTermFinancialInstruments,장기금융상품의 취득,688040000.0
+디알텍,2023,CFS,CF,dart_PurchaseOfShortTermFinancialInstruments,단기금융상품의 취득,14066990600.0
+디알텍,2023,CFS,CF,-표준계정코드 미사용-,기타포괄손익 측정 금융자산의 증가,0.0
+디알텍,2023,CFS,CF,-표준계정코드 미사용-,연결범위변동으로 인한 현금흐름,0.0
+디알텍,2023,CFS,CF,-표준계정코드 미사용-,기타포괄손익 측정 금융자산의 감소,0.0
+디알텍,2023,CFS,CF,ifrs-full_ProceedsFromGovernmentGrantsClassifiedAsInvestingActivities,정부보조금의 수취,0.0
+디알텍,2023,CFS,CF,ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 처분,0.0
+디알텍,2023,CFS,CF,ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 처분,196161831.0
+디알텍,2023,CFS,CF,ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 취득,499569534.0
+디알텍,2023,CFS,CF,ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 취득,9457335479.0
+디알텍,2023,CFS,CF,ifrs-full_CashFlowsFromUsedInOperatingActivities,영업활동현금흐름,-7936573066.0
+디알텍,2023,CFS,CF,dart_NetCashflowsFromUsedInOperations,영업에서 창출된 현금,-7241145216.0
+디알텍,2023,CFS,CF,ifrs-full_IncomeTaxesPaidClassifiedAsOperatingActivities,"법인세 납부, 영업활동",242691067.0
+디알텍,2023,CFS,CF,ifrs-full_InterestPaidClassifiedAsOperatingActivities,이자지급(영업),1134904085.0
+디알텍,2023,CFS,CF,ifrs-full_InterestReceivedClassifiedAsOperatingActivities,이자수취,682167302.0
+디알텍,2023,CFS,CF,ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents,현금및현금성자산에 대한 환율변동효과,-157856337.0
+디알텍,2023,CFS,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges,환율변동효과 반영전 현금및현금성자산의 순증가(감소),-1558336301.0
+디알텍,2023,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,-709133675.0
+디알텍,2023,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,
+디알텍,2023,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,376133675.0
+디알텍,2023,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,-333000000.0
+디알텍,2023,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,
+디알텍,2023,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,-709133675.0
+디알텍,2023,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 금융자산 평가손익 적립금,
+디알텍,2023,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 금융자산 평가손익 적립금,
+디알텍,2023,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 금융자산 평가손익 적립금,
+디알텍,2023,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 금융자산 평가손익 적립금,238580000.0
+디알텍,2023,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 금융자산 평가손익 적립금,-238580000.0
+디알텍,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-536845712.0
+디알텍,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,59838380634.0
+디알텍,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,60375226346.0
+디알텍,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,6621485013.0
+디알텍,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,44317476241.0
+디알텍,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,6301995500.0
+디알텍,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,4307222735.0
+디알텍,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-1172953143.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,확정급여제도의 재측정손익(세후기타포괄손익),-1967266453.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,확정급여제도의 재측정손익(세후기타포괄손익),
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,확정급여제도의 재측정손익(세후기타포괄손익),-1967266453.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,확정급여제도의 재측정손익(세후기타포괄손익),-1967266453.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,해외사업장환산외환차이(세후기타포괄손익),-52585978.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,해외사업장환산외환차이(세후기타포괄손익),554145.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,해외사업장환산외환차이(세후기타포괄손익),-52031833.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,해외사업장환산외환차이(세후기타포괄손익),-52585978.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,총포괄손익 계,185994022.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,총포괄손익 계,-4268287965.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,총포괄손익 계,186534012.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,총포괄손익 계,-4081753953.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,총포괄손익 계,-4454281987.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,주식보상비용,337592786.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,주식보상비용,337592786.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,주식보상비용,337592786.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,51452300.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,939250514.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,939250514.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,1100731252.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,-212933038.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,전환권 행사,22294203353.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,전환권 행사,22294203353.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,전환권 행사,1398600200.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,전환권 행사,25141785176.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,전환권 행사,-4246182023.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,376133675.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,28837674861.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,28461541186.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,769472258.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,26242516428.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,1450052500.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,-500000.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,전환우선주 발행,
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,전환우선주 발행,
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,전환우선주 발행,
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,전환우선주 발행,
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,전환권대가,5600128208.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,전환권대가,5600128208.0
+디알텍,2023,CFS,SCE,-표준계정코드 미사용-,전환권대가,5600128208.0
+디알텍,2023,CFS,SCE,ifrs-full_DividendsPaid,소유주에 대한 배분으로 인식된 배당금,500000.0
+디알텍,2023,CFS,SCE,ifrs-full_DividendsPaid,소유주에 대한 배분으로 인식된 배당금,500000.0
+디알텍,2023,CFS,SCE,ifrs-full_DividendsPaid,소유주에 대한 배분으로 인식된 배당금,500000.0
+디알텍,2023,CFS,SCE,ifrs-full_Equity,자본총계,25821975.0
+디알텍,2023,CFS,SCE,ifrs-full_Equity,자본총계,84568479567.0
+디알텍,2023,CFS,SCE,ifrs-full_Equity,자본총계,-986959121.0
+디알텍,2023,CFS,SCE,ifrs-full_Equity,자본총계,-147559252.0
+디알텍,2023,CFS,SCE,ifrs-full_Equity,자본총계,7752048000.0
+디알텍,2023,CFS,SCE,ifrs-full_Equity,자본총계,70559992669.0
+디알텍,2023,CFS,SCE,ifrs-full_Equity,자본총계,7390957271.0
+디알텍,2023,CFS,SCE,ifrs-full_Equity,자본총계,84594301542.0
+디알텍,2023,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-2062455667.0
+디알텍,2023,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-2248435534.0
+디알텍,2023,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-2248435534.0
+디알텍,2023,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),185979867.0
+디알텍,2024,CFS,BS,ifrs-full_Assets,자산총계,179346285736.0
+디알텍,2024,CFS,BS,ifrs-full_CurrentAssets,유동자산,111200719905.0
+디알텍,2024,CFS,BS,dart_ShortTermTradeReceivable,매출채권,44312353436.0
+디알텍,2024,CFS,BS,-표준계정코드 미사용-,당기손익-공정가치 금융자산,641373410.0
+디알텍,2024,CFS,BS,ifrs-full_CashAndCashEquivalents,현금및현금성자산,14707214666.0
+디알텍,2024,CFS,BS,ifrs-full_CurrentFinanceLeaseReceivables,단기금융리스채권,296180194.0
+디알텍,2024,CFS,BS,ifrs-full_CurrentFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 유동금융자산,1690296994.0
+디알텍,2024,CFS,BS,ifrs-full_CurrentTaxAssets,당기법인세자산,90475370.0
+디알텍,2024,CFS,BS,ifrs-full_Inventories,유동재고자산,35266618174.0
+디알텍,2024,CFS,BS,ifrs-full_OtherCurrentAssets,기타유동자산,7792519997.0
+디알텍,2024,CFS,BS,ifrs-full_OtherCurrentFinancialAssets,기타유동금융자산,1638237664.0
+디알텍,2024,CFS,BS,ifrs-full_ShorttermDepositsNotClassifiedAsCashEquivalents,단기금융상품,4765450000.0
+디알텍,2024,CFS,BS,ifrs-full_NoncurrentAssets,비유동자산,68145565831.0
+디알텍,2024,CFS,BS,dart_LongTermDepositsNotClassifiedAsCashEquivalents,장기금융상품,955000000.0
+디알텍,2024,CFS,BS,dart_LongTermTradeReceivablesGross,"장기매출채권, 총액",201004808.0
+디알텍,2024,CFS,BS,-표준계정코드 미사용-,기타포괄손익-공정가치 금융자산,1800000.0
+디알텍,2024,CFS,BS,-표준계정코드 미사용-,무형자산,2448640755.0
+디알텍,2024,CFS,BS,ifrs-full_DeferredTaxAssets,이연법인세자산,2312179019.0
+디알텍,2024,CFS,BS,ifrs-full_InvestmentsInAssociates,관계기업에 대한 투자자산,5313041507.0
+디알텍,2024,CFS,BS,ifrs-full_NoncurrentFinanceLeaseReceivables,장기금융리스채권,153807922.0
+디알텍,2024,CFS,BS,ifrs-full_OtherNoncurrentAssets,기타비유동자산,3231444224.0
+디알텍,2024,CFS,BS,ifrs-full_OtherNoncurrentFinancialAssets,기타비유동금융자산,3351225622.0
+디알텍,2024,CFS,BS,ifrs-full_PropertyPlantAndEquipment,유형자산,25990060429.0
+디알텍,2024,CFS,BS,ifrs-full_RightofuseAssets,사용권자산,24187361545.0
+디알텍,2024,CFS,BS,ifrs-full_Equity,자본총계,72801278974.0
+디알텍,2024,CFS,BS,ifrs-full_EquityAttributableToOwnersOfParent,지배기업의 소유주에게 귀속되는 자본,72773225505.0
+디알텍,2024,CFS,BS,dart_CapitalSurplus,자본잉여금,73137345845.0
+디알텍,2024,CFS,BS,dart_ElementsOfOtherStockholdersEquity,기타자본구성요소,12022537564.0
+디알텍,2024,CFS,BS,dart_OtherComprehensiveIncomeLossAccumulatedAmount,기타포괄손익누계액,-301611623.0
+디알텍,2024,CFS,BS,ifrs-full_IssuedCapital,자본금,7901525400.0
+디알텍,2024,CFS,BS,ifrs-full_RetainedEarnings,이익잉여금(결손금),-19986571681.0
+디알텍,2024,CFS,BS,ifrs-full_NoncontrollingInterests,비지배지분,28053469.0
+디알텍,2024,CFS,BS,ifrs-full_EquityAndLiabilities,자본과부채총계,179346285736.0
+디알텍,2024,CFS,BS,ifrs-full_CurrentLiabilities,유동부채,44159525615.0
+디알텍,2024,CFS,BS,dart_CurrentPortionOfConvertibleBonds,유동성전환사채,0.0
+디알텍,2024,CFS,BS,-표준계정코드 미사용-,매입채무,4774769308.0
+디알텍,2024,CFS,BS,ifrs-full_CurrentFinancialLiabilitiesAtFairValueThroughProfitOrLossDesignatedUponInitialRecognition,최초인식시점 또는 그 이후에 지정된 유동 당기손익인식금융부채,5029628431.0
+디알텍,2024,CFS,BS,ifrs-full_CurrentLeaseLiabilities,유동 리스부채,4892085986.0
+디알텍,2024,CFS,BS,ifrs-full_CurrentPortionOfLongtermBorrowings,비유동차입금(사채 포함)의 유동성 대체 부분,0.0
+디알텍,2024,CFS,BS,ifrs-full_CurrentTaxLiabilities,당기법인세부채,48118980.0
+디알텍,2024,CFS,BS,ifrs-full_OtherCurrentFinancialLiabilities,기타유동금융부채,2968750578.0
+디알텍,2024,CFS,BS,ifrs-full_OtherCurrentLiabilities,기타 유동부채,5174169532.0
+디알텍,2024,CFS,BS,ifrs-full_ShorttermBorrowings,유동 차입금(사채 포함),21272002800.0
+디알텍,2024,CFS,BS,ifrs-full_Liabilities,부채총계,106545006762.0
+디알텍,2024,CFS,BS,ifrs-full_NoncurrentLiabilities,비유동부채,62385481147.0
+디알텍,2024,CFS,BS,dart_ConvertibleBonds,"전환사채, 총액",23277680676.0
+디알텍,2024,CFS,BS,dart_LongTermBorrowingsGross,"장기차입금(사채 포함), 총액",8180000000.0
+디알텍,2024,CFS,BS,-표준계정코드 미사용-,퇴직급여충당부채,3955300781.0
+디알텍,2024,CFS,BS,-표준계정코드 미사용-,비유동 당기손익-공정가치 측정 지정 금융부채,3521085167.0
+디알텍,2024,CFS,BS,ifrs-full_DeferredTaxLiabilities,이연법인세부채,3530340.0
+디알텍,2024,CFS,BS,ifrs-full_NoncurrentLeaseLiabilities,비유동 리스부채,20269883224.0
+디알텍,2024,CFS,BS,ifrs-full_OtherNoncurrentFinancialLiabilities,기타비유동금융부채,770262800.0
+디알텍,2024,CFS,BS,ifrs-full_OtherNoncurrentLiabilities,기타 비유동 부채,2407738159.0
+디알텍,2024,CFS,CIS,dart_OperatingIncomeLoss,영업이익(손실),-12105281060.0
+디알텍,2024,CFS,CIS,dart_OtherGains,기타이익,4207132686.0
+디알텍,2024,CFS,CIS,dart_OtherLosses,기타손실,1566225831.0
+디알텍,2024,CFS,CIS,dart_TotalSellingGeneralAdministrativeExpenses,판매비와관리비,51617569231.0
+디알텍,2024,CFS,CIS,-표준계정코드 미사용-,지분법손실,484641697.0
+디알텍,2024,CFS,CIS,-표준계정코드 미사용-,지분법이익,0.0
+디알텍,2024,CFS,CIS,ifrs-full_ComprehensiveIncome,총포괄손익,-19150933437.0
+디알텍,2024,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToNoncontrollingInterests,"포괄손익, 비지배지분",3516850.0
+디알텍,2024,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToOwnersOfParent,"포괄손익, 지배기업의 소유주에게 귀속되는 지분",-19154450287.0
+디알텍,2024,CFS,CIS,ifrs-full_CostOfSales,매출원가,58046995724.0
+디알텍,2024,CFS,CIS,ifrs-full_BasicEarningsLossPerShare,기본주당이익(손실),-262.0
+디알텍,2024,CFS,CIS,ifrs-full_DilutedEarningsLossPerShare,희석주당이익(손실),-262.0
+디알텍,2024,CFS,CIS,ifrs-full_FinanceCosts,금융원가,11052600027.0
+디알텍,2024,CFS,CIS,ifrs-full_FinanceIncome,금융수익,2240922664.0
+디알텍,2024,CFS,CIS,ifrs-full_GrossProfit,매출총이익,39512288171.0
+디알텍,2024,CFS,CIS,ifrs-full_IncomeTaxExpenseContinuingOperations,법인세비용(수익),530141755.0
+디알텍,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncome,기타포괄손익,139901583.0
+디알텍,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillBeReclassifiedToProfitOrLossNetOfTax,당기손익으로 재분류될 수 있는 항목(세후기타포괄손익),688864348.0
+디알텍,2024,CFS,CIS,ifrs-full_GainsLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncomeNetOfTax,기타포괄손익-공정가치로 측정되는 금융자산의 세후차손익,0.0
+디알텍,2024,CFS,CIS,ifrs-full_ReclassificationAdjustmentsOnExchangeDifferencesOnTranslationNetOfTax,외화환산외환차이의 세후재분류조정,-688864348.0
+디알텍,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillNotBeReclassifiedToProfitOrLossNetOfTax,당기손익으로 재분류되지 않는항목(세후기타포괄손익),-548962765.0
+디알텍,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정손익(세후기타포괄손익),-548962765.0
+디알텍,2024,CFS,CIS,ifrs-full_ProfitLoss,당기순이익(손실),-19290835020.0
+디알텍,2024,CFS,CIS,ifrs-full_ProfitLossAttributableToNoncontrollingInterests,비지배지분에 귀속되는 당기순이익(손실),-1285356.0
+디알텍,2024,CFS,CIS,ifrs-full_ProfitLossAttributableToOwnersOfParent,지배기업의 소유주에게 귀속되는 당기순이익(손실),-19289549664.0
+디알텍,2024,CFS,CIS,ifrs-full_ProfitLossBeforeTax,법인세비용차감전순이익(손실),-18760693265.0
+디알텍,2024,CFS,CIS,ifrs-full_Revenue,수익(매출액),97559283895.0
+디알텍,2024,CFS,CF,dart_CashAndCashEquivalentsAtBeginningOfPeriodCf,기초현금및현금성자산,12174480203.0
+디알텍,2024,CFS,CF,dart_CashAndCashEquivalentsAtEndOfPeriodCf,기말현금및현금성자산,14707214666.0
+디알텍,2024,CFS,CF,ifrs-full_CashFlowsFromUsedInFinancingActivities,재무활동현금흐름,23753315320.0
+디알텍,2024,CFS,CF,dart_DecreaseInGuaranteeDepositsAsFinancialActivities,임대보증금의 감소,0.0
+디알텍,2024,CFS,CF,dart_IncreaseInGuaranteeDepositsAsFinancialActivities,임대보증금의 증가,0.0
+디알텍,2024,CFS,CF,dart_PaymentsOfFinanceLeaseLiabilitiesClassifiedAsFinancingActivities,금융리스부채의 지급,3477786732.0
+디알텍,2024,CFS,CF,dart_ProceedsFromConvertibleBonds,전환사채의 증가,14000000000.0
+디알텍,2024,CFS,CF,dart_ProceedsFromExerciseOfShareOptions,주식선택권행사로 인한 현금유입,1321602052.0
+디알텍,2024,CFS,CF,dart_ProceedsFromLongTermBorrowings,장기차입금의 증가,8180000000.0
+디알텍,2024,CFS,CF,dart_ProceedsFromShortTermBorrowings,단기차입금의 증가,5803948000.0
+디알텍,2024,CFS,CF,dart_RepaymentsOfConvertibleBonds,전환사채의 감소,0.0
+디알텍,2024,CFS,CF,dart_RepaymentsOfLongTermBorrowings,장기차입금의 상환,0.0
+디알텍,2024,CFS,CF,dart_RepaymentsOfShortTermBorrowings,단기차입금의 상환,2073948000.0
+디알텍,2024,CFS,CF,-표준계정코드 미사용-,유동성장기차입금의 상환,0.0
+디알텍,2024,CFS,CF,-표준계정코드 미사용-,신주인수권 행사로 인한 현금유입,0.0
+디알텍,2024,CFS,CF,-표준계정코드 미사용-,유상증자,0.0
+디알텍,2024,CFS,CF,-표준계정코드 미사용-,금융리스자산의 처분,0.0
+디알텍,2024,CFS,CF,-표준계정코드 미사용-,전환우선주의 발행,0.0
+디알텍,2024,CFS,CF,ifrs-full_DividendsPaidClassifiedAsFinancingActivities,배당금지급,500000.0
+디알텍,2024,CFS,CF,ifrs-full_PaymentsFromChangesInOwnershipInterestsInSubsidiaries,지배력을 상실하지 않는 종속기업에 대한 소유지분의 변동으로 인한 지급,0.0
+디알텍,2024,CFS,CF,ifrs-full_CashFlowsFromUsedInInvestingActivities,투자활동현금흐름,-5698089620.0
+디알텍,2024,CFS,CF,dart_DecreaseInGuaranteeDeposits,임차보증금의 감소,868704000.0
+디알텍,2024,CFS,CF,dart_IncreaseInGuaranteeDeposits,임차보증금의 증가,344510763.0
+디알텍,2024,CFS,CF,dart_ProceedsFromSalesOfFairValueFinancialAsset,당기손익인식금융자산의 처분,0.0
+디알텍,2024,CFS,CF,dart_ProceedsFromSalesOfFinanceLeaseAssets,금융리스자산의 처분,242988260.0
+디알텍,2024,CFS,CF,dart_ProceedsFromSalesOfLongTermFinancialInstruments,장기금융상품의 처분,34720000.0
+디알텍,2024,CFS,CF,dart_ProceedsFromSalesOfShortTermFinancialInstruments,단기금융상품의 처분,18405640600.0
+디알텍,2024,CFS,CF,dart_PurchaseOfFairValueFinancialAsset,당기손익인식금융자산의 취득,0.0
+디알텍,2024,CFS,CF,dart_PurchaseOfInvestmentsInAssociates,관계기업에 대한 투자자산의 취득,499995000.0
+디알텍,2024,CFS,CF,dart_PurchaseOfInvestmentsInSubsidiaries,종속기업에 대한 투자자산의 취득,0.0
+디알텍,2024,CFS,CF,dart_PurchaseOfLongTermFinancialInstruments,장기금융상품의 취득,334000000.0
+디알텍,2024,CFS,CF,dart_PurchaseOfShortTermFinancialInstruments,단기금융상품의 취득,14647708600.0
+디알텍,2024,CFS,CF,-표준계정코드 미사용-,기타포괄손익 측정 금융자산의 증가,0.0
+디알텍,2024,CFS,CF,-표준계정코드 미사용-,연결범위변동으로 인한 현금흐름,0.0
+디알텍,2024,CFS,CF,-표준계정코드 미사용-,기타포괄손익 측정 금융자산의 감소,0.0
+디알텍,2024,CFS,CF,ifrs-full_ProceedsFromGovernmentGrantsClassifiedAsInvestingActivities,정부보조금의 수취,200000000.0
+디알텍,2024,CFS,CF,ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 처분,0.0
+디알텍,2024,CFS,CF,ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 처분,35467717.0
+디알텍,2024,CFS,CF,ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 취득,304566857.0
+디알텍,2024,CFS,CF,ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 취득,9354828977.0
+디알텍,2024,CFS,CF,ifrs-full_CashFlowsFromUsedInOperatingActivities,영업활동현금흐름,-16025381007.0
+디알텍,2024,CFS,CF,dart_NetCashflowsFromUsedInOperations,영업에서 창출된 현금,-13880145168.0
+디알텍,2024,CFS,CF,ifrs-full_IncomeTaxesPaidClassifiedAsOperatingActivities,"법인세 납부, 영업활동",101569034.0
+디알텍,2024,CFS,CF,ifrs-full_InterestPaidClassifiedAsOperatingActivities,이자지급(영업),2639443123.0
+디알텍,2024,CFS,CF,ifrs-full_InterestReceivedClassifiedAsOperatingActivities,이자수취,595776318.0
+디알텍,2024,CFS,CF,ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents,현금및현금성자산에 대한 환율변동효과,502889770.0
+디알텍,2024,CFS,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges,환율변동효과 반영전 현금및현금성자산의 순증가(감소),2029844693.0
+디알텍,2024,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,
+디알텍,2024,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,
+디알텍,2024,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,
+디알텍,2024,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,
+디알텍,2024,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 금융자산 평가손익 적립금,
+디알텍,2024,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 금융자산 평가손익 적립금,
+디알텍,2024,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 금융자산 평가손익 적립금,
+디알텍,2024,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 금융자산 평가손익 적립금,
+디알텍,2024,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 금융자산 평가손익 적립금,
+디알텍,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,84568479567.0
+디알텍,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,25821975.0
+디알텍,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,84594301542.0
+디알텍,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-986959121.0
+디알텍,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,7390957271.0
+디알텍,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,70559992669.0
+디알텍,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,7752048000.0
+디알텍,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-147559252.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,확정급여제도의 재측정손익(세후기타포괄손익),-548962765.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,확정급여제도의 재측정손익(세후기타포괄손익),
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,확정급여제도의 재측정손익(세후기타포괄손익),-548962765.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,확정급여제도의 재측정손익(세후기타포괄손익),-548962765.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,해외사업장환산외환차이(세후기타포괄손익),685347498.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,해외사업장환산외환차이(세후기타포괄손익),3516850.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,해외사업장환산외환차이(세후기타포괄손익),688864348.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,해외사업장환산외환차이(세후기타포괄손익),685347498.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,총포괄손익 계,685347498.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,총포괄손익 계,-19153164931.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,총포괄손익 계,2231494.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,총포괄손익 계,-19150933437.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,총포괄손익 계,-19838512429.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,주식보상비용,984471569.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,주식보상비용,984471569.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,주식보상비용,984471569.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,79547400.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,1321602052.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,1321602052.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,1647865971.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,-405811319.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,전환권 행사,999417205.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,전환권 행사,999417205.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,전환권 행사,69930000.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,전환권 행사,929487205.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,전환권 행사,
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,7357910869.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,4631580293.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,2577353176.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,149477400.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,-500000.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,7357910869.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,전환우선주 발행,
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,전환우선주 발행,
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,전환우선주 발행,
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,전환우선주 발행,
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,전환권대가,4052920043.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,전환권대가,4052920043.0
+디알텍,2024,CFS,SCE,-표준계정코드 미사용-,전환권대가,4052920043.0
+디알텍,2024,CFS,SCE,ifrs-full_DividendsPaid,소유주에 대한 배분으로 인식된 배당금,500000.0
+디알텍,2024,CFS,SCE,ifrs-full_DividendsPaid,소유주에 대한 배분으로 인식된 배당금,500000.0
+디알텍,2024,CFS,SCE,ifrs-full_DividendsPaid,소유주에 대한 배분으로 인식된 배당금,500000.0
+디알텍,2024,CFS,SCE,ifrs-full_Equity,자본총계,-19986571681.0
+디알텍,2024,CFS,SCE,ifrs-full_Equity,자본총계,7901525400.0
+디알텍,2024,CFS,SCE,ifrs-full_Equity,자본총계,73137345845.0
+디알텍,2024,CFS,SCE,ifrs-full_Equity,자본총계,12022537564.0
+디알텍,2024,CFS,SCE,ifrs-full_Equity,자본총계,72801278974.0
+디알텍,2024,CFS,SCE,ifrs-full_Equity,자본총계,28053469.0
+디알텍,2024,CFS,SCE,ifrs-full_Equity,자본총계,72773225505.0
+디알텍,2024,CFS,SCE,ifrs-full_Equity,자본총계,-301611623.0
+디알텍,2024,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-19290835020.0
+디알텍,2024,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-19289549664.0
+디알텍,2024,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-19289549664.0
+디알텍,2024,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-1285356.0
+디알텍,2025,CFS,BS,ifrs-full_Assets,자산총계,201879013671.0
+디알텍,2025,CFS,BS,ifrs-full_CurrentAssets,유동자산,137809407858.0
+디알텍,2025,CFS,BS,dart_ShortTermTradeReceivable,매출채권,52665488509.0
+디알텍,2025,CFS,BS,-표준계정코드 미사용-,당기손익-공정가치 금융자산,6922971781.0
+디알텍,2025,CFS,BS,ifrs-full_CashAndCashEquivalents,현금및현금성자산,21179675808.0
+디알텍,2025,CFS,BS,ifrs-full_CurrentFinanceLeaseReceivables,단기금융리스채권,25359914.0
+디알텍,2025,CFS,BS,ifrs-full_CurrentFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 유동금융자산,0.0
+디알텍,2025,CFS,BS,ifrs-full_CurrentTaxAssets,당기법인세자산,77548004.0
+디알텍,2025,CFS,BS,ifrs-full_Inventories,유동재고자산,46453233453.0
+디알텍,2025,CFS,BS,ifrs-full_OtherCurrentAssets,기타유동자산,4844171551.0
+디알텍,2025,CFS,BS,ifrs-full_OtherCurrentFinancialAssets,기타유동금융자산,2942527028.0
+디알텍,2025,CFS,BS,ifrs-full_ShorttermDepositsNotClassifiedAsCashEquivalents,단기금융상품,2698431810.0
+디알텍,2025,CFS,BS,ifrs-full_NoncurrentAssets,비유동자산,64069605813.0
+디알텍,2025,CFS,BS,dart_LongTermDepositsNotClassifiedAsCashEquivalents,장기금융상품,740530000.0
+디알텍,2025,CFS,BS,dart_LongTermTradeReceivablesGross,"장기매출채권, 총액",136169867.0
+디알텍,2025,CFS,BS,-표준계정코드 미사용-,당기손익-공정가치 금융자산,1172735046.0
+디알텍,2025,CFS,BS,-표준계정코드 미사용-,기타포괄손익-공정가치 금융자산,1800000.0
+디알텍,2025,CFS,BS,-표준계정코드 미사용-,무형자산,1930538808.0
+디알텍,2025,CFS,BS,ifrs-full_DeferredTaxAssets,이연법인세자산,2608489387.0
+디알텍,2025,CFS,BS,ifrs-full_InvestmentsInAssociates,관계기업에 대한 투자자산,3984126077.0
+디알텍,2025,CFS,BS,ifrs-full_NoncurrentFinanceLeaseReceivables,장기금융리스채권,70111792.0
+디알텍,2025,CFS,BS,ifrs-full_OtherNoncurrentAssets,기타비유동자산,2934036988.0
+디알텍,2025,CFS,BS,ifrs-full_OtherNoncurrentFinancialAssets,기타비유동금융자산,3138128579.0
+디알텍,2025,CFS,BS,ifrs-full_PropertyPlantAndEquipment,유형자산,26732687085.0
+디알텍,2025,CFS,BS,ifrs-full_RightofuseAssets,사용권자산,20620252184.0
+디알텍,2025,CFS,BS,ifrs-full_Equity,자본총계,76765000755.0
+디알텍,2025,CFS,BS,ifrs-full_EquityAttributableToOwnersOfParent,지배기업의 소유주에게 귀속되는 자본,76739760807.0
+디알텍,2025,CFS,BS,dart_CapitalSurplus,자본잉여금,92320356280.0
+디알텍,2025,CFS,BS,dart_ElementsOfOtherStockholdersEquity,기타자본구성요소,19647531414.0
+디알텍,2025,CFS,BS,dart_OtherComprehensiveIncomeLossAccumulatedAmount,기타포괄손익누계액,-182207159.0
+디알텍,2025,CFS,BS,ifrs-full_IssuedCapital,자본금,8847705600.0
+디알텍,2025,CFS,BS,ifrs-full_RetainedEarnings,이익잉여금(결손금),-43893625328.0
+디알텍,2025,CFS,BS,ifrs-full_NoncontrollingInterests,비지배지분,25239948.0
+디알텍,2025,CFS,BS,ifrs-full_EquityAndLiabilities,자본과부채총계,201879013671.0
+디알텍,2025,CFS,BS,ifrs-full_CurrentLiabilities,유동부채,67815382732.0
+디알텍,2025,CFS,BS,dart_CurrentPortionOfConvertibleBonds,유동성전환사채,23295817306.0
+디알텍,2025,CFS,BS,-표준계정코드 미사용-,매입채무,3480709099.0
+디알텍,2025,CFS,BS,ifrs-full_CurrentFinancialLiabilitiesAtFairValueThroughProfitOrLossDesignatedUponInitialRecognition,최초인식시점 또는 그 이후에 지정된 유동 당기손익인식금융부채,7351722830.0
+디알텍,2025,CFS,BS,ifrs-full_CurrentLeaseLiabilities,유동 리스부채,4671427010.0
+디알텍,2025,CFS,BS,ifrs-full_CurrentPortionOfLongtermBorrowings,비유동차입금(사채 포함)의 유동성 대체 부분,0.0
+디알텍,2025,CFS,BS,ifrs-full_CurrentTaxLiabilities,당기법인세부채,0.0
+디알텍,2025,CFS,BS,ifrs-full_OtherCurrentFinancialLiabilities,기타유동금융부채,3365433827.0
+디알텍,2025,CFS,BS,ifrs-full_OtherCurrentLiabilities,기타 유동부채,6038269860.0
+디알텍,2025,CFS,BS,ifrs-full_ShorttermBorrowings,유동 차입금(사채 포함),19612002800.0
+디알텍,2025,CFS,BS,ifrs-full_Liabilities,부채총계,125114012916.0
+디알텍,2025,CFS,BS,ifrs-full_NoncurrentLiabilities,비유동부채,57298630184.0
+디알텍,2025,CFS,BS,dart_ConvertibleBonds,"전환사채, 총액",15579776048.0
+디알텍,2025,CFS,BS,dart_LongTermBorrowingsGross,"장기차입금(사채 포함), 총액",7750000000.0
+디알텍,2025,CFS,BS,-표준계정코드 미사용-,퇴직급여충당부채,4213091962.0
+디알텍,2025,CFS,BS,-표준계정코드 미사용-,비유동 당기손익-공정가치 측정 지정 금융부채,8563476560.0
+디알텍,2025,CFS,BS,ifrs-full_DeferredTaxLiabilities,이연법인세부채,0.0
+디알텍,2025,CFS,BS,ifrs-full_NoncurrentLeaseLiabilities,비유동 리스부채,17513074837.0
+디알텍,2025,CFS,BS,ifrs-full_OtherNoncurrentFinancialLiabilities,기타비유동금융부채,834460894.0
+디알텍,2025,CFS,BS,ifrs-full_OtherNoncurrentLiabilities,기타 비유동 부채,2844749883.0
+디알텍,2025,CFS,CIS,dart_OperatingIncomeLoss,영업이익(손실),-13893567667.0
+디알텍,2025,CFS,CIS,dart_OtherGains,기타이익,2828622102.0
+디알텍,2025,CFS,CIS,dart_OtherLosses,기타손실,3308892909.0
+디알텍,2025,CFS,CIS,dart_TotalSellingGeneralAdministrativeExpenses,판매비와관리비,55874245501.0
+디알텍,2025,CFS,CIS,-표준계정코드 미사용-,지분법손실,313531850.0
+디알텍,2025,CFS,CIS,-표준계정코드 미사용-,지분법이익,0.0
+디알텍,2025,CFS,CIS,ifrs-full_ComprehensiveIncome,총포괄손익,-23790462704.0
+디알텍,2025,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToNoncontrollingInterests,"포괄손익, 비지배지분",-2813521.0
+디알텍,2025,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToOwnersOfParent,"포괄손익, 지배기업의 소유주에게 귀속되는 지분",-23787649183.0
+디알텍,2025,CFS,CIS,ifrs-full_CostOfSales,매출원가,74323387752.0
+디알텍,2025,CFS,CIS,ifrs-full_BasicEarningsLossPerShare,기본주당이익(손실),-321.0
+디알텍,2025,CFS,CIS,ifrs-full_DilutedEarningsLossPerShare,희석주당이익(손실),-321.0
+디알텍,2025,CFS,CIS,ifrs-full_FinanceCosts,금융원가,12488429575.0
+디알텍,2025,CFS,CIS,ifrs-full_FinanceIncome,금융수익,1484595475.0
+디알텍,2025,CFS,CIS,ifrs-full_GrossProfit,매출총이익,41980677834.0
+디알텍,2025,CFS,CIS,ifrs-full_IncomeTaxExpenseContinuingOperations,법인세비용(수익),-1661754480.0
+디알텍,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncome,기타포괄손익,238987240.0
+디알텍,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillBeReclassifiedToProfitOrLossNetOfTax,당기손익으로 재분류될 수 있는 항목(세후기타포괄손익),118715672.0
+디알텍,2025,CFS,CIS,ifrs-full_GainsLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncomeNetOfTax,기타포괄손익-공정가치로 측정되는 금융자산의 세후차손익,0.0
+디알텍,2025,CFS,CIS,ifrs-full_ReclassificationAdjustmentsOnExchangeDifferencesOnTranslationNetOfTax,외화환산외환차이의 세후재분류조정,-118715672.0
+디알텍,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillNotBeReclassifiedToProfitOrLossNetOfTax,당기손익으로 재분류되지 않는항목(세후기타포괄손익),120271568.0
+디알텍,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,확정급여제도의 재측정손익(세후기타포괄손익),120271568.0
+디알텍,2025,CFS,CIS,ifrs-full_ProfitLoss,당기순이익(손실),-24029449944.0
+디알텍,2025,CFS,CIS,ifrs-full_ProfitLossAttributableToNoncontrollingInterests,비지배지분에 귀속되는 당기순이익(손실),-2124729.0
+디알텍,2025,CFS,CIS,ifrs-full_ProfitLossAttributableToOwnersOfParent,지배기업의 소유주에게 귀속되는 당기순이익(손실),-24027325215.0
+디알텍,2025,CFS,CIS,ifrs-full_ProfitLossBeforeTax,법인세비용차감전순이익(손실),-25691204424.0
+디알텍,2025,CFS,CIS,ifrs-full_Revenue,수익(매출액),116304065586.0
+디알텍,2025,CFS,CF,dart_CashAndCashEquivalentsAtBeginningOfPeriodCf,기초현금및현금성자산,14707214666.0
+디알텍,2025,CFS,CF,dart_CashAndCashEquivalentsAtEndOfPeriodCf,기말현금및현금성자산,21179675808.0
+디알텍,2025,CFS,CF,ifrs-full_CashFlowsFromUsedInFinancingActivities,재무활동현금흐름,31352292998.0
+디알텍,2025,CFS,CF,dart_DecreaseInGuaranteeDepositsAsFinancialActivities,임대보증금의 감소,11000000.0
+디알텍,2025,CFS,CF,dart_IncreaseInGuaranteeDepositsAsFinancialActivities,임대보증금의 증가,0.0
+디알텍,2025,CFS,CF,dart_PaymentForBondIssueExpenses,사채발행비 지급,220000000.0
+디알텍,2025,CFS,CF,dart_PaymentsOfFinanceLeaseLiabilitiesClassifiedAsFinancingActivities,금융리스부채의 지급,3416346877.0
+디알텍,2025,CFS,CF,dart_ProceedsFromConvertibleBonds,전환사채의 증가,22000000000.0
+디알텍,2025,CFS,CF,dart_ProceedsFromExerciseOfShareOptions,주식선택권행사로 인한 현금유입,109647000.0
+디알텍,2025,CFS,CF,dart_ProceedsFromLongTermBorrowings,장기차입금의 증가,0.0
+디알텍,2025,CFS,CF,dart_ProceedsFromShortTermBorrowings,단기차입금의 증가,6500000000.0
+디알텍,2025,CFS,CF,dart_RepaymentsOfConvertibleBonds,전환사채의 감소,0.0
+디알텍,2025,CFS,CF,dart_RepaymentsOfLongTermBorrowings,장기차입금의 상환,0.0
+디알텍,2025,CFS,CF,dart_RepaymentsOfShortTermBorrowings,단기차입금의 상환,8590000000.0
+디알텍,2025,CFS,CF,-표준계정코드 미사용-,유동성장기차입금의 상환,0.0
+디알텍,2025,CFS,CF,-표준계정코드 미사용-,신주인수권 행사로 인한 현금유입,0.0
+디알텍,2025,CFS,CF,-표준계정코드 미사용-,유상증자,14979992875.0
+디알텍,2025,CFS,CF,-표준계정코드 미사용-,금융리스자산의 처분,0.0
+디알텍,2025,CFS,CF,-표준계정코드 미사용-,전환우선주의 발행,0.0
+디알텍,2025,CFS,CF,ifrs-full_DividendsPaidClassifiedAsFinancingActivities,배당금지급,0.0
+디알텍,2025,CFS,CF,ifrs-full_PaymentsFromChangesInOwnershipInterestsInSubsidiaries,지배력을 상실하지 않는 종속기업에 대한 소유지분의 변동으로 인한 지급,0.0
+디알텍,2025,CFS,CF,ifrs-full_CashFlowsFromUsedInInvestingActivities,투자활동현금흐름,-4602849727.0
+디알텍,2025,CFS,CF,dart_DecreaseInGuaranteeDeposits,임차보증금의 감소,238248686.0
+디알텍,2025,CFS,CF,dart_IncreaseInGuaranteeDeposits,임차보증금의 증가,279687649.0
+디알텍,2025,CFS,CF,dart_ProceedsFromSalesOfFairValueFinancialAsset,당기손익인식금융자산의 처분,1014800000.0
+디알텍,2025,CFS,CF,dart_ProceedsFromSalesOfFinanceLeaseAssets,금융리스자산의 처분,101409128.0
+디알텍,2025,CFS,CF,dart_ProceedsFromSalesOfLongTermFinancialInstruments,장기금융상품의 처분,0.0
+디알텍,2025,CFS,CF,dart_ProceedsFromSalesOfShortTermFinancialInstruments,단기금융상품의 처분,4263000000.0
+디알텍,2025,CFS,CF,dart_PurchaseOfFairValueFinancialAsset,당기손익인식금융자산의 취득,1234229072.0
+디알텍,2025,CFS,CF,dart_PurchaseOfInvestmentsInAssociates,관계기업에 대한 투자자산의 취득,0.0
+디알텍,2025,CFS,CF,dart_PurchaseOfInvestmentsInSubsidiaries,종속기업에 대한 투자자산의 취득,0.0
+디알텍,2025,CFS,CF,dart_PurchaseOfLongTermFinancialInstruments,장기금융상품의 취득,133619406.0
+디알텍,2025,CFS,CF,dart_PurchaseOfShortTermFinancialInstruments,단기금융상품의 취득,1931511810.0
+디알텍,2025,CFS,CF,-표준계정코드 미사용-,기타포괄손익 측정 금융자산의 증가,0.0
+디알텍,2025,CFS,CF,-표준계정코드 미사용-,연결범위변동으로 인한 현금흐름,0.0
+디알텍,2025,CFS,CF,-표준계정코드 미사용-,기타포괄손익 측정 금융자산의 감소,0.0
+디알텍,2025,CFS,CF,ifrs-full_ProceedsFromGovernmentGrantsClassifiedAsInvestingActivities,정부보조금의 수취,0.0
+디알텍,2025,CFS,CF,ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 처분,0.0
+디알텍,2025,CFS,CF,ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 처분,125209880.0
+디알텍,2025,CFS,CF,ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 취득,290471217.0
+디알텍,2025,CFS,CF,ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 취득,6475998267.0
+디알텍,2025,CFS,CF,ifrs-full_CashFlowsFromUsedInOperatingActivities,영업활동현금흐름,-20132047032.0
+디알텍,2025,CFS,CF,dart_NetCashflowsFromUsedInOperations,영업에서 창출된 현금,-17270223380.0
+디알텍,2025,CFS,CF,ifrs-full_IncomeTaxesPaidClassifiedAsOperatingActivities,"법인세 납부, 영업활동",144037641.0
+디알텍,2025,CFS,CF,ifrs-full_InterestPaidClassifiedAsOperatingActivities,이자지급(영업),3130295771.0
+디알텍,2025,CFS,CF,ifrs-full_InterestReceivedClassifiedAsOperatingActivities,이자수취,412509760.0
+디알텍,2025,CFS,CF,ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents,현금및현금성자산에 대한 환율변동효과,-144935097.0
+디알텍,2025,CFS,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges,환율변동효과 반영전 현금및현금성자산의 순증가(감소),6617396239.0
+디알텍,2025,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,
+디알텍,2025,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,
+디알텍,2025,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,
+디알텍,2025,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,
+디알텍,2025,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 금융자산 평가손익 적립금,
+디알텍,2025,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 금융자산 평가손익 적립금,
+디알텍,2025,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치 측정 금융자산 평가손익 적립금,
+디알텍,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,73137345845.0
+디알텍,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,7901525400.0
+디알텍,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-19986571681.0
+디알텍,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-301611623.0
+디알텍,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,72773225505.0
+디알텍,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,28053469.0
+디알텍,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,72801278974.0
+디알텍,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,12022537564.0
+디알텍,2025,CFS,SCE,dart_IncreaseDecreaseThroughChangesInAccountingPolicies,회계정책변경에 따른 증가(감소),
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래,
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,확정급여제도의 재측정손익(세후기타포괄손익),120271568.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,확정급여제도의 재측정손익(세후기타포괄손익),120271568.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,확정급여제도의 재측정손익(세후기타포괄손익),120271568.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,해외사업장환산외환차이(세후기타포괄손익),118715672.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,해외사업장환산외환차이(세후기타포괄손익),-688792.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,해외사업장환산외환차이(세후기타포괄손익),119404464.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,해외사업장환산외환차이(세후기타포괄손익),119404464.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,총포괄손익 계,-23790462704.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,총포괄손익 계,-2813521.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,총포괄손익 계,119404464.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,총포괄손익 계,-23787649183.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,총포괄손익 계,-23907053647.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,신주인수권 행사,
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,주식보상비용,1328571859.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,주식보상비용,1328571859.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,주식보상비용,1328571859.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,6950000.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,109647000.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,109647000.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,142243160.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,주식선택권 행사,-39546160.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,전환권 행사,
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,전환권 행사,
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,전환권 행사,
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,전환권 행사,
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,전환권 행사,
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,27754184485.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,7624993850.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,19183010435.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,946180200.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,소유주와의 거래총액,27754184485.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,총포괄손익,
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,전환우선주 발행,
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,전환권대가,6335968151.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,전환권대가,6335968151.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,전환권대가,6335968151.0
+디알텍,2025,CFS,SCE,-표준계정코드 미사용-,기타포괄손익-공정가치 측정 금융자산 평가손익 재분류(세후기타포괄손익),
+디알텍,2025,CFS,SCE,ifrs-full_DividendsPaid,소유주에 대한 배분으로 인식된 배당금,
+디알텍,2025,CFS,SCE,ifrs-full_DividendsPaid,소유주에 대한 배분으로 인식된 배당금,
+디알텍,2025,CFS,SCE,ifrs-full_DividendsPaid,소유주에 대한 배분으로 인식된 배당금,
+디알텍,2025,CFS,SCE,ifrs-full_Equity,자본총계,8847705600.0
+디알텍,2025,CFS,SCE,ifrs-full_Equity,자본총계,92320356280.0
+디알텍,2025,CFS,SCE,ifrs-full_Equity,자본총계,19647531414.0
+디알텍,2025,CFS,SCE,ifrs-full_Equity,자본총계,76765000755.0
+디알텍,2025,CFS,SCE,ifrs-full_Equity,자본총계,25239948.0
+디알텍,2025,CFS,SCE,ifrs-full_Equity,자본총계,76739760807.0
+디알텍,2025,CFS,SCE,ifrs-full_Equity,자본총계,-182207159.0
+디알텍,2025,CFS,SCE,ifrs-full_Equity,자본총계,-43893625328.0
+디알텍,2025,CFS,SCE,ifrs-full_IssueOfEquity,지분의 발행,19979997475.0
+디알텍,2025,CFS,SCE,ifrs-full_IssueOfEquity,지분의 발행,19979997475.0
+디알텍,2025,CFS,SCE,ifrs-full_IssueOfEquity,지분의 발행,939230200.0
+디알텍,2025,CFS,SCE,ifrs-full_IssueOfEquity,지분의 발행,19040767275.0
+디알텍,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-24029449944.0
+디알텍,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-2124729.0
+디알텍,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-24027325215.0
+디알텍,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-24027325215.0
+샌즈랩,2023,OFS,BS,ifrs-full_Assets,자산총계,46362311664.0
+샌즈랩,2023,OFS,BS,ifrs-full_CurrentAssets,유동자산,38901441085.0
+샌즈랩,2023,OFS,BS,dart_ShortTermOtherReceivables,기타수취채권,56925114.0
+샌즈랩,2023,OFS,BS,dart_ShortTermTradeReceivable,매출채권,5746509821.0
+샌즈랩,2023,OFS,BS,ifrs-full_CashAndCashEquivalents,현금및현금성자산,31296579686.0
+샌즈랩,2023,OFS,BS,ifrs-full_CurrentFinancialAssetsAtFairValueThroughProfitOrLossDesignatedUponInitialRecognition,당기손익-공정가치측정금융자산,1082860000.0
+샌즈랩,2023,OFS,BS,ifrs-full_CurrentTaxAssets,당기법인세자산,160125310.0
+샌즈랩,2023,OFS,BS,ifrs-full_OtherCurrentAssets,기타유동자산,558441154.0
+샌즈랩,2023,OFS,BS,ifrs-full_ShorttermDepositsNotClassifiedAsCashEquivalents,단기금융상품,0.0
+샌즈랩,2023,OFS,BS,ifrs-full_NoncurrentAssets,비유동자산,7460870579.0
+샌즈랩,2023,OFS,BS,dart_LongTermDepositsNotClassifiedAsCashEquivalents,당기손익-공정가치측정금융자산,257850107.0
+샌즈랩,2023,OFS,BS,ifrs-full_DeferredTaxAssets,이연법인세자산,308453094.0
+샌즈랩,2023,OFS,BS,ifrs-full_IntangibleAssetsOtherThanGoodwill,무형자산,808128815.0
+샌즈랩,2023,OFS,BS,ifrs-full_OtherNoncurrentAssets,기타비유동자산,245917699.0
+샌즈랩,2023,OFS,BS,ifrs-full_OtherNoncurrentFinancialAssets,기타수취채권,3001543000.0
+샌즈랩,2023,OFS,BS,ifrs-full_PropertyPlantAndEquipment,유형자산,2838977864.0
+샌즈랩,2023,OFS,BS,dart_CapitalSurplus,자본잉여금,41814036327.0
+샌즈랩,2023,OFS,BS,dart_ElementsOfOtherStockholdersEquity,기타자본항목,-3338982156.0
+샌즈랩,2023,OFS,BS,ifrs-full_Equity,자본총계,40619230679.0
+샌즈랩,2023,OFS,BS,ifrs-full_IssuedCapital,자본금,1509523800.0
+샌즈랩,2023,OFS,BS,ifrs-full_RetainedEarnings,이익잉여금(결손금),634652708.0
+샌즈랩,2023,OFS,BS,ifrs-full_EquityAndLiabilities,자본과부채총계,46362311664.0
+샌즈랩,2023,OFS,BS,ifrs-full_CurrentLiabilities,유동부채,5717205498.0
+샌즈랩,2023,OFS,BS,dart_ShortTermOtherPayables,기타지급채무,716057623.0
+샌즈랩,2023,OFS,BS,ifrs-full_CurrentLeaseLiabilities,리스부채,30101686.0
+샌즈랩,2023,OFS,BS,ifrs-full_CurrentProvisions,유동충당부채,
+샌즈랩,2023,OFS,BS,ifrs-full_CurrentTaxLiabilities,당기법인세부채,
+샌즈랩,2023,OFS,BS,ifrs-full_OtherCurrentLiabilities,기타 유동부채,258876143.0
+샌즈랩,2023,OFS,BS,ifrs-full_TradeAndOtherCurrentPayables,매입채무,4712170046.0
+샌즈랩,2023,OFS,BS,ifrs-full_Liabilities,부채총계,5743080985.0
+샌즈랩,2023,OFS,BS,ifrs-full_NoncurrentLiabilities,비유동부채,25875487.0
+샌즈랩,2023,OFS,BS,ifrs-full_NoncurrentLeaseLiabilities,리스부채,25875487.0
+샌즈랩,2023,OFS,CIS,dart_OperatingIncomeLoss,영업이익(손실),-883678732.0
+샌즈랩,2023,OFS,CIS,dart_OtherGains,기타수익,1031146.0
+샌즈랩,2023,OFS,CIS,dart_OtherLosses,기타비용,274386566.0
+샌즈랩,2023,OFS,CIS,ifrs-full_ComprehensiveIncome,총포괄이익(손실),438727045.0
+샌즈랩,2023,OFS,CIS,ifrs-full_CostOfSales,영업비용,12605592766.0
+샌즈랩,2023,OFS,CIS,ifrs-full_BasicEarningsLossPerShare,기본주당손익,33.0
+샌즈랩,2023,OFS,CIS,ifrs-full_DilutedEarningsLossPerShare,희석주당손익,33.0
+샌즈랩,2023,OFS,CIS,ifrs-full_FinanceCosts,금융비용,1450424.0
+샌즈랩,2023,OFS,CIS,ifrs-full_FinanceIncome,금융수익,1171528522.0
+샌즈랩,2023,OFS,CIS,ifrs-full_IncomeTaxExpenseContinuingOperations,법인세비용(수익),-425683099.0
+샌즈랩,2023,OFS,CIS,ifrs-full_ProfitLoss,당기순이익(손실),438727045.0
+샌즈랩,2023,OFS,CIS,ifrs-full_ProfitLossBeforeTax,법인세비용차감전순이익(손실),13043946.0
+샌즈랩,2023,OFS,CIS,ifrs-full_Revenue,영업수익,11721914034.0
+샌즈랩,2023,OFS,CF,dart_CashAndCashEquivalentsAtBeginningOfPeriodCf,기초의 현금및현금성자산,6011551165.0
+샌즈랩,2023,OFS,CF,dart_CashAndCashEquivalentsAtEndOfPeriodCf,기말의 현금및현금성자산,31296579686.0
+샌즈랩,2023,OFS,CF,ifrs-full_CashFlowsFromUsedInFinancingActivities,재무활동현금흐름,37755344883.0
+샌즈랩,2023,OFS,CF,dart_DispositionOfTreasuryShares,자기주식의 처분,6982500000.0
+샌즈랩,2023,OFS,CF,dart_PaymentsOfFinanceLeaseLiabilitiesClassifiedAsFinancingActivities,리스부채의 상환,82039088.0
+샌즈랩,2023,OFS,CF,ifrs-full_OtherInflowsOutflowsOfCashClassifiedAsFinancingActivities,충당부채의 상환,-10860979.0
+샌즈랩,2023,OFS,CF,ifrs-full_ProceedsFromIssuingShares,주식의 발행,30865744950.0
+샌즈랩,2023,OFS,CF,ifrs-full_CashFlowsFromUsedInInvestingActivities,투자활동현금흐름,-4435362805.0
+샌즈랩,2023,OFS,CF,dart_DecreaseInGuaranteeDeposits,보증금의 감소,100000.0
+샌즈랩,2023,OFS,CF,dart_DecreaseInLoans,대여금의 감소,
+샌즈랩,2023,OFS,CF,dart_IncreaseInGuaranteeDeposits,임차보증금의 증가,
+샌즈랩,2023,OFS,CF,dart_IncreaseInLoans,대여금의 증가,3047700000.0
+샌즈랩,2023,OFS,CF,dart_ProceedsFromSalesOfFairValueFinancialAsset,당기손익-공정가치측정금융자산의 처분,85279629500.0
+샌즈랩,2023,OFS,CF,dart_ProceedsFromSalesOfShortTermFinancialInstruments,금융상품의 감소,1500000000.0
+샌즈랩,2023,OFS,CF,dart_PurchaseOfFairValueFinancialAsset,당기손익인식금융자산의 취득,85487717743.0
+샌즈랩,2023,OFS,CF,dart_PurchaseOfFinancialInstruments,금융상품의 취득,500000000.0
+샌즈랩,2023,OFS,CF,ifrs-full_CashAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities,선급금의 증가,
+샌즈랩,2023,OFS,CF,ifrs-full_ProceedsFromGovernmentGrantsClassifiedAsInvestingActivities,정부보조금의 수취,181286323.0
+샌즈랩,2023,OFS,CF,ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 취득,487043906.0
+샌즈랩,2023,OFS,CF,ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 취득,1873916979.0
+샌즈랩,2023,OFS,CF,ifrs-full_CashFlowsFromUsedInOperatingActivities,영업활동현금흐름,-8034953557.0
+샌즈랩,2023,OFS,CF,dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities,영업으로부터 창출된 현금,-3713356806.0
+샌즈랩,2023,OFS,CF,ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities,법인세의 환급,4589467080.0
+샌즈랩,2023,OFS,CF,ifrs-full_InterestPaidClassifiedAsOperatingActivities,이자지급(영업),1360912.0
+샌즈랩,2023,OFS,CF,ifrs-full_InterestReceivedClassifiedAsOperatingActivities,이자의 수취,269231241.0
+샌즈랩,2023,OFS,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalents,현금및현금성자산의 증감,25285028521.0
+샌즈랩,2023,OFS,SCE,dart_BonusIssue,무상증자,
+샌즈랩,2023,OFS,SCE,dart_BonusIssue,무상증자,
+샌즈랩,2023,OFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,1998416377.0
+샌즈랩,2023,OFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-5193749463.0
+샌즈랩,2023,OFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,5796240177.0
+샌즈랩,2023,OFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,1200000000.0
+샌즈랩,2023,OFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,195925663.0
+샌즈랩,2023,OFS,SCE,dart_OtherTransactions,주식매수선택권,142436955.0
+샌즈랩,2023,OFS,SCE,dart_OtherTransactions,주식매수선택권,142436955.0
+샌즈랩,2023,OFS,SCE,dart_TreasuryShareTransactions,자기주식,7173905352.0
+샌즈랩,2023,OFS,SCE,dart_TreasuryShareTransactions,자기주식,1712330352.0
+샌즈랩,2023,OFS,SCE,dart_TreasuryShareTransactions,자기주식,5461575000.0
+샌즈랩,2023,OFS,SCE,ifrs-full_Equity,자본총계,634652708.0
+샌즈랩,2023,OFS,SCE,ifrs-full_Equity,자본총계,-3338982156.0
+샌즈랩,2023,OFS,SCE,ifrs-full_Equity,자본총계,40619230679.0
+샌즈랩,2023,OFS,SCE,ifrs-full_Equity,자본총계,1509523800.0
+샌즈랩,2023,OFS,SCE,ifrs-full_Equity,자본총계,41814036327.0
+샌즈랩,2023,OFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,기타의자본,
+샌즈랩,2023,OFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,기타의자본,
+샌즈랩,2023,OFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,기타의자본,
+샌즈랩,2023,OFS,SCE,ifrs-full_IssueOfEquity,유상증자,30865744950.0
+샌즈랩,2023,OFS,SCE,ifrs-full_IssueOfEquity,유상증자,30556221150.0
+샌즈랩,2023,OFS,SCE,ifrs-full_IssueOfEquity,유상증자,309523800.0
+샌즈랩,2023,OFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),438727045.0
+샌즈랩,2023,OFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),438727045.0
+샌즈랩,2024,OFS,BS,ifrs-full_Assets,자산총계,50354427420.0
+샌즈랩,2024,OFS,BS,ifrs-full_CurrentAssets,유동자산,36724189767.0
+샌즈랩,2024,OFS,BS,dart_ShortTermOtherReceivables,기타수취채권,386894891.0
+샌즈랩,2024,OFS,BS,dart_ShortTermTradeReceivable,매출채권,382331165.0
+샌즈랩,2024,OFS,BS,ifrs-full_CashAndCashEquivalents,현금및현금성자산,31193889207.0
+샌즈랩,2024,OFS,BS,ifrs-full_CurrentFinancialAssetsAtFairValueThroughProfitOrLossDesignatedUponInitialRecognition,당기손익-공정가치측정금융자산,3500000000.0
+샌즈랩,2024,OFS,BS,ifrs-full_CurrentTaxAssets,당기법인세자산,186416570.0
+샌즈랩,2024,OFS,BS,ifrs-full_OtherCurrentAssets,기타유동자산,1074657934.0
+샌즈랩,2024,OFS,BS,ifrs-full_ShorttermDepositsNotClassifiedAsCashEquivalents,단기금융상품,
+샌즈랩,2024,OFS,BS,ifrs-full_NoncurrentAssets,비유동자산,13630237653.0
+샌즈랩,2024,OFS,BS,dart_LongTermDepositsNotClassifiedAsCashEquivalents,당기손익-공정가치측정금융자산,3521796767.0
+샌즈랩,2024,OFS,BS,ifrs-full_DeferredTaxAssets,이연법인세자산,736327797.0
+샌즈랩,2024,OFS,BS,ifrs-full_IntangibleAssetsOtherThanGoodwill,무형자산,757037287.0
+샌즈랩,2024,OFS,BS,ifrs-full_OtherNoncurrentAssets,기타비유동자산,390746974.0
+샌즈랩,2024,OFS,BS,ifrs-full_OtherNoncurrentFinancialAssets,기타수취채권,570543000.0
+샌즈랩,2024,OFS,BS,ifrs-full_PropertyPlantAndEquipment,유형자산,7653785828.0
+샌즈랩,2024,OFS,BS,dart_CapitalSurplus,자본잉여금,49457014215.0
+샌즈랩,2024,OFS,BS,dart_ElementsOfOtherStockholdersEquity,기타자본항목,-1680934736.0
+샌즈랩,2024,OFS,BS,ifrs-full_Equity,자본총계,47635079222.0
+샌즈랩,2024,OFS,BS,ifrs-full_IssuedCapital,자본금,1524863800.0
+샌즈랩,2024,OFS,BS,ifrs-full_RetainedEarnings,이익잉여금(결손금),-1665864057.0
+샌즈랩,2024,OFS,BS,ifrs-full_EquityAndLiabilities,자본과부채총계,50354427420.0
+샌즈랩,2024,OFS,BS,ifrs-full_CurrentLiabilities,유동부채,2710172998.0
+샌즈랩,2024,OFS,BS,dart_ShortTermOtherPayables,기타지급채무,830684954.0
+샌즈랩,2024,OFS,BS,ifrs-full_CurrentLeaseLiabilities,리스부채,16180541.0
+샌즈랩,2024,OFS,BS,ifrs-full_CurrentProvisions,유동충당부채,
+샌즈랩,2024,OFS,BS,ifrs-full_CurrentTaxLiabilities,당기법인세부채,
+샌즈랩,2024,OFS,BS,ifrs-full_OtherCurrentLiabilities,기타 유동부채,445040338.0
+샌즈랩,2024,OFS,BS,ifrs-full_TradeAndOtherCurrentPayables,매입채무,1418267165.0
+샌즈랩,2024,OFS,BS,ifrs-full_Liabilities,부채총계,2719348198.0
+샌즈랩,2024,OFS,BS,ifrs-full_NoncurrentLiabilities,비유동부채,9175200.0
+샌즈랩,2024,OFS,BS,ifrs-full_NoncurrentLeaseLiabilities,리스부채,9175200.0
+샌즈랩,2024,OFS,CIS,dart_OperatingIncomeLoss,영업이익(손실),-3709115101.0
+샌즈랩,2024,OFS,CIS,dart_OtherGains,기타수익,12319170.0
+샌즈랩,2024,OFS,CIS,dart_OtherLosses,기타비용,62070000.0
+샌즈랩,2024,OFS,CIS,ifrs-full_ComprehensiveIncome,총포괄이익(손실),-2300516765.0
+샌즈랩,2024,OFS,CIS,ifrs-full_CostOfSales,영업비용,12006047934.0
+샌즈랩,2024,OFS,CIS,ifrs-full_BasicEarningsLossPerShare,기본주당손익,-162.0
+샌즈랩,2024,OFS,CIS,ifrs-full_DilutedEarningsLossPerShare,희석주당손익,-162.0
+샌즈랩,2024,OFS,CIS,ifrs-full_FinanceCosts,금융비용,427779046.0
+샌즈랩,2024,OFS,CIS,ifrs-full_FinanceIncome,금융수익,1399177688.0
+샌즈랩,2024,OFS,CIS,ifrs-full_IncomeTaxExpenseContinuingOperations,법인세비용(수익),-486950524.0
+샌즈랩,2024,OFS,CIS,ifrs-full_ProfitLoss,당기순이익(손실),-2300516765.0
+샌즈랩,2024,OFS,CIS,ifrs-full_ProfitLossBeforeTax,법인세비용차감전순이익(손실),-2787467289.0
+샌즈랩,2024,OFS,CIS,ifrs-full_Revenue,영업수익,8296932833.0
+샌즈랩,2024,OFS,CF,dart_CashAndCashEquivalentsAtBeginningOfPeriodCf,기초의 현금및현금성자산,31296579686.0
+샌즈랩,2024,OFS,CF,dart_CashAndCashEquivalentsAtEndOfPeriodCf,기말의 현금및현금성자산,31193889207.0
+샌즈랩,2024,OFS,CF,ifrs-full_CashFlowsFromUsedInFinancingActivities,재무활동현금흐름,9255224948.0
+샌즈랩,2024,OFS,CF,dart_DispositionOfTreasuryShares,자기주식의 처분,8672246380.0
+샌즈랩,2024,OFS,CF,dart_PaymentsOfFinanceLeaseLiabilitiesClassifiedAsFinancingActivities,리스부채의 상환,30621432.0
+샌즈랩,2024,OFS,CF,ifrs-full_OtherInflowsOutflowsOfCashClassifiedAsFinancingActivities,충당부채의 상환,
+샌즈랩,2024,OFS,CF,ifrs-full_ProceedsFromIssuingShares,주식의 발행,613600000.0
+샌즈랩,2024,OFS,CF,ifrs-full_CashFlowsFromUsedInInvestingActivities,투자활동현금흐름,-9146224129.0
+샌즈랩,2024,OFS,CF,dart_DecreaseInGuaranteeDeposits,보증금의 감소,1000000.0
+샌즈랩,2024,OFS,CF,dart_DecreaseInLoans,대여금의 감소,3942100000.0
+샌즈랩,2024,OFS,CF,dart_IncreaseInGuaranteeDeposits,임차보증금의 증가,410000000.0
+샌즈랩,2024,OFS,CF,dart_IncreaseInLoans,대여금의 증가,1081000000.0
+샌즈랩,2024,OFS,CF,dart_ProceedsFromSalesOfFairValueFinancialAsset,당기손익-공정가치측정금융자산의 처분,105885071448.0
+샌즈랩,2024,OFS,CF,dart_ProceedsFromSalesOfShortTermFinancialInstruments,금융상품의 감소,3800000000.0
+샌즈랩,2024,OFS,CF,dart_PurchaseOfFairValueFinancialAsset,당기손익인식금융자산의 취득,111956758496.0
+샌즈랩,2024,OFS,CF,dart_PurchaseOfFinancialInstruments,금융상품의 취득,3800000000.0
+샌즈랩,2024,OFS,CF,ifrs-full_CashAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities,선급금의 증가,
+샌즈랩,2024,OFS,CF,ifrs-full_ProceedsFromGovernmentGrantsClassifiedAsInvestingActivities,정부보조금의 수취,59340000.0
+샌즈랩,2024,OFS,CF,ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 처분,18181818.0
+샌즈랩,2024,OFS,CF,ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 취득,1088819.0
+샌즈랩,2024,OFS,CF,ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 취득,5603070080.0
+샌즈랩,2024,OFS,CF,ifrs-full_CashFlowsFromUsedInOperatingActivities,영업활동현금흐름,-211691298.0
+샌즈랩,2024,OFS,CF,dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities,영업으로부터 창출된 현금,-1595639099.0
+샌즈랩,2024,OFS,CF,ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities,법인세의 환급,-28286360.0
+샌즈랩,2024,OFS,CF,ifrs-full_InterestPaidClassifiedAsOperatingActivities,이자지급(영업),9337584.0
+샌즈랩,2024,OFS,CF,ifrs-full_InterestReceivedClassifiedAsOperatingActivities,이자의 수취,1364999025.0
+샌즈랩,2024,OFS,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalents,현금및현금성자산의 증감,-102690479.0
+샌즈랩,2024,OFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-3338982156.0
+샌즈랩,2024,OFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,40619230679.0
+샌즈랩,2024,OFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,634652708.0
+샌즈랩,2024,OFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,41814036327.0
+샌즈랩,2024,OFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,1509523800.0
+샌즈랩,2024,OFS,SCE,dart_OtherTransactions,주식매수선택권,35017129.0
+샌즈랩,2024,OFS,SCE,dart_OtherTransactions,주식매수선택권,35017129.0
+샌즈랩,2024,OFS,SCE,dart_TreasuryShareTransactions,자기주식,1876508587.0
+샌즈랩,2024,OFS,SCE,dart_TreasuryShareTransactions,자기주식,8667748179.0
+샌즈랩,2024,OFS,SCE,dart_TreasuryShareTransactions,자기주식,6791239592.0
+샌즈랩,2024,OFS,SCE,ifrs-full_Equity,자본총계,1524863800.0
+샌즈랩,2024,OFS,SCE,ifrs-full_Equity,자본총계,-1665864057.0
+샌즈랩,2024,OFS,SCE,ifrs-full_Equity,자본총계,-1680934736.0
+샌즈랩,2024,OFS,SCE,ifrs-full_Equity,자본총계,47635079222.0
+샌즈랩,2024,OFS,SCE,ifrs-full_Equity,자본총계,49457014215.0
+샌즈랩,2024,OFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,기타의자본,
+샌즈랩,2024,OFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,기타의자본,
+샌즈랩,2024,OFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,기타의자본,
+샌즈랩,2024,OFS,SCE,ifrs-full_IssueOfEquity,유상증자,613600000.0
+샌즈랩,2024,OFS,SCE,ifrs-full_IssueOfEquity,유상증자,-253478296.0
+샌즈랩,2024,OFS,SCE,ifrs-full_IssueOfEquity,유상증자,851738296.0
+샌즈랩,2024,OFS,SCE,ifrs-full_IssueOfEquity,유상증자,15340000.0
+샌즈랩,2024,OFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-2300516765.0
+샌즈랩,2024,OFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-2300516765.0
+샌즈랩,2025,CFS,BS,ifrs-full_Assets,자산총계,58015638290.0
+샌즈랩,2025,CFS,BS,ifrs-full_CurrentAssets,유동자산,37459237605.0
+샌즈랩,2025,CFS,BS,ifrs-full_CashAndCashEquivalents,현금및현금성자산,34012562006.0
+샌즈랩,2025,CFS,BS,ifrs-full_CurrentFinancialAssetsAtFairValueThroughProfitOrLossDesignatedUponInitialRecognition,당기손익-공정가치측정금융자산,0.0
+샌즈랩,2025,CFS,BS,ifrs-full_CurrentTaxAssets,당기법인세자산,149793870.0
+샌즈랩,2025,CFS,BS,ifrs-full_OtherCurrentAssets,기타유동자산,642342602.0
+샌즈랩,2025,CFS,BS,ifrs-full_TradeAndOtherCurrentReceivables,매출채권 및 기타유동채권,2654539127.0
+샌즈랩,2025,CFS,BS,ifrs-full_NoncurrentAssets,비유동자산,20556400685.0
+샌즈랩,2025,CFS,BS,dart_LongTermDepositsNotClassifiedAsCashEquivalents,당기손익-공정가치측정금융자산,9707372498.0
+샌즈랩,2025,CFS,BS,ifrs-full_DeferredTaxAssets,이연법인세자산,583743065.0
+샌즈랩,2025,CFS,BS,ifrs-full_IntangibleAssetsOtherThanGoodwill,무형자산,2411959203.0
+샌즈랩,2025,CFS,BS,ifrs-full_OtherNoncurrentAssets,기타비유동자산,613992907.0
+샌즈랩,2025,CFS,BS,ifrs-full_OtherNoncurrentFinancialAssets,기타수취채권,160543000.0
+샌즈랩,2025,CFS,BS,ifrs-full_PropertyPlantAndEquipment,유형자산,7078790012.0
+샌즈랩,2025,CFS,BS,ifrs-full_Equity,자본총계,54268839431.0
+샌즈랩,2025,CFS,BS,ifrs-full_EquityAttributableToOwnersOfParent,지배기업의 소유주에게 귀속되는 자본,54017642555.0
+샌즈랩,2025,CFS,BS,dart_CapitalSurplus,자본잉여금,24706386331.0
+샌즈랩,2025,CFS,BS,dart_ElementsOfOtherStockholdersEquity,기타자본항목,0.0
+샌즈랩,2025,CFS,BS,ifrs-full_IssuedCapital,자본금,1526763800.0
+샌즈랩,2025,CFS,BS,ifrs-full_RetainedEarnings,이익잉여금(결손금),27784492424.0
+샌즈랩,2025,CFS,BS,ifrs-full_NoncontrollingInterests,비지배지분,251196876.0
+샌즈랩,2025,CFS,BS,ifrs-full_EquityAndLiabilities,자본과부채총계,58015638290.0
+샌즈랩,2025,CFS,BS,ifrs-full_CurrentLiabilities,유동부채,3746798859.0
+샌즈랩,2025,CFS,BS,ifrs-full_CurrentLeaseLiabilities,유동 리스부채,8909909.0
+샌즈랩,2025,CFS,BS,ifrs-full_OtherCurrentLiabilities,기타 유동부채,1032002204.0
+샌즈랩,2025,CFS,BS,ifrs-full_TradeAndOtherCurrentPayables,매입채무 및 기타유동채무,2705886746.0
+샌즈랩,2025,CFS,BS,ifrs-full_Liabilities,부채총계,3746798859.0
+샌즈랩,2025,CFS,BS,ifrs-full_NoncurrentLiabilities,비유동부채,0.0
+샌즈랩,2025,CFS,BS,ifrs-full_NoncurrentLeaseLiabilities,비유동 리스부채,0.0
+샌즈랩,2025,CFS,CIS,dart_OperatingIncomeLoss,영업이익(손실),-1770367370.0
+샌즈랩,2025,CFS,CIS,dart_OtherGains,기타수익,10771262.0
+샌즈랩,2025,CFS,CIS,dart_OtherLosses,기타비용,72366938.0
+샌즈랩,2025,CFS,CIS,ifrs-full_ComprehensiveIncome,총포괄이익(손실),-465465403.0
+샌즈랩,2025,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToNoncontrollingInterests,"포괄손익, 비지배지분",84178116.0
+샌즈랩,2025,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToOwnersOfParent,"포괄손익, 지배기업의 소유주에게 귀속되는 지분",-549643519.0
+샌즈랩,2025,CFS,CIS,ifrs-full_CostOfSales,영업비용,13382449712.0
+샌즈랩,2025,CFS,CIS,ifrs-full_BasicEarningsLossPerShare,기본주당손익,-36.0
+샌즈랩,2025,CFS,CIS,ifrs-full_DilutedEarningsLossPerShare,희석주당손익,-36.0
+샌즈랩,2025,CFS,CIS,ifrs-full_FinanceCosts,금융비용,354168.0
+샌즈랩,2025,CFS,CIS,ifrs-full_FinanceIncome,금융수익,1795293395.0
+샌즈랩,2025,CFS,CIS,ifrs-full_IncomeTaxExpenseContinuingOperations,법인세비용(수익),428441584.0
+샌즈랩,2025,CFS,CIS,ifrs-full_ProfitLoss,당기순이익(손실),-465465403.0
+샌즈랩,2025,CFS,CIS,ifrs-full_ProfitLossAttributableToNoncontrollingInterests,비지배지분에 귀속되는 당기순이익(손실),84178116.0
+샌즈랩,2025,CFS,CIS,ifrs-full_ProfitLossAttributableToOwnersOfParent,지배기업의 소유주에게 귀속되는 당기순이익(손실),-549643519.0
+샌즈랩,2025,CFS,CIS,ifrs-full_ProfitLossBeforeTax,법인세비용차감전순이익(손실),-37023819.0
+샌즈랩,2025,CFS,CIS,ifrs-full_Revenue,영업수익,11612082342.0
+샌즈랩,2025,CFS,CF,dart_CashAndCashEquivalentsAtBeginningOfPeriodCf,기초의 현금및현금성자산,31193889207.0
+샌즈랩,2025,CFS,CF,dart_CashAndCashEquivalentsAtEndOfPeriodCf,기말의 현금및현금성자산,34012562006.0
+샌즈랩,2025,CFS,CF,ifrs-full_CashFlowsFromUsedInFinancingActivities,재무활동현금흐름,6639904168.0
+샌즈랩,2025,CFS,CF,dart_DispositionOfTreasuryShares,자기주식의 처분,6580350000.0
+샌즈랩,2025,CFS,CF,dart_PaymentsOfFinanceLeaseLiabilitiesClassifiedAsFinancingActivities,리스부채의 상환,16445832.0
+샌즈랩,2025,CFS,CF,ifrs-full_OtherInflowsOutflowsOfCashClassifiedAsFinancingActivities,현금의기타유입(유출),0.0
+샌즈랩,2025,CFS,CF,ifrs-full_ProceedsFromIssuingShares,주식의 발행,76000000.0
+샌즈랩,2025,CFS,CF,ifrs-full_CashFlowsFromUsedInInvestingActivities,투자활동현금흐름,-4146156586.0
+샌즈랩,2025,CFS,CF,dart_DecreaseInGuaranteeDeposits,보증금의 감소,410000000.0
+샌즈랩,2025,CFS,CF,dart_DecreaseInLoans,대여금의 감소,14100000.0
+샌즈랩,2025,CFS,CF,dart_IncreaseInGuaranteeDeposits,보증금의 증가,0.0
+샌즈랩,2025,CFS,CF,dart_IncreaseInLoans,대여금의 증가,1020000000.0
+샌즈랩,2025,CFS,CF,dart_ProceedsFromSalesOfFairValueFinancialAsset,당기손익인식금융자산의 처분,96283793381.0
+샌즈랩,2025,CFS,CF,dart_ProceedsFromSalesOfFinancialInstruments,금융상품의 처분,0.0
+샌즈랩,2025,CFS,CF,dart_PurchaseOfFairValueFinancialAsset,당기손익인식금융자산의 취득,96975069420.0
+샌즈랩,2025,CFS,CF,dart_PurchaseOfOtherNonCurrentFinancialAssets,기타비유동자산의 취득,324174356.0
+샌즈랩,2025,CFS,CF,dart_PurchaseOfShortTermFinancialInstruments,단기금융상품의 취득,0.0
+샌즈랩,2025,CFS,CF,ifrs-full_CashFlowsUsedInObtainingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities,연결범위 변동에 따른 현금 유출,1625693118.0
+샌즈랩,2025,CFS,CF,ifrs-full_OtherInflowsOutflowsOfCashClassifiedAsInvestingActivities,정부보조금 수취,214693000.0
+샌즈랩,2025,CFS,CF,ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 처분,7272727.0
+샌즈랩,2025,CFS,CF,ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 취득,536250000.0
+샌즈랩,2025,CFS,CF,ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 취득,594828800.0
+샌즈랩,2025,CFS,CF,ifrs-full_CashFlowsFromUsedInOperatingActivities,영업활동현금흐름,324925217.0
+샌즈랩,2025,CFS,CF,dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities,영업으로부터 창출된 현금,-738177673.0
+샌즈랩,2025,CFS,CF,ifrs-full_DividendsReceivedClassifiedAsOperatingActivities,배당금수취(영업),40800800.0
+샌즈랩,2025,CFS,CF,ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities,법인세환급(납부),-36676790.0
+샌즈랩,2025,CFS,CF,ifrs-full_InterestPaidClassifiedAsOperatingActivities,이자지급(영업),354168.0
+샌즈랩,2025,CFS,CF,ifrs-full_InterestReceivedClassifiedAsOperatingActivities,이자의 수취,985979468.0
+샌즈랩,2025,CFS,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalents,현금및현금성자산의 증감,2818672799.0
+샌즈랩,2025,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,0.0
+샌즈랩,2025,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,0.0
+샌즈랩,2025,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,0.0
+샌즈랩,2025,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,167018760.0
+샌즈랩,2025,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,167018760.0
+샌즈랩,2025,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,0.0
+샌즈랩,2025,CFS,SCE,dart_ChangesInConsolidatedCompanies,연결대상범위의 변동,0.0
+샌즈랩,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,1524863800.0
+샌즈랩,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-1665864057.0
+샌즈랩,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-1680934736.0
+샌즈랩,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,47635079222.0
+샌즈랩,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,0.0
+샌즈랩,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,47635079222.0
+샌즈랩,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,49457014215.0
+샌즈랩,2025,CFS,SCE,dart_IncreaseDecreaseThroughChangesInAccountingPolicies,자본잉여금 전환,0.0
+샌즈랩,2025,CFS,SCE,dart_IncreaseDecreaseThroughChangesInAccountingPolicies,자본잉여금 전환,0.0
+샌즈랩,2025,CFS,SCE,dart_IncreaseDecreaseThroughChangesInAccountingPolicies,자본잉여금 전환,0.0
+샌즈랩,2025,CFS,SCE,dart_IncreaseDecreaseThroughChangesInAccountingPolicies,자본잉여금 전환,0.0
+샌즈랩,2025,CFS,SCE,dart_IncreaseDecreaseThroughChangesInAccountingPolicies,자본잉여금 전환,30000000000.0
+샌즈랩,2025,CFS,SCE,dart_IncreaseDecreaseThroughChangesInAccountingPolicies,자본잉여금 전환,0.0
+샌즈랩,2025,CFS,SCE,dart_IncreaseDecreaseThroughChangesInAccountingPolicies,자본잉여금 전환,-30000000000.0
+샌즈랩,2025,CFS,SCE,dart_OtherTransactions,주식매수선택권,76000000.0
+샌즈랩,2025,CFS,SCE,dart_OtherTransactions,주식매수선택권,0.0
+샌즈랩,2025,CFS,SCE,dart_OtherTransactions,주식매수선택권,76000000.0
+샌즈랩,2025,CFS,SCE,dart_OtherTransactions,주식매수선택권,-31395616.0
+샌즈랩,2025,CFS,SCE,dart_OtherTransactions,주식매수선택권,0.0
+샌즈랩,2025,CFS,SCE,dart_OtherTransactions,주식매수선택권,1900000.0
+샌즈랩,2025,CFS,SCE,dart_OtherTransactions,주식매수선택권,105495616.0
+샌즈랩,2025,CFS,SCE,dart_TreasuryShareTransactions,자기주식,0.0
+샌즈랩,2025,CFS,SCE,dart_TreasuryShareTransactions,자기주식,6856206852.0
+샌즈랩,2025,CFS,SCE,dart_TreasuryShareTransactions,자기주식,6856206852.0
+샌즈랩,2025,CFS,SCE,dart_TreasuryShareTransactions,자기주식,5143876500.0
+샌즈랩,2025,CFS,SCE,dart_TreasuryShareTransactions,자기주식,0.0
+샌즈랩,2025,CFS,SCE,dart_TreasuryShareTransactions,자기주식,0.0
+샌즈랩,2025,CFS,SCE,dart_TreasuryShareTransactions,자기주식,1712330352.0
+샌즈랩,2025,CFS,SCE,ifrs-full_Equity,자본총계,1526763800.0
+샌즈랩,2025,CFS,SCE,ifrs-full_Equity,자본총계,27784492424.0
+샌즈랩,2025,CFS,SCE,ifrs-full_Equity,자본총계,0.0
+샌즈랩,2025,CFS,SCE,ifrs-full_Equity,자본총계,54017642555.0
+샌즈랩,2025,CFS,SCE,ifrs-full_Equity,자본총계,251196876.0
+샌즈랩,2025,CFS,SCE,ifrs-full_Equity,자본총계,54268839431.0
+샌즈랩,2025,CFS,SCE,ifrs-full_Equity,자본총계,24706386331.0
+샌즈랩,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,주식보상비용,0.0
+샌즈랩,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,주식보상비용,0.0
+샌즈랩,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,주식보상비용,0.0
+샌즈랩,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,주식보상비용,0.0
+샌즈랩,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,주식보상비용,0.0
+샌즈랩,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,주식보상비용,0.0
+샌즈랩,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,주식보상비용,0.0
+샌즈랩,2025,CFS,SCE,ifrs-full_IssueOfEquity,지분의 발행,0.0
+샌즈랩,2025,CFS,SCE,ifrs-full_IssueOfEquity,지분의 발행,0.0
+샌즈랩,2025,CFS,SCE,ifrs-full_IssueOfEquity,지분의 발행,0.0
+샌즈랩,2025,CFS,SCE,ifrs-full_IssueOfEquity,지분의 발행,0.0
+샌즈랩,2025,CFS,SCE,ifrs-full_IssueOfEquity,지분의 발행,0.0
+샌즈랩,2025,CFS,SCE,ifrs-full_IssueOfEquity,지분의 발행,0.0
+샌즈랩,2025,CFS,SCE,ifrs-full_IssueOfEquity,지분의 발행,0.0
+샌즈랩,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-465465403.0
+샌즈랩,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),84178116.0
+샌즈랩,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),0.0
+샌즈랩,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-549643519.0
+샌즈랩,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),0.0
+샌즈랩,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-549643519.0
+샌즈랩,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),0.0
+티에이치엔,2023,CFS,BS,ifrs-full_Assets,자산총계,402977300428.0
+티에이치엔,2023,CFS,BS,ifrs-full_CurrentAssets,유동자산,202306023248.0
+티에이치엔,2023,CFS,BS,dart_CurrentDerivativeAsset,유동파생상품자산,0.0
+티에이치엔,2023,CFS,BS,dart_ShortTermTradeReceivable,매출채권,38245098620.0
+티에이치엔,2023,CFS,BS,ifrs-full_CashAndCashEquivalents,현금및현금성자산,43003927103.0
+티에이치엔,2023,CFS,BS,ifrs-full_CurrentTaxAssets,당기법인세자산,389175174.0
+티에이치엔,2023,CFS,BS,ifrs-full_Inventories,재고자산,99067293482.0
+티에이치엔,2023,CFS,BS,ifrs-full_OtherCurrentAssets,기타유동자산,14274244530.0
+티에이치엔,2023,CFS,BS,ifrs-full_ShorttermDepositsNotClassifiedAsCashEquivalents,단기금융상품,1289400000.0
+티에이치엔,2023,CFS,BS,ifrs-full_TradeAndOtherCurrentReceivables,기타유동수취채권,6036884339.0
+티에이치엔,2023,CFS,BS,ifrs-full_NoncurrentAssets,비유동자산,200671277180.0
+티에이치엔,2023,CFS,BS,dart_LongTermDepositsNotClassifiedAsCashEquivalents,장기금융상품,50000000.0
+티에이치엔,2023,CFS,BS,dart_LongTermTradeAndOtherNonCurrentReceivablesGross,기타비유동수취채권,6668396151.0
+티에이치엔,2023,CFS,BS,ifrs-full_DeferredTaxAssets,이연법인세자산,621013555.0
+티에이치엔,2023,CFS,BS,ifrs-full_IntangibleAssetsOtherThanGoodwill,무형자산,1537804906.0
+티에이치엔,2023,CFS,BS,ifrs-full_InvestmentsInAssociates,관계기업에 대한 투자자산,6800887098.0
+티에이치엔,2023,CFS,BS,ifrs-full_NoncurrentDerivativeFinancialAssets,비유동파생상품자산,0.0
+티에이치엔,2023,CFS,BS,ifrs-full_NoncurrentFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치금융자산,19944969502.0
+티에이치엔,2023,CFS,BS,ifrs-full_PropertyPlantAndEquipment,유형자산,165048205968.0
+티에이치엔,2023,CFS,BS,ifrs-full_Equity,자본총계,118206064350.0
+티에이치엔,2023,CFS,BS,ifrs-full_EquityAttributableToOwnersOfParent,지배기업의 소유주에게 귀속되는 자본,111525264953.0
+티에이치엔,2023,CFS,BS,dart_ElementsOfOtherStockholdersEquity,기타자본항목,432861576.0
+티에이치엔,2023,CFS,BS,dart_OtherComprehensiveIncomeLossAccumulatedAmount,기타포괄손익누계액,54648412411.0
+티에이치엔,2023,CFS,BS,ifrs-full_IssuedCapital,자본금,9000000000.0
+티에이치엔,2023,CFS,BS,ifrs-full_RetainedEarnings,이익잉여금(결손금),45343990966.0
+티에이치엔,2023,CFS,BS,ifrs-full_SharePremium,주식발행초과금,2100000000.0
+티에이치엔,2023,CFS,BS,ifrs-full_NoncontrollingInterests,비지배지분,6680799397.0
+티에이치엔,2023,CFS,BS,ifrs-full_EquityAndLiabilities,자본과부채총계,402977300428.0
+티에이치엔,2023,CFS,BS,ifrs-full_CurrentLiabilities,유동부채,211790140496.0
+티에이치엔,2023,CFS,BS,dart_ShortTermTradePayables,단기매입채무,69921127646.0
+티에이치엔,2023,CFS,BS,-표준계정코드 미사용-,사채(유동),0.0
+티에이치엔,2023,CFS,BS,ifrs-full_CurrentPortionOfLongtermBorrowings,유동성장기차입금,21524621251.0
+티에이치엔,2023,CFS,BS,ifrs-full_CurrentTaxLiabilities,당기법인세부채,8065445176.0
+티에이치엔,2023,CFS,BS,ifrs-full_OtherCurrentLiabilities,기타유동부채,23816428870.0
+티에이치엔,2023,CFS,BS,ifrs-full_ShorttermBorrowings,단기차입금,42371822544.0
+티에이치엔,2023,CFS,BS,ifrs-full_TradeAndOtherCurrentPayables,기타유동지급채무,46090695009.0
+티에이치엔,2023,CFS,BS,ifrs-full_Liabilities,부채총계,284771236078.0
+티에이치엔,2023,CFS,BS,ifrs-full_NoncurrentLiabilities,비유동부채,72981095582.0
+티에이치엔,2023,CFS,BS,dart_BondsIssuedNominalValue,사채(비유동),7000000000.0
+티에이치엔,2023,CFS,BS,dart_LongTermBorrowingsGross,장기차입금,39515424548.0
+티에이치엔,2023,CFS,BS,dart_LongTermTradeAndOtherNonCurrentPayables,기타비유동지급채무,9909208401.0
+티에이치엔,2023,CFS,BS,dart_NonCurrentProvisionsForProductWarranties,판매보증충당부채,1074076290.0
+티에이치엔,2023,CFS,BS,dart_PostemploymentBenefitObligations,확정급여부채,4656948904.0
+티에이치엔,2023,CFS,BS,ifrs-full_DeferredTaxLiabilities,이연법인세부채,8514103667.0
+티에이치엔,2023,CFS,BS,ifrs-full_OtherNoncurrentLiabilities,기타비유동부채,2311333772.0
+티에이치엔,2023,CFS,CIS,dart_OperatingIncomeLoss,영업이익(손실),43062857026.0
+티에이치엔,2023,CFS,CIS,dart_OtherGains,기타수익,26977237713.0
+티에이치엔,2023,CFS,CIS,dart_OtherLosses,기타비용,26493896365.0
+티에이치엔,2023,CFS,CIS,dart_TotalSellingGeneralAdministrativeExpenses,판매비와관리비,49797018443.0
+티에이치엔,2023,CFS,CIS,-표준계정코드 미사용-,관계기업투자손익,-457483870.0
+티에이치엔,2023,CFS,CIS,ifrs-full_ComprehensiveIncome,총포괄손익,24943640368.0
+티에이치엔,2023,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToNoncontrollingInterests,비지배기업지분,-1104027418.0
+티에이치엔,2023,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToOwnersOfParent,지배기업지분,26047667786.0
+티에이치엔,2023,CFS,CIS,ifrs-full_CostOfSales,매출원가,493438430533.0
+티에이치엔,2023,CFS,CIS,ifrs-full_BasicEarningsLossPerShare,기본주당순손익,1579.0
+티에이치엔,2023,CFS,CIS,ifrs-full_FinanceCosts,금융비용,6624375121.0
+티에이치엔,2023,CFS,CIS,ifrs-full_FinanceIncome,금융수익,953133334.0
+티에이치엔,2023,CFS,CIS,ifrs-full_GrossProfit,매출총이익,92859875469.0
+티에이치엔,2023,CFS,CIS,ifrs-full_IncomeTaxExpenseContinuingOperations,법인세비용(수익),9850245752.0
+티에이치엔,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncome,법인세비용차감후 기타포괄손익,-2623586597.0
+티에이치엔,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillBeReclassifiedToProfitOrLossNetOfTax,당기손익으로 재분류될 수 있는 항목(세후기타포괄손익),-3094449430.0
+티에이치엔,2023,CFS,CIS,-표준계정코드 미사용-,부의지분법자본변동,0.0
+티에이치엔,2023,CFS,CIS,-표준계정코드 미사용-,지분법자본변동,-15660593.0
+티에이치엔,2023,CFS,CIS,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산외환차이(세후기타포괄손익),-3078788837.0
+티에이치엔,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillNotBeReclassifiedToProfitOrLossNetOfTax,당기손익으로 재분류되지 않는 항목,470862833.0
+티에이치엔,2023,CFS,CIS,-표준계정코드 미사용-,기타포괄손익-공정가치금융자산평가손익,3321449550.0
+티에이치엔,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,순확정급여부채의 재측정요소,-2878931659.0
+티에이치엔,2023,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRevaluation,자산재평가손익(세후기타포괄손익),28344942.0
+티에이치엔,2023,CFS,CIS,ifrs-full_ProfitLoss,당기순이익(손실),27567226965.0
+티에이치엔,2023,CFS,CIS,ifrs-full_ProfitLossAttributableToNoncontrollingInterests,비지배지분에 귀속되는 당기순이익(손실),-856257683.0
+티에이치엔,2023,CFS,CIS,ifrs-full_ProfitLossAttributableToOwnersOfParent,지배기업의 소유주에게 귀속되는 당기순이익(손실),28423484648.0
+티에이치엔,2023,CFS,CIS,ifrs-full_ProfitLossBeforeTax,법인세비용차감전순이익(손실),37417472717.0
+티에이치엔,2023,CFS,CIS,ifrs-full_Revenue,매출액,586298306002.0
+티에이치엔,2023,CFS,CF,dart_CashAndCashEquivalentsAtBeginningOfPeriodCf,기초현금및현금성자산,35657685420.0
+티에이치엔,2023,CFS,CF,dart_CashAndCashEquivalentsAtEndOfPeriodCf,기말현금및현금성자산(정부보조금 차감전),43004764116.0
+티에이치엔,2023,CFS,CF,-표준계정코드 미사용-,현금및현금성자산에 포함된 정부보조금,-837013.0
+티에이치엔,2023,CFS,CF,-표준계정코드 미사용-,기말현금및현금성자산(정부보조금 차감후),43003927103.0
+티에이치엔,2023,CFS,CF,ifrs-full_CashFlowsFromUsedInFinancingActivities,재무활동현금흐름,-24590031800.0
+티에이치엔,2023,CFS,CF,dart_ProceedsFromBonds,사채의 증가,0.0
+티에이치엔,2023,CFS,CF,dart_ProceedsFromLongTermBorrowings,장기차입금의 증가,3600000000.0
+티에이치엔,2023,CFS,CF,dart_ProceedsFromShortTermBorrowings,단기차입금의 증가,10756011470.0
+티에이치엔,2023,CFS,CF,dart_RepaymentsOfBonds,사채의 상환,5000000000.0
+티에이치엔,2023,CFS,CF,dart_RepaymentsOfShortTermBorrowings,단기차입금의 상환,0.0
+티에이치엔,2023,CFS,CF,-표준계정코드 미사용-,기타유동지급채무의 감소,6511840676.0
+티에이치엔,2023,CFS,CF,-표준계정코드 미사용-,유동성장기차입금의 감소,30043821499.0
+티에이치엔,2023,CFS,CF,-표준계정코드 미사용-,종속기업유상증자,3509618905.0
+티에이치엔,2023,CFS,CF,-표준계정코드 미사용-,기타비유동지급채무의 증가,0.0
+티에이치엔,2023,CFS,CF,ifrs-full_DividendsPaidClassifiedAsFinancingActivities,배당금지급,900000000.0
+티에이치엔,2023,CFS,CF,ifrs-full_CashFlowsFromUsedInInvestingActivities,투자활동현금흐름,-13035938472.0
+티에이치엔,2023,CFS,CF,dart_ProceedsFromSalesOfInvestmentsInSubsidiaries,종속기업에 대한 투자자산의 처분,3779929382.0
+티에이치엔,2023,CFS,CF,dart_ProceedsFromSalesOfLongTermLoansAndReceivables,기타비유동수취채권의 처분,190258.0
+티에이치엔,2023,CFS,CF,dart_ProceedsFromSalesOfShortTermFinancialInstruments,단기금융상품의 처분,766706430.0
+티에이치엔,2023,CFS,CF,dart_ProceedsFromSalesOfShortTermLoansAndReceivables,기타유동수취채권의 처분,228226095.0
+티에이치엔,2023,CFS,CF,dart_PurchaseOfInvestmentsInAssociates,관계기업에 대한 투자자산의 취득,0.0
+티에이치엔,2023,CFS,CF,dart_PurchaseOfLongTermFinancialInstruments,장기금융상품의 취득,0.0
+티에이치엔,2023,CFS,CF,dart_PurchaseOfLongTermLoansAndReceivables,기타비유동수취채권의 취득,148938056.0
+티에이치엔,2023,CFS,CF,dart_PurchaseOfOtherFinancialAssets,기타금융자산의 취득,0.0
+티에이치엔,2023,CFS,CF,dart_PurchaseOfShortTermLoansAndReceivables,기타유동수취채권의 취득,0.0
+티에이치엔,2023,CFS,CF,dart_RepaymentOfGovernmentGrantsClassifiedAsInvestingActivities,정부보조금의 상환,14558119.0
+티에이치엔,2023,CFS,CF,ifrs-full_ProceedsFromGovernmentGrantsClassifiedAsInvestingActivities,정부보조금의 수취,10000000.0
+티에이치엔,2023,CFS,CF,ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 처분,2296477909.0
+티에이치엔,2023,CFS,CF,ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 취득,40713486.0
+티에이치엔,2023,CFS,CF,ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 취득,19913258885.0
+티에이치엔,2023,CFS,CF,ifrs-full_CashFlowsFromUsedInOperatingActivities,영업활동현금흐름,44720081835.0
+티에이치엔,2023,CFS,CF,ifrs-full_AdjustmentsForReconcileProfitLoss,영업으로부터 창출된 현금,53057524952.0
+티에이치엔,2023,CFS,CF,ifrs-full_DividendsReceivedClassifiedAsOperatingActivities,배당금수취(영업),685999700.0
+티에이치엔,2023,CFS,CF,ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities,법인세환급(납부),3496291837.0
+티에이치엔,2023,CFS,CF,ifrs-full_InterestPaidClassifiedAsOperatingActivities,이자지급(영업),6308392297.0
+티에이치엔,2023,CFS,CF,ifrs-full_InterestReceivedClassifiedAsOperatingActivities,이자수취,781241317.0
+티에이치엔,2023,CFS,CF,ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents,현금및현금성자산에 대한 환율변동효과,252967133.0
+티에이치엔,2023,CFS,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges,환율변동효과 반영전 현금및현금성자산의 순증가(감소),7094111563.0
+티에이치엔,2023,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치금융자산평가이익,3321449550.0
+티에이치엔,2023,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치금융자산평가이익,3321449550.0
+티에이치엔,2023,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치금융자산평가이익,3321449550.0
+티에이치엔,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,441073265.0
+티에이치엔,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,54640883125.0
+티에이치엔,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,20699437977.0
+티에이치엔,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,9000000000.0
+티에이치엔,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,2100000000.0
+티에이치엔,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,4552998660.0
+티에이치엔,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,91434393027.0
+티에이치엔,2023,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,86881394367.0
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,부의지분법자본변동,
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,부의지분법자본변동,
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,부의지분법자본변동,
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,해외사업환산손익,-3078788837.0
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,해외사업환산손익,-247769735.0
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,해외사업환산손익,-2831019102.0
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,해외사업환산손익,-2831019102.0
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,순확정급여부채 재측정요소,-2878931659.0
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,순확정급여부채 재측정요소,-2878931659.0
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,순확정급여부채 재측정요소,-2878931659.0
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,지분법자본변동,-15660593.0
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,지분법자본변동,-15660593.0
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,지분법자본변동,-15660593.0
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,종속회사유상증자,3509618905.0
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,종속회사유상증자,3517830594.0
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,종속회사유상증자,-8211689.0
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,종속회사유상증자,-8211689.0
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,재평가잉여금,28344942.0
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,재평가잉여금,28344942.0
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,재평가잉여금,
+티에이치엔,2023,CFS,SCE,-표준계정코드 미사용-,재평가잉여금,28344942.0
+티에이치엔,2023,CFS,SCE,ifrs-full_DividendsPaid,소유주에 대한 배분으로 인식된 배당금,900000000.0
+티에이치엔,2023,CFS,SCE,ifrs-full_DividendsPaid,소유주에 대한 배분으로 인식된 배당금,900000000.0
+티에이치엔,2023,CFS,SCE,ifrs-full_DividendsPaid,소유주에 대한 배분으로 인식된 배당금,900000000.0
+티에이치엔,2023,CFS,SCE,ifrs-full_Equity,자본총계,432861576.0
+티에이치엔,2023,CFS,SCE,ifrs-full_Equity,자본총계,111525264953.0
+티에이치엔,2023,CFS,SCE,ifrs-full_Equity,자본총계,6680799397.0
+티에이치엔,2023,CFS,SCE,ifrs-full_Equity,자본총계,118206064350.0
+티에이치엔,2023,CFS,SCE,ifrs-full_Equity,자본총계,54648412411.0
+티에이치엔,2023,CFS,SCE,ifrs-full_Equity,자본총계,2100000000.0
+티에이치엔,2023,CFS,SCE,ifrs-full_Equity,자본총계,9000000000.0
+티에이치엔,2023,CFS,SCE,ifrs-full_Equity,자본총계,45343990966.0
+티에이치엔,2023,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속회사지분변동,-781587950.0
+티에이치엔,2023,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속회사지분변동,-286002439.0
+티에이치엔,2023,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속회사지분변동,-495585511.0
+티에이치엔,2023,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속회사지분변동,
+티에이치엔,2023,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속회사지분변동,-495585511.0
+티에이치엔,2023,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-856257683.0
+티에이치엔,2023,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),28423484648.0
+티에이치엔,2023,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),27567226965.0
+티에이치엔,2023,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),28423484648.0
+티에이치엔,2024,CFS,BS,ifrs-full_Assets,자산총계,454354334361.0
+티에이치엔,2024,CFS,BS,ifrs-full_CurrentAssets,유동자산,238402470628.0
+티에이치엔,2024,CFS,BS,dart_CurrentDerivativeAsset,유동파생상품자산,746404779.0
+티에이치엔,2024,CFS,BS,dart_ShortTermTradeReceivable,매출채권,46114338113.0
+티에이치엔,2024,CFS,BS,ifrs-full_CashAndCashEquivalents,현금및현금성자산,47220315649.0
+티에이치엔,2024,CFS,BS,ifrs-full_CurrentTaxAssets,당기법인세자산,15481895.0
+티에이치엔,2024,CFS,BS,ifrs-full_Inventories,재고자산,122210337732.0
+티에이치엔,2024,CFS,BS,ifrs-full_OtherCurrentAssets,기타유동자산,12501274918.0
+티에이치엔,2024,CFS,BS,ifrs-full_ShorttermDepositsNotClassifiedAsCashEquivalents,단기금융상품,7435468187.0
+티에이치엔,2024,CFS,BS,ifrs-full_TradeAndOtherCurrentReceivables,기타유동수취채권,2158849355.0
+티에이치엔,2024,CFS,BS,ifrs-full_NoncurrentAssets,비유동자산,215951863733.0
+티에이치엔,2024,CFS,BS,dart_LongTermDepositsNotClassifiedAsCashEquivalents,장기금융상품,50000000.0
+티에이치엔,2024,CFS,BS,dart_LongTermTradeAndOtherNonCurrentReceivablesGross,기타비유동수취채권,8304884859.0
+티에이치엔,2024,CFS,BS,ifrs-full_DeferredTaxAssets,이연법인세자산,1252065374.0
+티에이치엔,2024,CFS,BS,ifrs-full_IntangibleAssetsOtherThanGoodwill,무형자산,2126427134.0
+티에이치엔,2024,CFS,BS,ifrs-full_InvestmentsInAssociates,관계기업에 대한 투자자산,7996985221.0
+티에이치엔,2024,CFS,BS,ifrs-full_NoncurrentFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치금융자산,18268611202.0
+티에이치엔,2024,CFS,BS,ifrs-full_PropertyPlantAndEquipment,유형자산,177952889943.0
+티에이치엔,2024,CFS,BS,ifrs-full_Equity,자본총계,147980318373.0
+티에이치엔,2024,CFS,BS,ifrs-full_EquityAttributableToOwnersOfParent,지배기업의 소유주에게 귀속되는 자본,147980318373.0
+티에이치엔,2024,CFS,BS,dart_ElementsOfOtherStockholdersEquity,기타자본항목,-1721541985.0
+티에이치엔,2024,CFS,BS,dart_OtherComprehensiveIncomeLossAccumulatedAmount,기타포괄손익누계액,64513022477.0
+티에이치엔,2024,CFS,BS,ifrs-full_IssuedCapital,자본금,9000000000.0
+티에이치엔,2024,CFS,BS,ifrs-full_RetainedEarnings,이익잉여금(결손금),74088837881.0
+티에이치엔,2024,CFS,BS,ifrs-full_SharePremium,주식발행초과금,2100000000.0
+티에이치엔,2024,CFS,BS,ifrs-full_NoncontrollingInterests,비지배지분,0.0
+티에이치엔,2024,CFS,BS,ifrs-full_EquityAndLiabilities,자본과부채총계,454354334361.0
+티에이치엔,2024,CFS,BS,ifrs-full_CurrentLiabilities,유동부채,228723390670.0
+티에이치엔,2024,CFS,BS,dart_ShortTermTradePayables,단기매입채무,87288525779.0
+티에이치엔,2024,CFS,BS,-표준계정코드 미사용-,자산유동화채무(유동),3000000000.0
+티에이치엔,2024,CFS,BS,-표준계정코드 미사용-,사채(유동),0.0
+티에이치엔,2024,CFS,BS,ifrs-full_CurrentPortionOfLongtermBorrowings,유동성장기차입금,12641626154.0
+티에이치엔,2024,CFS,BS,ifrs-full_CurrentTaxLiabilities,당기법인세부채,4774613791.0
+티에이치엔,2024,CFS,BS,ifrs-full_OtherCurrentLiabilities,기타유동부채,15421576354.0
+티에이치엔,2024,CFS,BS,ifrs-full_ShorttermBorrowings,단기차입금,51422797548.0
+티에이치엔,2024,CFS,BS,ifrs-full_TradeAndOtherCurrentPayables,기타유동지급채무,54174251044.0
+티에이치엔,2024,CFS,BS,ifrs-full_Liabilities,부채총계,306374015988.0
+티에이치엔,2024,CFS,BS,ifrs-full_NoncurrentLiabilities,비유동부채,77650625318.0
+티에이치엔,2024,CFS,BS,dart_BondsIssuedNominalValue,사채(비유동),0.0
+티에이치엔,2024,CFS,BS,dart_LongTermBorrowingsGross,장기차입금,24201428522.0
+티에이치엔,2024,CFS,BS,dart_LongTermTradeAndOtherNonCurrentPayables,기타비유동지급채무,9863036284.0
+티에이치엔,2024,CFS,BS,dart_NonCurrentProvisionsForProductWarranties,판매보증충당부채,1366322186.0
+티에이치엔,2024,CFS,BS,dart_PostemploymentBenefitObligations,확정급여부채,4735254626.0
+티에이치엔,2024,CFS,BS,-표준계정코드 미사용-,자산유동화채무(비유동),27000000000.0
+티에이치엔,2024,CFS,BS,ifrs-full_DeferredTaxLiabilities,이연법인세부채,8316999771.0
+티에이치엔,2024,CFS,BS,ifrs-full_OtherNoncurrentLiabilities,기타비유동부채,2167583929.0
+티에이치엔,2024,CFS,CIS,dart_OperatingIncomeLoss,영업이익(손실),30963784763.0
+티에이치엔,2024,CFS,CIS,dart_OtherGains,기타수익,22859432595.0
+티에이치엔,2024,CFS,CIS,dart_OtherLosses,기타비용,12854204852.0
+티에이치엔,2024,CFS,CIS,dart_TotalSellingGeneralAdministrativeExpenses,판매비와관리비,60210665489.0
+티에이치엔,2024,CFS,CIS,-표준계정코드 미사용-,관계기업투자손익,175797291.0
+티에이치엔,2024,CFS,CIS,ifrs-full_ComprehensiveIncome,총포괄손익,39987554023.0
+티에이치엔,2024,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToNoncontrollingInterests,비지배기업지분,2497614625.0
+티에이치엔,2024,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToOwnersOfParent,지배기업지분,37489939398.0
+티에이치엔,2024,CFS,CIS,ifrs-full_CostOfSales,매출원가,559904543909.0
+티에이치엔,2024,CFS,CIS,ifrs-full_BasicEarningsLossPerShare,기본주당순손익,1769.0
+티에이치엔,2024,CFS,CIS,ifrs-full_FinanceCosts,금융비용,7760345276.0
+티에이치엔,2024,CFS,CIS,ifrs-full_FinanceIncome,금융수익,5040244145.0
+티에이치엔,2024,CFS,CIS,ifrs-full_GrossProfit,매출총이익,91174450252.0
+티에이치엔,2024,CFS,CIS,ifrs-full_IncomeTaxExpenseContinuingOperations,법인세비용(수익),4956952205.0
+티에이치엔,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncome,법인세비용차감후 기타포괄손익,6519797562.0
+티에이치엔,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillBeReclassifiedToProfitOrLossNetOfTax,당기손익으로 재분류될 수 있는 항목(세후기타포괄손익),9864175579.0
+티에이치엔,2024,CFS,CIS,-표준계정코드 미사용-,부의지분법자본변동,0.0
+티에이치엔,2024,CFS,CIS,-표준계정코드 미사용-,지분법자본변동,766119603.0
+티에이치엔,2024,CFS,CIS,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산외환차이(세후기타포괄손익),9098055976.0
+티에이치엔,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillNotBeReclassifiedToProfitOrLossNetOfTax,당기손익으로 재분류되지 않는 항목,-3344378017.0
+티에이치엔,2024,CFS,CIS,-표준계정코드 미사용-,기타포괄손익-공정가치금융자산평가손익,-1325999415.0
+티에이치엔,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,순확정급여부채의 재측정요소,-2018378602.0
+티에이치엔,2024,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRevaluation,자산재평가손익(세후기타포괄손익),0.0
+티에이치엔,2024,CFS,CIS,ifrs-full_ProfitLoss,당기순이익(손실),33467756461.0
+티에이치엔,2024,CFS,CIS,ifrs-full_ProfitLossAttributableToNoncontrollingInterests,비지배지분에 귀속되는 당기순이익(손실),1624530944.0
+티에이치엔,2024,CFS,CIS,ifrs-full_ProfitLossAttributableToOwnersOfParent,지배기업의 소유주에게 귀속되는 당기순이익(손실),31843225517.0
+티에이치엔,2024,CFS,CIS,ifrs-full_ProfitLossBeforeTax,법인세비용차감전순이익(손실),38424708666.0
+티에이치엔,2024,CFS,CIS,ifrs-full_Revenue,매출액,651078994161.0
+티에이치엔,2024,CFS,CF,dart_CashAndCashEquivalentsAtBeginningOfPeriodCf,기초현금및현금성자산,43004764116.0
+티에이치엔,2024,CFS,CF,dart_CashAndCashEquivalentsAtEndOfPeriodCf,기말현금및현금성자산(정부보조금 차감전),47220315649.0
+티에이치엔,2024,CFS,CF,-표준계정코드 미사용-,현금및현금성자산에 포함된 정부보조금,0.0
+티에이치엔,2024,CFS,CF,-표준계정코드 미사용-,기말현금및현금성자산(정부보조금 차감후),47220315649.0
+티에이치엔,2024,CFS,CF,ifrs-full_CashFlowsFromUsedInFinancingActivities,재무활동현금흐름,-6400474283.0
+티에이치엔,2024,CFS,CF,dart_ProceedsFromBonds,사채의 증가,0.0
+티에이치엔,2024,CFS,CF,dart_ProceedsFromLongTermBorrowings,장기차입금의 증가,1856000004.0
+티에이치엔,2024,CFS,CF,dart_ProceedsFromShortTermBorrowings,단기차입금의 증가,6722818906.0
+티에이치엔,2024,CFS,CF,dart_RepaymentsOfBonds,사채의 상환,7000000000.0
+티에이치엔,2024,CFS,CF,dart_RepaymentsOfShortTermBorrowings,단기차입금의 상환,0.0
+티에이치엔,2024,CFS,CF,-표준계정코드 미사용-,기타비유동지급채무의 감소,132437844.0
+티에이치엔,2024,CFS,CF,-표준계정코드 미사용-,자산유동화채무의 증가,30000000000.0
+티에이치엔,2024,CFS,CF,-표준계정코드 미사용-,기타유동지급채무의 감소,1211472163.0
+티에이치엔,2024,CFS,CF,-표준계정코드 미사용-,유동성장기차입금의 감소,26582083186.0
+티에이치엔,2024,CFS,CF,-표준계정코드 미사용-,종속기업유상증자,0.0
+티에이치엔,2024,CFS,CF,-표준계정코드 미사용-,기타비유동지급채무의 증가,160000000.0
+티에이치엔,2024,CFS,CF,ifrs-full_DividendsPaidClassifiedAsFinancingActivities,배당금지급,1080000000.0
+티에이치엔,2024,CFS,CF,ifrs-full_PaymentsFromChangesInOwnershipInterestsInSubsidiaries,종속기업 지분 추가취득,9133300000.0
+티에이치엔,2024,CFS,CF,ifrs-full_CashFlowsFromUsedInInvestingActivities,투자활동현금흐름,-25056830610.0
+티에이치엔,2024,CFS,CF,dart_ProceedsFromSalesOfInvestmentsInSubsidiaries,종속기업에 대한 투자자산의 처분,0.0
+티에이치엔,2024,CFS,CF,dart_ProceedsFromSalesOfLongTermLoansAndReceivables,기타비유동수취채권의 처분,1148938056.0
+티에이치엔,2024,CFS,CF,dart_ProceedsFromSalesOfShortTermFinancialInstruments,단기금융상품의 처분,0.0
+티에이치엔,2024,CFS,CF,dart_ProceedsFromSalesOfShortTermLoansAndReceivables,기타유동수취채권의 처분,9387020775.0
+티에이치엔,2024,CFS,CF,dart_PurchaseOfInvestmentsInAssociates,관계기업에 대한 투자자산의 취득,2739647896.0
+티에이치엔,2024,CFS,CF,dart_PurchaseOfLongTermLoansAndReceivables,기타비유동수취채권의 취득,1018727078.0
+티에이치엔,2024,CFS,CF,dart_PurchaseOfOtherFinancialAssets,기타금융자산의 취득,0.0
+티에이치엔,2024,CFS,CF,dart_PurchaseOfShortTermFinancialInstruments,단기금융상품의 취득,6132091695.0
+티에이치엔,2024,CFS,CF,dart_PurchaseOfShortTermLoansAndReceivables,기타유동수취채권의 취득,6587213756.0
+티에이치엔,2024,CFS,CF,dart_RepaymentOfGovernmentGrantsClassifiedAsInvestingActivities,정부보조금의 상환,837013.0
+티에이치엔,2024,CFS,CF,ifrs-full_CashFlowsUsedInObtainingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities,종속기업 지배력 획득,2607013945.0
+티에이치엔,2024,CFS,CF,ifrs-full_ProceedsFromGovernmentGrantsClassifiedAsInvestingActivities,정부보조금의 수취,0.0
+티에이치엔,2024,CFS,CF,ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 처분,1684839707.0
+티에이치엔,2024,CFS,CF,ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 취득,9872335.0
+티에이치엔,2024,CFS,CF,ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 취득,18182225430.0
+티에이치엔,2024,CFS,CF,ifrs-full_CashFlowsFromUsedInOperatingActivities,영업활동현금흐름,33948299292.0
+티에이치엔,2024,CFS,CF,ifrs-full_AdjustmentsForReconcileProfitLoss,영업으로부터 창출된 현금,36501152027.0
+티에이치엔,2024,CFS,CF,ifrs-full_DividendsReceivedClassifiedAsOperatingActivities,배당금수취(영업),1063833850.0
+티에이치엔,2024,CFS,CF,ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities,법인세환급(납부),335484193.0
+티에이치엔,2024,CFS,CF,ifrs-full_InterestPaidClassifiedAsOperatingActivities,이자지급(영업),5347105084.0
+티에이치엔,2024,CFS,CF,ifrs-full_InterestReceivedClassifiedAsOperatingActivities,이자수취,2065902692.0
+티에이치엔,2024,CFS,CF,ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents,현금및현금성자산에 대한 환율변동효과,1724557134.0
+티에이치엔,2024,CFS,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges,환율변동효과 반영전 현금및현금성자산의 순증가(감소),2490994399.0
+티에이치엔,2024,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치금융자산평가이익,-1325999415.0
+티에이치엔,2024,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치금융자산평가이익,-1325999415.0
+티에이치엔,2024,CFS,SCE,dart_ChangesInReserveOfGainsAndLossesOnFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치금융자산평가이익,-1325999415.0
+티에이치엔,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,432861576.0
+티에이치엔,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,54648412411.0
+티에이치엔,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,45343990966.0
+티에이치엔,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,9000000000.0
+티에이치엔,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,2100000000.0
+티에이치엔,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,6680799397.0
+티에이치엔,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,118206064350.0
+티에이치엔,2024,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,111525264953.0
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,부의지분법자본변동,
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,부의지분법자본변동,
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,부의지분법자본변동,
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,해외사업환산손익,9098055976.0
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,해외사업환산손익,873083681.0
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,해외사업환산손익,8224972295.0
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,해외사업환산손익,8224972295.0
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,순확정급여부채 재측정요소,-2018378602.0
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,순확정급여부채 재측정요소,-2018378602.0
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,순확정급여부채 재측정요소,-2018378602.0
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,지분법자본변동,766119603.0
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,지분법자본변동,766119603.0
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,지분법자본변동,766119603.0
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,종속회사유상증자,
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,종속회사유상증자,
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,종속회사유상증자,
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,종속회사유상증자,
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,재평가잉여금,
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,재평가잉여금,
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,재평가잉여금,
+티에이치엔,2024,CFS,SCE,-표준계정코드 미사용-,재평가잉여금,
+티에이치엔,2024,CFS,SCE,ifrs-full_DividendsPaid,소유주에 대한 배분으로 인식된 배당금,1080000000.0
+티에이치엔,2024,CFS,SCE,ifrs-full_DividendsPaid,소유주에 대한 배분으로 인식된 배당금,1080000000.0
+티에이치엔,2024,CFS,SCE,ifrs-full_DividendsPaid,소유주에 대한 배분으로 인식된 배당금,1080000000.0
+티에이치엔,2024,CFS,SCE,ifrs-full_Equity,자본총계,-1721541985.0
+티에이치엔,2024,CFS,SCE,ifrs-full_Equity,자본총계,147980318373.0
+티에이치엔,2024,CFS,SCE,ifrs-full_Equity,자본총계,0.0
+티에이치엔,2024,CFS,SCE,ifrs-full_Equity,자본총계,147980318373.0
+티에이치엔,2024,CFS,SCE,ifrs-full_Equity,자본총계,64513022477.0
+티에이치엔,2024,CFS,SCE,ifrs-full_Equity,자본총계,2100000000.0
+티에이치엔,2024,CFS,SCE,ifrs-full_Equity,자본총계,9000000000.0
+티에이치엔,2024,CFS,SCE,ifrs-full_Equity,자본총계,74088837881.0
+티에이치엔,2024,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속회사지분변동,-9133300000.0
+티에이치엔,2024,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속회사지분변동,-9178414022.0
+티에이치엔,2024,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속회사지분변동,45114022.0
+티에이치엔,2024,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속회사지분변동,-2154403561.0
+티에이치엔,2024,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속회사지분변동,2199517583.0
+티에이치엔,2024,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),1624530944.0
+티에이치엔,2024,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),31843225517.0
+티에이치엔,2024,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),33467756461.0
+티에이치엔,2024,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),31843225517.0
+티에이치엔,2025,CFS,BS,ifrs-full_Assets,자산총계,613083846458.0
+티에이치엔,2025,CFS,BS,ifrs-full_CurrentAssets,유동자산,387740319161.0
+티에이치엔,2025,CFS,BS,ifrs-full_CashAndCashEquivalents,현금및현금성자산,62635134906.0
+티에이치엔,2025,CFS,BS,ifrs-full_CurrentFinancialAssetsAtFairValueThroughProfitOrLossMandatorilyMeasuredAtFairValue,당기손익-공정가치금융자산,27248383735.0
+티에이치엔,2025,CFS,BS,ifrs-full_CurrentTaxAssets,당기법인세자산,17990847.0
+티에이치엔,2025,CFS,BS,ifrs-full_CurrentTradeReceivables,매출채권,80721121619.0
+티에이치엔,2025,CFS,BS,ifrs-full_Inventories,재고자산,192052423424.0
+티에이치엔,2025,CFS,BS,ifrs-full_OtherCurrentAssets,기타유동자산,20542615803.0
+티에이치엔,2025,CFS,BS,ifrs-full_OtherCurrentFinancialAssets,기타유동금융자산,0.0
+티에이치엔,2025,CFS,BS,ifrs-full_OtherCurrentReceivables,기타유동수취채권,2170926933.0
+티에이치엔,2025,CFS,BS,ifrs-full_ShorttermDepositsNotClassifiedAsCashEquivalents,단기금융자산,2351721894.0
+티에이치엔,2025,CFS,BS,ifrs-full_NoncurrentAssets,비유동자산,222651527297.0
+티에이치엔,2025,CFS,BS,dart_LongTermDepositsNotClassifiedAsCashEquivalents,장기금융자산,50000000.0
+티에이치엔,2025,CFS,BS,ifrs-full_DeferredTaxAssets,이연법인세자산,256284598.0
+티에이치엔,2025,CFS,BS,ifrs-full_IntangibleAssetsAndGoodwill,무형자산,2108167213.0
+티에이치엔,2025,CFS,BS,ifrs-full_InvestmentsInAssociates,관계기업투자,8862204003.0
+티에이치엔,2025,CFS,BS,ifrs-full_NoncurrentFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,기타포괄손익-공정가치금융자산,26528460200.0
+티에이치엔,2025,CFS,BS,ifrs-full_OtherNoncurrentReceivables,기타비유동수취채권,9408997656.0
+티에이치엔,2025,CFS,BS,ifrs-full_PropertyPlantAndEquipment,유형자산,175437413627.0
+티에이치엔,2025,CFS,BS,ifrs-full_NoncurrentAssetsOrDisposalGroupsClassifiedAsHeldForSale,매각예정유동자산,2692000000.0
+티에이치엔,2025,CFS,BS,ifrs-full_Equity,자본총계,226187294395.0
+티에이치엔,2025,CFS,BS,ifrs-full_EquityAttributableToOwnersOfParent,지배기업의 소유주에게 귀속되는 자본,224696007676.0
+티에이치엔,2025,CFS,BS,dart_ElementsOfOtherStockholdersEquity,기타자본항목,-1212572846.0
+티에이치엔,2025,CFS,BS,dart_OtherComprehensiveIncomeLossAccumulatedAmount,기타포괄손익누계액,72656173710.0
+티에이치엔,2025,CFS,BS,ifrs-full_IssuedCapital,자본금,9000000000.0
+티에이치엔,2025,CFS,BS,ifrs-full_RetainedEarnings,이익잉여금(결손금),142152406812.0
+티에이치엔,2025,CFS,BS,ifrs-full_SharePremium,주식발행초과금,2100000000.0
+티에이치엔,2025,CFS,BS,ifrs-full_NoncontrollingInterests,비지배지분,1491286719.0
+티에이치엔,2025,CFS,BS,ifrs-full_EquityAndLiabilities,총자본(C=A+B),613083846458.0
+티에이치엔,2025,CFS,BS,ifrs-full_CurrentLiabilities,유동부채,336407660980.0
+티에이치엔,2025,CFS,BS,dart_CurrentNontradePayables,기타유동지급채무,67068622750.0
+티에이치엔,2025,CFS,BS,dart_ShortTermTradePayables,매입채무,156220412829.0
+티에이치엔,2025,CFS,BS,-표준계정코드 미사용-,자산유동화채무(유동),6000000000.0
+티에이치엔,2025,CFS,BS,ifrs-full_CurrentLoansReceivedAndCurrentPortionOfNoncurrentLoansReceived,단기차입금(사채 제외),70473334328.0
+티에이치엔,2025,CFS,BS,ifrs-full_CurrentTaxLiabilities,당기법인세부채,10387970407.0
+티에이치엔,2025,CFS,BS,ifrs-full_OtherCurrentBorrowingsAndCurrentPortionOfOtherNoncurrentBorrowings,유동성장기차입금(사채 제외),8730533463.0
+티에이치엔,2025,CFS,BS,ifrs-full_OtherCurrentLiabilities,기타 유동부채,17526787203.0
+티에이치엔,2025,CFS,BS,ifrs-full_Liabilities,부채총계,386896552063.0
+티에이치엔,2025,CFS,BS,ifrs-full_NoncurrentLiabilities,비유동부채,50488891083.0
+티에이치엔,2025,CFS,BS,dart_NoncurrentNontradePayables,기타비유동지급채무,7985756406.0
+티에이치엔,2025,CFS,BS,dart_PostemploymentBenefitObligations,순확정급여부채,1714350770.0
+티에이치엔,2025,CFS,BS,-표준계정코드 미사용-,자산유동화채무(비유동),21000000000.0
+티에이치엔,2025,CFS,BS,ifrs-full_NetDeferredTaxLiabilities,이연법인세부채,10306212256.0
+티에이치엔,2025,CFS,BS,ifrs-full_NoncurrentPortionOfNoncurrentBondsIssued,사채(비유동),0.0
+티에이치엔,2025,CFS,BS,ifrs-full_NoncurrentPortionOfOtherNoncurrentBorrowings,장기차입금(사채 제외),3728201429.0
+티에이치엔,2025,CFS,BS,ifrs-full_NoncurrentProvisions,비유동충당부채,3031550179.0
+티에이치엔,2025,CFS,BS,ifrs-full_OtherNoncurrentLiabilities,기타 비유동 부채,2722820043.0
+티에이치엔,2025,CFS,CIS,dart_OperatingIncomeLoss,영업이익(손실),70059562137.0
+티에이치엔,2025,CFS,CIS,dart_OtherGains,기타수익,29847499385.0
+티에이치엔,2025,CFS,CIS,dart_OtherLosses,기타비용,13973481422.0
+티에이치엔,2025,CFS,CIS,dart_ProfitsOfAssociatesAndJointVenturesAccountedForUsingEquityMethod,관계기업투자손익,-841638887.0
+티에이치엔,2025,CFS,CIS,dart_TotalSellingGeneralAdministrativeExpenses,판매비와관리비,76030254857.0
+티에이치엔,2025,CFS,CIS,ifrs-full_ComprehensiveIncome,총포괄손익,77338488954.0
+티에이치엔,2025,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToNoncontrollingInterests,비지배기업지분,51768790.0
+티에이치엔,2025,CFS,CIS,ifrs-full_ComprehensiveIncomeAttributableToOwnersOfParent,지배기업지분,77286720164.0
+티에이치엔,2025,CFS,CIS,ifrs-full_CostOfSales,매출원가,843044077660.0
+티에이치엔,2025,CFS,CIS,ifrs-full_BasicEarningsLossPerShare,기본주당이익(손실),3815.0
+티에이치엔,2025,CFS,CIS,ifrs-full_DilutedEarningsLossPerShare,희석주당이익(손실),3815.0
+티에이치엔,2025,CFS,CIS,ifrs-full_FinanceCosts,금융비용,5609462616.0
+티에이치엔,2025,CFS,CIS,ifrs-full_FinanceIncome,금융수익,2357585984.0
+티에이치엔,2025,CFS,CIS,ifrs-full_GrossProfit,매출총이익,146089816994.0
+티에이치엔,2025,CFS,CIS,ifrs-full_IncomeTaxExpenseContinuingOperations,법인세비용(수익),13186036866.0
+티에이치엔,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncome,법인세비용차감후 기타포괄손익,8684461239.0
+티에이치엔,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillBeReclassifiedToProfitOrLossNetOfTax,당기손익으로 재분류될 수 있는 항목(세후기타포괄손익),3387459631.0
+티에이치엔,2025,CFS,CIS,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산외환차이(세후기타포괄손익),1680601962.0
+티에이치엔,2025,CFS,CIS,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,지분법자본변동,1706857669.0
+티에이치엔,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncomeThatWillNotBeReclassifiedToProfitOrLossNetOfTax,당기손익으로 재분류되지 않는항목(세후기타포괄손익),5297001608.0
+티에이치엔,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesFromInvestmentsInEquityInstruments,기타포괄손익-공정가치금융자산평가손익,5752186071.0
+티에이치엔,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,순확정급여부채의재측정요소,480198623.0
+티에이치엔,2025,CFS,CIS,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRevaluation,유형자산재평가손익,-935383086.0
+티에이치엔,2025,CFS,CIS,ifrs-full_ProfitLoss,당기순이익(손실),68654027715.0
+티에이치엔,2025,CFS,CIS,ifrs-full_ProfitLossAttributableToNoncontrollingInterests,비지배지분에 귀속되는 당기순이익(손실),-9342593.0
+티에이치엔,2025,CFS,CIS,ifrs-full_ProfitLossAttributableToOwnersOfParent,지배기업의 소유주에게 귀속되는 당기순이익(손실),68663370308.0
+티에이치엔,2025,CFS,CIS,ifrs-full_ProfitLossBeforeTax,법인세비용차감전순이익(손실),81840064581.0
+티에이치엔,2025,CFS,CIS,ifrs-full_Revenue,매출액,989133894654.0
+티에이치엔,2025,CFS,CF,dart_CashAndCashEquivalentsAtBeginningOfPeriodCf,기초현금및현금성자산,47220315649.0
+티에이치엔,2025,CFS,CF,dart_CashAndCashEquivalentsAtEndOfPeriodCf,기말현금및현금성자산(정부보조금 차감전),62635134906.0
+티에이치엔,2025,CFS,CF,-표준계정코드 미사용-,현금및현금성자산에 포함된 정부보조금,
+티에이치엔,2025,CFS,CF,-표준계정코드 미사용-,기말현금및현금성자산(정부보조금 차감후),62635134906.0
+티에이치엔,2025,CFS,CF,ifrs-full_CashFlowsFromUsedInFinancingActivities,재무활동현금흐름,-11172454258.0
+티에이치엔,2025,CFS,CF,dart_IncreaseInGuaranteeDepositsAsFinancialActivities,기타비유동지급채무의 증가,151600000.0
+티에이치엔,2025,CFS,CF,dart_PaymentsOfFinanceLeaseLiabilitiesClassifiedAsFinancingActivities,"금융리스부채의 지급, 재무활동으로 분류된",3901236138.0
+티에이치엔,2025,CFS,CF,dart_ProceedsFromBonds,사채의 증가,
+티에이치엔,2025,CFS,CF,dart_ProceedsFromLongTermBorrowings,장기차입금의 증가,
+티에이치엔,2025,CFS,CF,dart_ProceedsFromShortTermBorrowings,단기차입금의 증가,60281746259.0
+티에이치엔,2025,CFS,CF,dart_RepaymentForGovernmentGrantsClassifiedAsFinancingActivities,정부보조금의 상환,
+티에이치엔,2025,CFS,CF,dart_RepaymentsOfBonds,사채의 상환,
+티에이치엔,2025,CFS,CF,dart_RepaymentsOfLongTermBorrowings,장기차입금의 상환,9216851124.0
+티에이치엔,2025,CFS,CF,dart_RepaymentsOfShortTermBorrowings,단기차입금의 상환,41690863415.0
+티에이치엔,2025,CFS,CF,-표준계정코드 미사용-,자산유동화채무의 감소,3000000000.0
+티에이치엔,2025,CFS,CF,-표준계정코드 미사용-,자산유동화채무(비유동)의 증가,
+티에이치엔,2025,CFS,CF,ifrs-full_DividendsPaidClassifiedAsFinancingActivities,배당금지급,1080000000.0
+티에이치엔,2025,CFS,CF,ifrs-full_OtherInflowsOutflowsOfCashClassifiedAsFinancingActivities,재무활동으로 분류된 기타의 현금유입(유출),124965308.0
+티에이치엔,2025,CFS,CF,ifrs-full_PaymentsFromChangesInOwnershipInterestsInSubsidiaries,종속기업에 대한 소유지분의 변동,-1948487068.0
+티에이치엔,2025,CFS,CF,ifrs-full_RepaymentsOfCurrentBorrowings,단기차입금의 감소,14540371600.0
+티에이치엔,2025,CFS,CF,ifrs-full_CashFlowsFromUsedInInvestingActivities,투자활동현금흐름,-46413074004.0
+티에이치엔,2025,CFS,CF,dart_ProceedsFromSalesOfInvestmentsInSubsidiaries,종속기업에 대한 투자자산의 처분,
+티에이치엔,2025,CFS,CF,dart_ProceedsFromSalesOfLongTermLoansAndReceivables,기타비유동수취채권의 처분,
+티에이치엔,2025,CFS,CF,dart_ProceedsFromSalesOfShortTermFinancialInstruments,단기금융상품의 처분,5378402178.0
+티에이치엔,2025,CFS,CF,dart_ProceedsFromSalesOfShortTermLoansAndReceivables,기타유동수취채권의 처분,23358576409.0
+티에이치엔,2025,CFS,CF,dart_PurchaseOfCurrentFairValueFinancialAsset,유동당기손익인식금융자산의 취득,27225988741.0
+티에이치엔,2025,CFS,CF,dart_PurchaseOfInvestmentsInAssociates,관계기업에 대한 투자자산의 취득,
+티에이치엔,2025,CFS,CF,dart_PurchaseOfInvestmentsInSubsidiaries,종속기업에 대한 투자자산의 취득,
+티에이치엔,2025,CFS,CF,dart_PurchaseOfLongTermLoansAndReceivables,기타비유동수취채권의 취득,501129692.0
+티에이치엔,2025,CFS,CF,dart_PurchaseOfShortTermFinancialInstruments,단기금융상품의 취득,
+티에이치엔,2025,CFS,CF,dart_PurchaseOfShortTermLoansAndReceivables,기타유동수취채권의 취득,23310465907.0
+티에이치엔,2025,CFS,CF,dart_RepaymentOfGovernmentGrantsClassifiedAsInvestingActivities,"정부보조금의 상환, 투자활동",
+티에이치엔,2025,CFS,CF,ifrs-full_CashAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities,기타유동자산의 취득,100000000.0
+티에이치엔,2025,CFS,CF,ifrs-full_CashFlowsUsedInObtainingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities,영업양수,9783091049.0
+티에이치엔,2025,CFS,CF,ifrs-full_ProceedsFromGovernmentGrantsClassifiedAsInvestingActivities,"정부보조금의 수취, 투자활동",
+티에이치엔,2025,CFS,CF,ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 처분,4153154379.0
+티에이치엔,2025,CFS,CF,ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities,무형자산의 취득,
+티에이치엔,2025,CFS,CF,ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,유형자산의 취득,18382531581.0
+티에이치엔,2025,CFS,CF,ifrs-full_CashFlowsFromUsedInOperatingActivities,영업활동현금흐름,72114548873.0
+티에이치엔,2025,CFS,CF,ifrs-full_CashFlowsFromUsedInOperations,영업에서 창출된 현금흐름,82360151340.0
+티에이치엔,2025,CFS,CF,ifrs-full_DividendsReceivedClassifiedAsOperatingActivities,배당금수취(영업),992613100.0
+티에이치엔,2025,CFS,CF,ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities,법인세환급(납부),7998735987.0
+티에이치엔,2025,CFS,CF,ifrs-full_InterestPaidClassifiedAsOperatingActivities,이자지급(영업),5183568188.0
+티에이치엔,2025,CFS,CF,ifrs-full_InterestReceivedClassifiedAsOperatingActivities,이자수취,1944088608.0
+티에이치엔,2025,CFS,CF,ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents,현금및현금성자산에 대한 환율변동효과,885798646.0
+티에이치엔,2025,CFS,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges,환율변동효과 반영전 현금및현금성자산의 순증가(감소),14529020611.0
+티에이치엔,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,0.0
+티에이치엔,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,147980318373.0
+티에이치엔,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,147980318373.0
+티에이치엔,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,-1721541985.0
+티에이치엔,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,64513022477.0
+티에이치엔,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,74088837881.0
+티에이치엔,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,9000000000.0
+티에이치엔,2025,CFS,SCE,dart_EquityAtBeginningOfPeriod,기초자본,2100000000.0
+티에이치엔,2025,CFS,SCE,ifrs-full_DividendsPaid,소유주에 대한 배분으로 인식된 배당금,1080000000.0
+티에이치엔,2025,CFS,SCE,ifrs-full_DividendsPaid,소유주에 대한 배분으로 인식된 배당금,1080000000.0
+티에이치엔,2025,CFS,SCE,ifrs-full_DividendsPaid,소유주에 대한 배분으로 인식된 배당금,1080000000.0
+티에이치엔,2025,CFS,SCE,ifrs-full_Equity,자본총계,226187294395.0
+티에이치엔,2025,CFS,SCE,ifrs-full_Equity,자본총계,1491286719.0
+티에이치엔,2025,CFS,SCE,ifrs-full_Equity,자본총계,226410359760.0
+티에이치엔,2025,CFS,SCE,ifrs-full_Equity,자본총계,-1212572846.0
+티에이치엔,2025,CFS,SCE,ifrs-full_Equity,자본총계,72656173710.0
+티에이치엔,2025,CFS,SCE,ifrs-full_Equity,자본총계,142152406912.0
+티에이치엔,2025,CFS,SCE,ifrs-full_Equity,자본총계,9000000000.0
+티에이치엔,2025,CFS,SCE,ifrs-full_Equity,자본총계,2100000000.0
+티에이치엔,2025,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산외환차이(세후기타포괄손익),61111383.0
+티에이치엔,2025,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산외환차이(세후기타포괄손익),1680601962.0
+티에이치엔,2025,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산외환차이(세후기타포괄손익),1619490579.0
+티에이치엔,2025,CFS,SCE,ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax,해외사업장환산외환차이(세후기타포괄손익),1619490579.0
+티에이치엔,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속회사지분변동,1439517929.0
+티에이치엔,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속회사지분변동,1948487068.0
+티에이치엔,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속회사지분변동,508969139.0
+티에이치엔,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속회사지분변동,508969139.0
+티에이치엔,2025,CFS,SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,종속회사지분변동,
+티에이치엔,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesFromInvestmentsInEquityInstruments,기타포괄손익-공정가치금융자산평가손익,5752186071.0
+티에이치엔,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesFromInvestmentsInEquityInstruments,기타포괄손익-공정가치금융자산평가손익,5752186071.0
+티에이치엔,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesFromInvestmentsInEquityInstruments,기타포괄손익-공정가치금융자산평가손익,5752186071.0
+티에이치엔,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,순확정급여부채의재측정요소,480198623.0
+티에이치엔,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,순확정급여부채의재측정요소,480198623.0
+티에이치엔,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,순확정급여부채의재측정요소,480198623.0
+티에이치엔,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRevaluation,유형자산재평가손익,-935383086.0
+티에이치엔,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRevaluation,유형자산재평가손익,-935383086.0
+티에이치엔,2025,CFS,SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRevaluation,유형자산재평가손익,-935383086.0
+티에이치엔,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),68654027715.0
+티에이치엔,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),-9342593.0
+티에이치엔,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),68663370308.0
+티에이치엔,2025,CFS,SCE,ifrs-full_ProfitLoss,당기순이익(손실),68663370308.0
+티에이치엔,2025,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,지분법자본변동,1706857669.0
+티에이치엔,2025,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,지분법자본변동,1706857669.0
+티에이치엔,2025,CFS,SCE,ifrs-full_ShareOfOtherComprehensiveIncomeOfAssociatesAndJointVenturesAccountedForUsingEquityMethodThatWillBeReclassifiedToProfitOrLossNetOfTax,지분법자본변동,1706857669.0
